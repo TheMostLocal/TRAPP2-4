@@ -1,0 +1,28 @@
+{
+  "ticker": "AER",
+  "qid": "Q58707",
+  "fetchedAt": "2026-12-01T23:21:27.096416Z",
+  "source": "wikidata",
+  "name": "Aeroflot",
+  "description": "flag carrier of Russia",
+  "website": "https://aeroflot.com",
+  "isin": "RU0009062285",
+  "inception": "1923-02-03",
+  "employees": 30328,
+  "industry": "air cargo",
+  "headquarters": "Moscow",
+  "executives": [
+    {
+      "name": "Mikhail Poluboyarinov",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Sergei Alexandrovsky",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

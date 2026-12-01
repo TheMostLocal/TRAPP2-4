@@ -1,0 +1,23 @@
+{
+  "ticker": "AG",
+  "qid": "Q5453243",
+  "fetchedAt": "2026-12-01T23:25:29.733977Z",
+  "source": "wikidata",
+  "name": "First Majestic Silver",
+  "description": "Canadian silver mining company operating in Mexico",
+  "website": "http://www.firstmajestic.com/",
+  "isin": "CA32076V1031",
+  "inception": "2002-01-01",
+  "employees": null,
+  "industry": "mining",
+  "headquarters": "Vancouver",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "silver"
+    }
+  ],
+  "countries": []
+}

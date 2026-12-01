@@ -1,0 +1,23 @@
+{
+  "ticker": "ALC",
+  "qid": "Q684825",
+  "fetchedAt": "2026-12-01T23:49:43.184362Z",
+  "source": "wikidata",
+  "name": "Alcon",
+  "description": "medical company",
+  "website": "http://www.alcon.com/",
+  "isin": "CH0432492467",
+  "inception": "1945-01-01",
+  "employees": null,
+  "industry": "pharmaceutical industry",
+  "headquarters": "Geneva",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "surgical instrument"
+    }
+  ],
+  "countries": []
+}

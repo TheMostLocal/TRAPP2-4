@@ -1,0 +1,23 @@
+{
+  "ticker": "ACH",
+  "qid": "Q447855",
+  "fetchedAt": "2026-12-01T23:11:41.792596Z",
+  "source": "wikidata",
+  "name": "Aluminum Corporation of China",
+  "description": "State-owned aluminium company headquartered in Beijing, China",
+  "website": "http://www.chalco.com.cn/",
+  "isin": "CN0007659070",
+  "inception": "2001-01-01",
+  "employees": null,
+  "industry": "aluminium industry",
+  "headquarters": "Beijing",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "aluminium"
+    }
+  ],
+  "countries": []
+}

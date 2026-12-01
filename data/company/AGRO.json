@@ -1,0 +1,23 @@
+{
+  "ticker": "AGRO",
+  "qid": "Q4400200",
+  "fetchedAt": "2026-12-01T23:29:15.632067Z",
+  "source": "wikidata",
+  "name": "Rusagro",
+  "description": "major producer of pork, fats and sugar",
+  "website": "http://www.rusagrogroup.ru",
+  "isin": null,
+  "inception": "1995-01-01",
+  "employees": null,
+  "industry": "agriculture",
+  "headquarters": "Kommunarka",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Vadim Moshkovich"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

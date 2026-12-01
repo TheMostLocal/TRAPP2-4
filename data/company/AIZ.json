@@ -1,0 +1,36 @@
+{
+  "ticker": "AIZ",
+  "qid": "Q204296",
+  "fetchedAt": "2026-12-01T23:42:36.461850Z",
+  "source": "wikidata",
+  "name": "Air New Zealand",
+  "description": "National airline of New Zealand",
+  "website": "https://www.airnewzealand.com",
+  "isin": "NZAIRE0001S2",
+  "inception": "1940-04-26",
+  "employees": 8863,
+  "industry": "air transport",
+  "headquarters": "Auckland",
+  "executives": [
+    {
+      "name": "Ralph Norris",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Greg Foran",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Rob Fyfe",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Christopher Luxon",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

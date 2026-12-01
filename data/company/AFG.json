@@ -1,0 +1,26 @@
+{
+  "ticker": "AFG",
+  "qid": "Q654953",
+  "fetchedAt": "2026-12-01T23:22:58.641530Z",
+  "source": "wikidata",
+  "name": "Ariana Afghan Airlines",
+  "description": "flag carrier airline of Afghanistan",
+  "website": "http://www.flyariana.com",
+  "isin": null,
+  "inception": "1955-01-27",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Shahr-e Naw",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Indamer"
+    },
+    {
+      "name": "Government of Islamic Emirate of Afghanistan"
+    }
+  ],
+  "products": [],
+  "countries": []
+}
