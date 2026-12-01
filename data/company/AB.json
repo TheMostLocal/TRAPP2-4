@@ -1,0 +1,23 @@
+{
+  "ticker": "AB",
+  "qid": "Q169889",
+  "fetchedAt": "2026-12-01T23:06:07.088676Z",
+  "source": "wikidata",
+  "name": "American Broadcasting Company",
+  "description": "American broadcast television network owned by The Walt Disney Company",
+  "website": "https://abc.com",
+  "isin": null,
+  "inception": "1943-05-15",
+  "employees": null,
+  "industry": null,
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Edward John Noble"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

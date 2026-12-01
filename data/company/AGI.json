@@ -1,0 +1,23 @@
+{
+  "ticker": "AGI",
+  "qid": "Q20312276",
+  "fetchedAt": "2026-12-01T23:28:16.080483Z",
+  "source": "wikidata",
+  "name": "Alliance Global",
+  "description": "Philippine conglomerate",
+  "website": "https://www.allianceglobalinc.com",
+  "isin": null,
+  "inception": "2006-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Quezon City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Andrew Tan"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

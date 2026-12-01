@@ -1,0 +1,30 @@
+{
+  "ticker": "ACCO",
+  "qid": "Q339266",
+  "fetchedAt": "2026-12-01T23:09:40.983554Z",
+  "source": "wikidata",
+  "name": "Accolade",
+  "description": "American video game developer and publisher",
+  "website": null,
+  "isin": null,
+  "inception": "1984-01-01",
+  "employees": null,
+  "industry": "video game industry",
+  "headquarters": "San Jose",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Alan Miller"
+    },
+    {
+      "name": "Bob Whitehead"
+    }
+  ],
+  "products": [
+    {
+      "name": "Star Control"
+    }
+  ],
+  "countries": []
+}

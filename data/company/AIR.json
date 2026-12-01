@@ -1,0 +1,32 @@
+{
+  "ticker": "AIR",
+  "qid": "Q2311",
+  "fetchedAt": "2026-12-01T23:37:52.942170Z",
+  "source": "wikidata",
+  "name": "Airbus",
+  "description": "pan-European aerospace and defence group",
+  "website": "https://airbus.com",
+  "isin": "NL0000235190",
+  "inception": "1998-12-29",
+  "employees": 156921,
+  "industry": "spaceflight",
+  "headquarters": "Leiden",
+  "executives": [
+    {
+      "name": "Guillaume Faury",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Amparo Moraleda",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "airplane"
+    }
+  ],
+  "countries": []
+}

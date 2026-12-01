@@ -1,0 +1,92 @@
+{
+  "ticker": "ACM",
+  "qid": "Q127992",
+  "fetchedAt": "2026-12-01T23:12:17.467382Z",
+  "source": "wikidata",
+  "name": "Association for Computing Machinery",
+  "description": "international learned society for computing",
+  "website": "https://www.acm.org",
+  "isin": null,
+  "inception": "1947-09-15",
+  "employees": null,
+  "industry": null,
+  "headquarters": "New York City",
+  "executives": [
+    {
+      "name": "Vicki Lynne Hanson",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Alexander L. Wolf",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Elisa Bertino",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Daniel D. McCracken",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Gabriele Kotsis",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Walter M. Carlson",
+      "role": "Chairperson"
+    },
+    {
+      "name": "John W. Carr",
+      "role": "Chairperson"
+    },
+    {
+      "name": "David H. Brandin",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Yannis Ioannidis",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Cherri M. Pancake",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Vint Cerf",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Barbara Simons",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Stuart Feldman",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Stephen R. Bourne",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Jean E. Sammet",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Maria Klawe",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Wendy Hall",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Adele Goldberg",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

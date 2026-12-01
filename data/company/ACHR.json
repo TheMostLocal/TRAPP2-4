@@ -1,0 +1,35 @@
+{
+  "ticker": "ACHR",
+  "qid": "Q109369035",
+  "fetchedAt": "2026-12-01T23:12:11.976626Z",
+  "source": "wikidata",
+  "name": "Archer Aviation",
+  "description": "American electric aircraft manufacturer",
+  "website": "http://archer.com/",
+  "isin": "US03945R1023",
+  "inception": "2018-01-01",
+  "employees": null,
+  "industry": "aviation",
+  "headquarters": "San Jose",
+  "executives": [
+    {
+      "name": "Adam Goldstein",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Adam Goldstein"
+    },
+    {
+      "name": "Brett Adcock"
+    }
+  ],
+  "products": [
+    {
+      "name": "Archer Midnight"
+    }
+  ],
+  "countries": []
+}

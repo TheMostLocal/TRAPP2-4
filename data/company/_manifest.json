@@ -1,0 +1,276 @@
+{
+  "generatedAt": "2026-12-01T23:51:12.373951Z",
+  "source": "wikidata",
+  "tickers": {
+    "AAMI": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:03:37.960728Z"
+    },
+    "AAT": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:04:43.121158Z"
+    },
+    "AAUC": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:04:55.016556Z"
+    },
+    "AB": {
+      "ok": true,
+      "msg": "QID=Q169889, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:06:07.088941Z"
+    },
+    "ABEV": {
+      "ok": true,
+      "msg": "QID=Q11906843, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:07:08.466710Z"
+    },
+    "ABG": {
+      "ok": true,
+      "msg": "QID=Q106920455, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:07:32.229700Z"
+    },
+    "ABM": {
+      "ok": true,
+      "msg": "QID=Q16143264, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:08:22.416814Z"
+    },
+    "ABX": {
+      "ok": true,
+      "msg": "QID=Q1366724, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:08:47.271505Z"
+    },
+    "ACCO": {
+      "ok": true,
+      "msg": "QID=Q339266, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-01T23:09:40.983839Z"
+    },
+    "ACEL": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:10:46.074350Z"
+    },
+    "ACH": {
+      "ok": true,
+      "msg": "QID=Q447855, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-01T23:11:41.792882Z"
+    },
+    "ACHR": {
+      "ok": true,
+      "msg": "QID=Q109369035, 1 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-01T23:12:11.976895Z"
+    },
+    "ACM": {
+      "ok": true,
+      "msg": "QID=Q127992, 18 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:12:17.467724Z"
+    },
+    "ACR": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:12:57.429901Z"
+    },
+    "ACRE": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:13:25.235387Z"
+    },
+    "AD": {
+      "ok": true,
+      "msg": "QID=Q795473, 1 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-01T23:14:02.381041Z"
+    },
+    "ADC": {
+      "ok": true,
+      "msg": "QID=Q141252977, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:15:06.888193Z"
+    },
+    "ADCT": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:15:55.052033Z"
+    },
+    "ADNT": {
+      "ok": true,
+      "msg": "QID=Q26832896, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:16:05.908345Z"
+    },
+    "AEE": {
+      "ok": true,
+      "msg": "QID=Q380580, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:16:09.442765Z"
+    },
+    "AEFC": {
+      "ok": true,
+      "msg": "QID=Q138529638, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:17:00.408072Z"
+    },
+    "AEG": {
+      "ok": true,
+      "msg": "QID=Q23787482, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:17:04.899252Z"
+    },
+    "AEO": {
+      "ok": true,
+      "msg": "QID=Q2842931, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-01T23:18:06.273327Z"
+    },
+    "AEON": {
+      "ok": true,
+      "msg": "QID=Q11286068, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:18:17.971998Z"
+    },
+    "AER": {
+      "ok": true,
+      "msg": "QID=Q58707, 2 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:21:27.096716Z"
+    },
+    "AERO": {
+      "ok": true,
+      "msg": "QID=Q201821, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:21:36.934896Z"
+    },
+    "AESI": {
+      "ok": true,
+      "msg": "QID=Q32059975, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:21:40.496728Z"
+    },
+    "AEXA": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:22:42.578659Z"
+    },
+    "AFG": {
+      "ok": true,
+      "msg": "QID=Q654953, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:22:58.641852Z"
+    },
+    "AG": {
+      "ok": true,
+      "msg": "QID=Q5453243, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-01T23:25:29.734244Z"
+    },
+    "AGBK": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:27:49.108785Z"
+    },
+    "AGI": {
+      "ok": true,
+      "msg": "QID=Q20312276, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:28:16.080771Z"
+    },
+    "AGM": {
+      "ok": true,
+      "msg": "QID=Q59662667, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:28:22.644300Z"
+    },
+    "AGM-A": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:28:27.757740Z"
+    },
+    "AGRO": {
+      "ok": true,
+      "msg": "QID=Q4400200, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:29:15.632342Z"
+    },
+    "AGX": {
+      "ok": true,
+      "msg": "QID=Q111384689, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:30:02.960074Z"
+    },
+    "AHR": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:32:55.808746Z"
+    },
+    "AHRT": {
+      "ok": true,
+      "msg": "QID=Q100140304, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:33:26.232503Z"
+    },
+    "AHT": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:36:13.168193Z"
+    },
+    "AII": {
+      "ok": true,
+      "msg": "QID=Q15177600, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:36:20.526073Z"
+    },
+    "AIIA": {
+      "ok": true,
+      "msg": "QID=Q98078735, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:36:34.613888Z"
+    },
+    "AIN": {
+      "ok": true,
+      "msg": "QID=Q23018189, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:37:18.742164Z"
+    },
+    "AIR": {
+      "ok": true,
+      "msg": "QID=Q2311, 2 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-01T23:37:52.942415Z"
+    },
+    "AIT": {
+      "ok": true,
+      "msg": "QID=Q14328110, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:40:50.423378Z"
+    },
+    "AIV": {
+      "ok": true,
+      "msg": "QID=Q293796, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-01T23:42:28.166114Z"
+    },
+    "AIZ": {
+      "ok": true,
+      "msg": "QID=Q204296, 4 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:42:36.462124Z"
+    },
+    "AJG": {
+      "ok": true,
+      "msg": "QID=Q4799191, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:44:14.114712Z"
+    },
+    "AKA": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:45:22.238077Z"
+    },
+    "AKO-A": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:45:56.138706Z"
+    },
+    "AKO-B": {
+      "ok": true,
+      "msg": "QID=Q86002186, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:47:08.347967Z"
+    },
+    "AKR": {
+      "ok": true,
+      "msg": "QID=Q1346135, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:49:05.815109Z"
+    },
+    "ALC": {
+      "ok": true,
+      "msg": "QID=Q684825, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-01T23:49:43.184629Z"
+    },
+    "ALG": {
+      "ok": true,
+      "msg": "QID=Q3621865, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-01T23:50:31.350290Z"
+    },
+    "ALH": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2026-12-01T23:51:10.722672Z"
+    }
+  }
+}

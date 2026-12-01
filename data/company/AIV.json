@@ -1,0 +1,27 @@
+{
+  "ticker": "AIV",
+  "qid": "Q293796",
+  "fetchedAt": "2026-12-01T23:42:28.165840Z",
+  "source": "wikidata",
+  "name": "Aimco",
+  "description": "company",
+  "website": "http://www.aimco.com/",
+  "isin": "US03748R1014",
+  "inception": "1975-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Denver",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Terry Considine"
+    }
+  ],
+  "products": [
+    {
+      "name": "apartment"
+    }
+  ],
+  "countries": []
+}

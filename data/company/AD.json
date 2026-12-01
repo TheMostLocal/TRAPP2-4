@@ -1,0 +1,32 @@
+{
+  "ticker": "AD",
+  "qid": "Q795473",
+  "fetchedAt": "2026-12-01T23:14:02.380772Z",
+  "source": "wikidata",
+  "name": "Ahold",
+  "description": "company",
+  "website": "http://www.ahold.com",
+  "isin": "NL0011794037",
+  "inception": "1887-01-01",
+  "employees": 85000,
+  "industry": "retail",
+  "headquarters": "Zaandam",
+  "executives": [
+    {
+      "name": "John Rishton",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Albert Heijn"
+    }
+  ],
+  "products": [
+    {
+      "name": "supermarket"
+    }
+  ],
+  "countries": []
+}

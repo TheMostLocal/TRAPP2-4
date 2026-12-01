@@ -1,0 +1,23 @@
+{
+  "ticker": "AEO",
+  "qid": "Q2842931",
+  "fetchedAt": "2026-12-01T23:18:06.273069Z",
+  "source": "wikidata",
+  "name": "American Eagle Outfitters",
+  "description": "American clothing, shoes, and accessories retailer",
+  "website": "https://www.ae.com/",
+  "isin": "US02553E1064",
+  "inception": "1977-01-01",
+  "employees": null,
+  "industry": "clothing industry",
+  "headquarters": "Pittsburgh",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "clothing"
+    }
+  ],
+  "countries": []
+}
