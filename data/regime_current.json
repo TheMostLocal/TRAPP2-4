@@ -4,9 +4,9 @@
   "confidence": 0.981,
   "scores": {
     "macro": 0.13,
-    "liquidity": -0.408,
-    "volatility": 0.273,
-    "valuation": -0.179,
+    "liquidity": -0.405,
+    "volatility": 0.066,
+    "valuation": -0.186,
     "trend": 0.291,
     "breadth": 0.273,
     "commodity": -0.276,
@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0714,
-    "risk_on_melt_up": 0.0038,
-    "inflation_shock": 0.0643,
-    "recession_fear": 0.0275,
-    "risk_off": 0.1896,
-    "neutral": 0.6434
+    "expansion": 0.0547,
+    "risk_on_melt_up": 0.0025,
+    "inflation_shock": 0.0751,
+    "recession_fear": 0.039,
+    "risk_off": 0.2369,
+    "neutral": 0.5918
   },
   "drivers": [
     {
@@ -40,9 +40,9 @@
     },
     {
       "signal": "liquidity",
-      "score": -0.408,
+      "score": -0.405,
       "confidence": 1.0,
-      "weight": 0.408,
+      "weight": 0.405,
       "direction": "bearish"
     },
     {
@@ -60,20 +60,20 @@
       "indpro_yoy": 0.0166
     },
     "liquidity": {
-      "t10y2y": 0.25,
-      "hy_spread": 3.77,
-      "hy_spread_z": 2.16,
+      "t10y2y": 0.19,
+      "hy_spread": 3.68,
+      "hy_spread_z": 1.91,
       "hyg_minus_lqd_1m": -0.012
     },
     "volatility": {
-      "vix_level": 26.8,
-      "vix9d_over_vix": 0.8541
+      "vix_level": 23.81,
+      "vix9d_over_vix": 0.9614
     },
     "valuation": {
       "spy_pe": 23.17,
       "earnings_yield": 0.0432,
-      "real_10y": 0.0077,
-      "fed_model_spread": 0.0355
+      "real_10y": 0.0086,
+      "fed_model_spread": 0.0346
     },
     "trend": {
       "spy_price": 728.32,
