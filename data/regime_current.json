@@ -46,10 +46,10 @@
       "direction": "bullish"
     },
     {
-      "signal": "volatility",
-      "score": 0.435,
+      "signal": "trend",
+      "score": 0.336,
       "confidence": 1.0,
-      "weight": 0.435,
+      "weight": 0.336,
       "direction": "bullish"
     }
   ],
@@ -61,13 +61,13 @@
     },
     "liquidity": {
       "t10y2y": 0.19,
-      "hy_spread": 3.6,
-      "hy_spread_z": 1.67,
+      "hy_spread": 3.51,
+      "hy_spread_z": 1.39,
       "hyg_minus_lqd_1m": -0.0018
     },
     "volatility": {
-      "vix_level": 21.96,
-      "vix9d_over_vix": 0.8839
+      "vix_level": 19.26,
+      "vix9d_over_vix": 1.0078
     },
     "valuation": {
       "spy_pe": 23.18,
