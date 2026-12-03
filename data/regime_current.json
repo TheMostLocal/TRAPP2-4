@@ -5,12 +5,12 @@
   "scores": {
     "macro": 0.13,
     "liquidity": -0.187,
-    "volatility": 0.007,
-    "valuation": -0.185,
+    "volatility": 0.436,
+    "valuation": -0.186,
     "trend": 0.336,
     "breadth": 0.636,
-    "commodity": -0.167,
-    "crypto": -0.757
+    "commodity": -0.142,
+    "crypto": -0.761
   },
   "signal_confidences": {
     "macro": 1.0,
@@ -23,19 +23,19 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.1343,
-    "risk_on_melt_up": 0.009,
-    "inflation_shock": 0.0662,
-    "recession_fear": 0.0162,
-    "risk_off": 0.1242,
-    "neutral": 0.65
+    "expansion": 0.2047,
+    "risk_on_melt_up": 0.0203,
+    "inflation_shock": 0.0422,
+    "recession_fear": 0.0065,
+    "risk_off": 0.0654,
+    "neutral": 0.6609
   },
   "drivers": [
     {
       "signal": "crypto",
-      "score": -0.757,
+      "score": -0.761,
       "confidence": 1.0,
-      "weight": 0.757,
+      "weight": 0.761,
       "direction": "bearish"
     },
     {
@@ -46,10 +46,10 @@
       "direction": "bullish"
     },
     {
-      "signal": "trend",
-      "score": 0.336,
+      "signal": "volatility",
+      "score": 0.436,
       "confidence": 1.0,
-      "weight": 0.336,
+      "weight": 0.436,
       "direction": "bullish"
     }
   ],
@@ -67,7 +67,7 @@
     },
     "volatility": {
       "vix_level": 19.26,
-      "vix9d_over_vix": 1.0078
+      "vix9d_over_vix": 0.9221
     },
     "valuation": {
       "spy_pe": 23.17,
@@ -87,19 +87,19 @@
       "n_total": 11
     },
     "commodity": {
-      "copper_60d_return": -0.1448,
-      "oil_60d_return": -0.0496,
-      "gold_oil_ratio": 41.656,
-      "gold_oil_zscore": -1.072,
+      "copper_60d_return": -0.1305,
+      "oil_60d_return": -0.0408,
+      "gold_oil_ratio": 41.984,
+      "gold_oil_zscore": -1.039,
       "n_components": 3
     },
     "crypto": {
-      "btc_30d_return": -0.2312,
-      "btc_pct_from_50dma": -0.1826,
-      "eth_30d_return": -0.2618,
+      "btc_30d_return": -0.238,
+      "btc_pct_from_50dma": -0.1764,
+      "eth_30d_return": -0.269,
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-03T00:07:11+00:00",
+  "computed_at": "2026-12-03T04:46:22+00:00",
   "inputs_complete": true
 }
