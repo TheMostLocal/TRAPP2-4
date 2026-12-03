@@ -70,10 +70,10 @@
       "vix9d_over_vix": 0.9663
     },
     "valuation": {
-      "spy_pe": 23.08,
+      "spy_pe": 23.07,
       "earnings_yield": 0.0433,
       "real_10y": 0.0098,
-      "fed_model_spread": 0.0335
+      "fed_model_spread": 0.0336
     },
     "trend": {
       "spy_price": 738.86,
