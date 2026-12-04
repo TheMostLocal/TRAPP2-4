@@ -6,7 +6,7 @@
     "macro": 0.169,
     "liquidity": -0.162,
     "volatility": 0.224,
-    "valuation": -0.196,
+    "valuation": -0.197,
     "trend": 0.308,
     "breadth": 0.636,
     "commodity": -0.212,
@@ -72,8 +72,8 @@
     "valuation": {
       "spy_pe": 23.17,
       "earnings_yield": 0.0432,
-      "real_10y": 0.0099,
-      "fed_model_spread": 0.0333
+      "real_10y": 0.01,
+      "fed_model_spread": 0.0332
     },
     "trend": {
       "spy_price": 739.18,

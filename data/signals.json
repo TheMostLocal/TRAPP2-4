@@ -40,8 +40,8 @@
       "note": {
         "spy_pe": 23.17,
         "earnings_yield": 0.0432,
-        "real_10y": 0.0099,
-        "fed_model_spread": 0.0333
+        "real_10y": 0.01,
+        "fed_model_spread": 0.0332
       }
     },
     "trend": {
