@@ -14,7 +14,7 @@
       }
     },
     "liquidity": {
-      "raw": -0.1341261012206712,
+      "raw": -0.13459400461145304,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
@@ -25,12 +25,12 @@
       }
     },
     "volatility": {
-      "raw": 0.2073435799782376,
+      "raw": 0.22355227518959964,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "vix_level": 18.38,
-        "vix9d_over_vix": 0.9788
+        "vix_level": 18.46,
+        "vix9d_over_vix": 0.9745
       }
     },
     "valuation": {
