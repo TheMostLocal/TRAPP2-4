@@ -70,7 +70,7 @@
       "vix9d_over_vix": 0.9788
     },
     "valuation": {
-      "spy_pe": 23.27,
+      "spy_pe": 23.28,
       "earnings_yield": 0.043,
       "real_10y": 0.0099,
       "fed_model_spread": 0.0331
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-04T16:37:10+00:00",
+  "computed_at": "2026-12-04T16:52:10+00:00",
   "inputs_complete": true
 }
