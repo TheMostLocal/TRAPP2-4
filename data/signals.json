@@ -14,11 +14,11 @@
       }
     },
     "liquidity": {
-      "raw": -0.13634832344289344,
+      "raw": -0.1341261012206712,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "t10y2y": 0.21,
+        "t10y2y": 0.22,
         "hy_spread": 3.48,
         "hy_spread_z": 1.3,
         "hyg_minus_lqd_1m": 0.0004
@@ -34,14 +34,14 @@
       }
     },
     "valuation": {
-      "raw": -0.22690792339328886,
+      "raw": -0.22770792339328888,
       "confidence": 0.85,
       "tier": "LIVE",
       "note": {
         "spy_pe": 23.52,
         "earnings_yield": 0.0425,
-        "real_10y": 0.0098,
-        "fed_model_spread": 0.0327
+        "real_10y": 0.0099,
+        "fed_model_spread": 0.0326
       }
     },
     "trend": {
