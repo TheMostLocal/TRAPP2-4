@@ -1,0 +1,23 @@
+{
+  "ticker": "AERO",
+  "fetchedAt": "2026-12-07T23:05:47.182873Z",
+  "people": [
+    {
+      "qid": "Q97199778",
+      "name": "Turkka Kuusisto",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q97199778",
+        "name": "Turkka Kuusisto",
+        "dateOfBirth": "1979-01-01",
+        "birthPlace": null,
+        "image": null,
+        "occupations": [],
+        "education": [],
+        "employers": [],
+        "positions": []
+      }
+    }
+  ]
+}

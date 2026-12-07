@@ -1,0 +1,30 @@
+{
+  "qid": "Q1490424",
+  "name": "Gabriele Kotsis",
+  "dateOfBirth": "1967-10-29",
+  "birthPlace": "Vienna",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gabriele%20Kotsis%202014.jpg",
+  "occupations": [
+    "university teacher",
+    "computer scientist"
+  ],
+  "education": [
+    "University of Vienna"
+  ],
+  "employers": [
+    {
+      "company": "Johannes Kepler University Linz",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "University of Vienna",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

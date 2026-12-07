@@ -1,0 +1,34 @@
+{
+  "qid": "Q20085773",
+  "name": "Cherri M. Pancake",
+  "dateOfBirth": null,
+  "birthPlace": null,
+  "image": null,
+  "occupations": [
+    "ethnographer",
+    "university teacher",
+    "computer scientist"
+  ],
+  "education": [
+    "Cornell University College of Human Ecology",
+    "Auburn University"
+  ],
+  "employers": [
+    {
+      "company": "Oregon State University",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [
+    {
+      "title": "chairperson",
+      "company": null,
+      "start": "2018-07-01",
+      "end": "2020-06-30"
+    }
+  ],
+  "currentTickers": [
+    "ACM"
+  ]
+}

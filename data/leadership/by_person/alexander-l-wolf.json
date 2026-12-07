@@ -1,0 +1,44 @@
+{
+  "qid": "Q17102488",
+  "name": "Alexander L. Wolf",
+  "dateOfBirth": "1956-09-12",
+  "birthPlace": "New York City",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alw-portrait-2014.jpg",
+  "occupations": [
+    "university teacher",
+    "computer scientist"
+  ],
+  "education": [
+    "Stuyvesant High School",
+    "Queens College",
+    "University of Massachusetts Amherst"
+  ],
+  "employers": [
+    {
+      "company": "University of California, Santa Cruz",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Universit\u00e0 della Svizzera italiana",
+      "start": "2004-08-01",
+      "end": "2006-12-31"
+    },
+    {
+      "company": "Imperial College London",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [
+    {
+      "title": "president",
+      "company": null,
+      "start": "2014-07-01",
+      "end": null
+    }
+  ],
+  "currentTickers": [
+    "ACM"
+  ]
+}

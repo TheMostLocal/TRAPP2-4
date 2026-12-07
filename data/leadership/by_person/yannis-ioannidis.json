@@ -1,0 +1,34 @@
+{
+  "qid": "Q62729010",
+  "name": "Yannis Ioannidis",
+  "dateOfBirth": "1959-01-01",
+  "birthPlace": "Istanbul",
+  "image": null,
+  "occupations": [
+    "university teacher",
+    "computer scientist"
+  ],
+  "education": [
+    "National Technical University of Athens",
+    "University of California, Berkeley",
+    "Harvard University"
+  ],
+  "employers": [
+    {
+      "company": "National and Kapodistrian University of Athens",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [
+    {
+      "title": "president",
+      "company": null,
+      "start": "2022-07-01",
+      "end": null
+    }
+  ],
+  "currentTickers": [
+    "ACM"
+  ]
+}
