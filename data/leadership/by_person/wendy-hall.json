@@ -1,0 +1,58 @@
+{
+  "qid": "Q11626",
+  "name": "Wendy Hall",
+  "dateOfBirth": "1952-10-25",
+  "birthPlace": "London",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wendy%20hall%202011.jpg",
+  "occupations": [
+    "university teacher",
+    "mathematician",
+    "computer scientist"
+  ],
+  "education": [
+    "City, University of London",
+    "University of Southampton",
+    "The Ellen Wilkinson School for Girls"
+  ],
+  "employers": [
+    {
+      "company": "Oxford Brookes University",
+      "start": "1977-01-01",
+      "end": "1978-01-01"
+    },
+    {
+      "company": "La Sainte Union College of Higher Education",
+      "start": "1978-01-01",
+      "end": "1984-01-01"
+    },
+    {
+      "company": "University of Southampton",
+      "start": "2010-01-01",
+      "end": "2014-01-01"
+    },
+    {
+      "company": "University of Southampton",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "University of Southampton",
+      "start": "2002-01-01",
+      "end": "2007-01-01"
+    },
+    {
+      "company": "University of Southampton",
+      "start": "1984-01-01",
+      "end": "1994-01-01"
+    },
+    {
+      "company": "University of Southampton",
+      "start": "1994-01-01",
+      "end": "2017-01-01"
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

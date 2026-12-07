@@ -1,0 +1,144 @@
+{
+  "ticker": "AIZ",
+  "fetchedAt": "2026-12-07T23:05:47.184076Z",
+  "people": [
+    {
+      "qid": "Q7287915",
+      "name": "Ralph Norris",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q7287915",
+        "name": "Ralph Norris",
+        "dateOfBirth": "1949-01-01",
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "banker"
+        ],
+        "education": [
+          "Lynfield College"
+        ],
+        "employers": [
+          {
+            "company": "Commonwealth Bank",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Air New Zealand",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "ASB Bank",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q70426295",
+      "name": "Greg Foran",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q70426295",
+        "name": "Greg Foran",
+        "dateOfBirth": "1961-07-22",
+        "birthPlace": null,
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Greg%20Foran%201.12.2022%20%28cropped%29.jpg",
+        "occupations": [
+          "chief executive officer"
+        ],
+        "education": [],
+        "employers": [
+          {
+            "company": "Air New Zealand",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q7340146",
+      "name": "Rob Fyfe",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q7340146",
+        "name": "Rob Fyfe",
+        "dateOfBirth": "1961-05-06",
+        "birthPlace": "Christchurch",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rob%20Fyfe%20CNZM%20%28cropped%29.jpg",
+        "occupations": [
+          "engineer"
+        ],
+        "education": [
+          "Burnside High School",
+          "University of Canterbury"
+        ],
+        "employers": [],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q74370310",
+      "name": "Christopher Luxon",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q74370310",
+        "name": "Christopher Luxon",
+        "dateOfBirth": "1970-07-19",
+        "birthPlace": "Christchurch",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Luxon%202025%20%28mid%20cropped%29.jpg",
+        "occupations": [
+          "political candidate",
+          "chief executive officer",
+          "politician"
+        ],
+        "education": [
+          "Howick College",
+          "University of Canterbury"
+        ],
+        "employers": [
+          {
+            "company": "Air New Zealand",
+            "start": "2011-01-01",
+            "end": "2019-01-01"
+          },
+          {
+            "company": "Unilever",
+            "start": "1993-01-01",
+            "end": "2011-01-01"
+          }
+        ],
+        "positions": [
+          {
+            "title": "Member of the New Zealand Parliament",
+            "company": null,
+            "start": "2020-10-17",
+            "end": null
+          },
+          {
+            "title": "Prime Minister of New Zealand",
+            "company": null,
+            "start": "2023-11-27",
+            "end": null
+          },
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2012-12-01",
+            "end": "2019-09-01"
+          }
+        ]
+      }
+    }
+  ]
+}

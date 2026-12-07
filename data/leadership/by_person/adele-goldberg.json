@@ -1,0 +1,30 @@
+{
+  "qid": "Q11605",
+  "name": "Adele Goldberg",
+  "dateOfBirth": "1945-07-07",
+  "birthPlace": "Cleveland",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adele%20Goldberg%20at%20PyCon%202007.jpg",
+  "occupations": [
+    "programmer",
+    "computer scientist"
+  ],
+  "education": [
+    "University of Michigan College of Literature, Science, and the Arts"
+  ],
+  "employers": [
+    {
+      "company": "Palo Alto Research Center",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "IBM",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

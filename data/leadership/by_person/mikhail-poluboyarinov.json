@@ -1,0 +1,26 @@
+{
+  "qid": "Q109492715",
+  "name": "Mikhail Poluboyarinov",
+  "dateOfBirth": "1966-04-02",
+  "birthPlace": "Moscow",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mikhail%20Poluboyarinov.jpg",
+  "occupations": [
+    "economist",
+    "businessperson",
+    "business executive"
+  ],
+  "education": [
+    "Finance University under the Government of the Russian Federation"
+  ],
+  "employers": [
+    {
+      "company": "Aeroflot",
+      "start": null,
+      "end": "2022-04-08"
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "AER"
+  ]
+}

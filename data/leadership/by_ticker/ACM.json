@@ -1,0 +1,702 @@
+{
+  "ticker": "ACM",
+  "fetchedAt": "2026-12-07T23:05:47.181510Z",
+  "people": [
+    {
+      "qid": "Q18619030",
+      "name": "Vicki Lynne Hanson",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q18619030",
+        "name": "Vicki Lynne Hanson",
+        "dateOfBirth": "1951-12-17",
+        "birthPlace": "Indianapolis",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicki%20l%20hanson%20photo%201.png",
+        "occupations": [
+          "computer scientist"
+        ],
+        "education": [
+          "University of Colorado",
+          "University of Oregon",
+          "University of Colorado Boulder"
+        ],
+        "employers": [
+          {
+            "company": "University of Dundee",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Rochester Institute of Technology",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q17102488",
+      "name": "Alexander L. Wolf",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q17102488",
+        "name": "Alexander L. Wolf",
+        "dateOfBirth": "1956-09-12",
+        "birthPlace": "New York City",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alw-portrait-2014.jpg",
+        "occupations": [
+          "university teacher",
+          "computer scientist"
+        ],
+        "education": [
+          "Stuyvesant High School",
+          "Queens College",
+          "University of Massachusetts Amherst"
+        ],
+        "employers": [
+          {
+            "company": "University of California, Santa Cruz",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Universit\u00e0 della Svizzera italiana",
+            "start": "2004-08-01",
+            "end": "2006-12-31"
+          },
+          {
+            "company": "Imperial College London",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "president",
+            "company": null,
+            "start": "2014-07-01",
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q5361347",
+      "name": "Elisa Bertino",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q5361347",
+        "name": "Elisa Bertino",
+        "dateOfBirth": "1957-03-27",
+        "birthPlace": "Rome",
+        "image": null,
+        "occupations": [
+          "university teacher",
+          "computer scientist"
+        ],
+        "education": [
+          "University of Pisa"
+        ],
+        "employers": [
+          {
+            "company": "University of Genoa",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Purdue University",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "University of Milan",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q5216902",
+      "name": "Daniel D. McCracken",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q5216902",
+        "name": "Daniel D. McCracken",
+        "dateOfBirth": "1930-07-23",
+        "birthPlace": "Judith Basin County",
+        "image": null,
+        "occupations": [
+          "computer scientist"
+        ],
+        "education": [
+          "Union Theological Seminary",
+          "Central Washington University",
+          "Courant Institute School of Mathematics, Computing, and Data Science"
+        ],
+        "employers": [],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q1490424",
+      "name": "Gabriele Kotsis",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q1490424",
+        "name": "Gabriele Kotsis",
+        "dateOfBirth": "1967-10-29",
+        "birthPlace": "Vienna",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gabriele%20Kotsis%202014.jpg",
+        "occupations": [
+          "university teacher",
+          "computer scientist"
+        ],
+        "education": [
+          "University of Vienna"
+        ],
+        "employers": [
+          {
+            "company": "Johannes Kepler University Linz",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "University of Vienna",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q96097234",
+      "name": "Walter M. Carlson",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q96097234",
+        "name": "Walter M. Carlson",
+        "dateOfBirth": "1916-01-01",
+        "birthPlace": "Denver",
+        "image": null,
+        "occupations": [
+          "industrial engineer"
+        ],
+        "education": [
+          "University of Colorado"
+        ],
+        "employers": [
+          {
+            "company": "DuPont",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Association for Computing Machinery",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q96096392",
+      "name": "John W. Carr",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q96096392",
+        "name": "John W. Carr",
+        "dateOfBirth": "1923-05-16",
+        "birthPlace": "Durham",
+        "image": null,
+        "occupations": [
+          "university teacher",
+          "computer scientist"
+        ],
+        "education": [
+          "Massachusetts Institute of Technology",
+          "Duke University"
+        ],
+        "employers": [
+          {
+            "company": "University of Michigan",
+            "start": "1953-01-01",
+            "end": "1957-01-01"
+          },
+          {
+            "company": "University of North Carolina at Chapel Hill",
+            "start": "1957-01-01",
+            "end": "1962-01-01"
+          },
+          {
+            "company": "University of Pennsylvania",
+            "start": "1963-01-01",
+            "end": "1993-01-01"
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q96080310",
+      "name": "David H. Brandin",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q96080310",
+        "name": "David H. Brandin",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "novelist",
+          "computer scientist"
+        ],
+        "education": [],
+        "employers": [],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q62729010",
+      "name": "Yannis Ioannidis",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q62729010",
+        "name": "Yannis Ioannidis",
+        "dateOfBirth": "1959-01-01",
+        "birthPlace": "Istanbul",
+        "image": null,
+        "occupations": [
+          "university teacher",
+          "computer scientist"
+        ],
+        "education": [
+          "National Technical University of Athens",
+          "University of California, Berkeley",
+          "Harvard University"
+        ],
+        "employers": [
+          {
+            "company": "National and Kapodistrian University of Athens",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "president",
+            "company": null,
+            "start": "2022-07-01",
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q20085773",
+      "name": "Cherri M. Pancake",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q20085773",
+        "name": "Cherri M. Pancake",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "ethnographer",
+          "university teacher",
+          "computer scientist"
+        ],
+        "education": [
+          "Cornell University College of Human Ecology",
+          "Auburn University"
+        ],
+        "employers": [
+          {
+            "company": "Oregon State University",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "chairperson",
+            "company": null,
+            "start": "2018-07-01",
+            "end": "2020-06-30"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q92743",
+      "name": "Vint Cerf",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q92743",
+        "name": "Vint Cerf",
+        "dateOfBirth": "1943-06-23",
+        "birthPlace": "New Haven",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Vint%20Cerf%20ForMemRS.jpg",
+        "occupations": [
+          "university teacher",
+          "technology evangelist",
+          "engineer",
+          "computer scientist"
+        ],
+        "education": [
+          "University of California, Los Angeles",
+          "Van Nuys High School",
+          "Stanford University"
+        ],
+        "employers": [
+          {
+            "company": "Defense Advanced Research Projects Agency",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Google",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "IBM",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Stanford University",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q14250",
+      "name": "Barbara Simons",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q14250",
+        "name": "Barbara Simons",
+        "dateOfBirth": "1941-01-26",
+        "birthPlace": "Boston",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Barbara%20Simons%201.jpg",
+        "occupations": [
+          "computer scientist"
+        ],
+        "education": [
+          "University of California, Berkeley",
+          "Wellesley College"
+        ],
+        "employers": [
+          {
+            "company": "IBM Almaden Research Center",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "president",
+            "company": null,
+            "start": null,
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q92976",
+      "name": "Stuart Feldman",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q92976",
+        "name": "Stuart Feldman",
+        "dateOfBirth": "2000-01-01",
+        "birthPlace": null,
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stuart%20Feldman%202007%20retouched.jpg",
+        "occupations": [
+          "mathematician",
+          "engineer",
+          "computer scientist"
+        ],
+        "education": [
+          "Massachusetts Institute of Technology",
+          "Princeton University"
+        ],
+        "employers": [
+          {
+            "company": "Schmidt Sciences",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Google",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q92774",
+      "name": "Stephen R. Bourne",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q92774",
+        "name": "Stephen R. Bourne",
+        "dateOfBirth": "1944-01-07",
+        "birthPlace": "United Kingdom",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Bourne%20at%20SDWest2005.hires.jpg",
+        "occupations": [
+          "computer scientist"
+        ],
+        "education": [
+          "Trinity College",
+          "King's College London",
+          "University of Cambridge"
+        ],
+        "employers": [
+          {
+            "company": "Bell Labs",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Digital Equipment Corporation",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q14232",
+      "name": "Jean E. Sammet",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q14232",
+        "name": "Jean E. Sammet",
+        "dateOfBirth": "1928-03-23",
+        "birthPlace": "New York City",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Sammet%20UMD%201979.jpg",
+        "occupations": [
+          "mathematician",
+          "computer scientist"
+        ],
+        "education": [
+          "Columbia University",
+          "University of Illinois Urbana-Champaign",
+          "Mount Holyoke College"
+        ],
+        "employers": [
+          {
+            "company": "MetLife",
+            "start": "1951-01-01",
+            "end": "1952-01-01"
+          },
+          {
+            "company": "IBM",
+            "start": "1962-01-01",
+            "end": "1988-12-01"
+          },
+          {
+            "company": "Barnard College",
+            "start": "1952-01-01",
+            "end": "1953-01-01"
+          },
+          {
+            "company": "Sperry Corporation",
+            "start": "1953-01-01",
+            "end": "1958-01-01"
+          },
+          {
+            "company": "Sylvania Electric Products",
+            "start": "1958-01-01",
+            "end": "1961-01-01"
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q11754",
+      "name": "Maria Klawe",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q11754",
+        "name": "Maria Klawe",
+        "dateOfBirth": "1951-06-23",
+        "birthPlace": "Toronto",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Klawe%202015.jpg",
+        "occupations": [
+          "mathematician",
+          "university teacher",
+          "computer scientist",
+          "academic administrator"
+        ],
+        "education": [
+          "Strathcona Composite High School",
+          "University of Alberta"
+        ],
+        "employers": [
+          {
+            "company": "University of Toronto",
+            "start": "1978-01-01",
+            "end": "1980-01-01"
+          },
+          {
+            "company": "IBM",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "University of British Columbia",
+            "start": "1988-01-01",
+            "end": "2002-01-01"
+          },
+          {
+            "company": "University of Alberta",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Oakland University",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Harvey Mudd College",
+            "start": "2006-01-01",
+            "end": null
+          },
+          {
+            "company": "Princeton University",
+            "start": "2002-01-01",
+            "end": "2006-01-01"
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q11626",
+      "name": "Wendy Hall",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q11626",
+        "name": "Wendy Hall",
+        "dateOfBirth": "1952-10-25",
+        "birthPlace": "London",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wendy%20hall%202011.jpg",
+        "occupations": [
+          "university teacher",
+          "mathematician",
+          "computer scientist"
+        ],
+        "education": [
+          "City, University of London",
+          "University of Southampton",
+          "The Ellen Wilkinson School for Girls"
+        ],
+        "employers": [
+          {
+            "company": "Oxford Brookes University",
+            "start": "1977-01-01",
+            "end": "1978-01-01"
+          },
+          {
+            "company": "La Sainte Union College of Higher Education",
+            "start": "1978-01-01",
+            "end": "1984-01-01"
+          },
+          {
+            "company": "University of Southampton",
+            "start": "2010-01-01",
+            "end": "2014-01-01"
+          },
+          {
+            "company": "University of Southampton",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "University of Southampton",
+            "start": "2002-01-01",
+            "end": "2007-01-01"
+          },
+          {
+            "company": "University of Southampton",
+            "start": "1984-01-01",
+            "end": "1994-01-01"
+          },
+          {
+            "company": "University of Southampton",
+            "start": "1994-01-01",
+            "end": "2017-01-01"
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q11605",
+      "name": "Adele Goldberg",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q11605",
+        "name": "Adele Goldberg",
+        "dateOfBirth": "1945-07-07",
+        "birthPlace": "Cleveland",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adele%20Goldberg%20at%20PyCon%202007.jpg",
+        "occupations": [
+          "programmer",
+          "computer scientist"
+        ],
+        "education": [
+          "University of Michigan College of Literature, Science, and the Arts"
+        ],
+        "employers": [
+          {
+            "company": "Palo Alto Research Center",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "IBM",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    }
+  ]
+}

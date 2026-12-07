@@ -1,0 +1,32 @@
+{
+  "qid": "Q14250",
+  "name": "Barbara Simons",
+  "dateOfBirth": "1941-01-26",
+  "birthPlace": "Boston",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Barbara%20Simons%201.jpg",
+  "occupations": [
+    "computer scientist"
+  ],
+  "education": [
+    "University of California, Berkeley",
+    "Wellesley College"
+  ],
+  "employers": [
+    {
+      "company": "IBM Almaden Research Center",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [
+    {
+      "title": "president",
+      "company": null,
+      "start": null,
+      "end": null
+    }
+  ],
+  "currentTickers": [
+    "ACM"
+  ]
+}

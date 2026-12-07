@@ -1,0 +1,44 @@
+{
+  "qid": "Q92743",
+  "name": "Vint Cerf",
+  "dateOfBirth": "1943-06-23",
+  "birthPlace": "New Haven",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Vint%20Cerf%20ForMemRS.jpg",
+  "occupations": [
+    "university teacher",
+    "technology evangelist",
+    "engineer",
+    "computer scientist"
+  ],
+  "education": [
+    "University of California, Los Angeles",
+    "Van Nuys High School",
+    "Stanford University"
+  ],
+  "employers": [
+    {
+      "company": "Defense Advanced Research Projects Agency",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Google",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "IBM",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Stanford University",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

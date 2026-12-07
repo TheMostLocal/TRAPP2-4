@@ -1,0 +1,31 @@
+{
+  "qid": "Q18619030",
+  "name": "Vicki Lynne Hanson",
+  "dateOfBirth": "1951-12-17",
+  "birthPlace": "Indianapolis",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicki%20l%20hanson%20photo%201.png",
+  "occupations": [
+    "computer scientist"
+  ],
+  "education": [
+    "University of Colorado",
+    "University of Oregon",
+    "University of Colorado Boulder"
+  ],
+  "employers": [
+    {
+      "company": "University of Dundee",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Rochester Institute of Technology",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

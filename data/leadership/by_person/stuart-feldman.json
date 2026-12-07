@@ -1,0 +1,32 @@
+{
+  "qid": "Q92976",
+  "name": "Stuart Feldman",
+  "dateOfBirth": "2000-01-01",
+  "birthPlace": null,
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stuart%20Feldman%202007%20retouched.jpg",
+  "occupations": [
+    "mathematician",
+    "engineer",
+    "computer scientist"
+  ],
+  "education": [
+    "Massachusetts Institute of Technology",
+    "Princeton University"
+  ],
+  "employers": [
+    {
+      "company": "Schmidt Sciences",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Google",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

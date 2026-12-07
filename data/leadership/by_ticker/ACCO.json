@@ -1,0 +1,51 @@
+{
+  "ticker": "ACCO",
+  "fetchedAt": "2026-12-07T23:05:47.181118Z",
+  "people": [
+    {
+      "qid": "Q2830557",
+      "name": "Alan Miller",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q2830557",
+        "name": "Alan Miller",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "video game designer",
+          "programmer",
+          "engineer"
+        ],
+        "education": [
+          "University of California, Berkeley",
+          "University of California, Berkeley College of Engineering"
+        ],
+        "employers": [
+          {
+            "company": "Skyworks Interactive",
+            "start": "2001-09-01",
+            "end": "2005-01-01"
+          },
+          {
+            "company": "Accolade",
+            "start": "1984-01-01",
+            "end": "1994-01-01"
+          },
+          {
+            "company": "Atari, Inc.",
+            "start": "1977-02-01",
+            "end": null
+          },
+          {
+            "company": "Mob Entertainment",
+            "start": "2023-11-01",
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    }
+  ]
+}

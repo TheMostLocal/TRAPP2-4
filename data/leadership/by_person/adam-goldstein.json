@@ -1,0 +1,26 @@
+{
+  "qid": "Q123005060",
+  "name": "Adam Goldstein",
+  "dateOfBirth": "1979-07-13",
+  "birthPlace": "Tampa",
+  "image": null,
+  "occupations": [
+    "entrepreneur"
+  ],
+  "education": [
+    "University of Florida"
+  ],
+  "employers": [],
+  "positions": [
+    {
+      "title": "chief executive officer",
+      "company": null,
+      "start": null,
+      "end": null
+    }
+  ],
+  "currentTickers": [
+    "ACHR",
+    "ACHR"
+  ]
+}
