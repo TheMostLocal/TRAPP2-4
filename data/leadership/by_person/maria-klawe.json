@@ -1,0 +1,58 @@
+{
+  "qid": "Q11754",
+  "name": "Maria Klawe",
+  "dateOfBirth": "1951-06-23",
+  "birthPlace": "Toronto",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Klawe%202015.jpg",
+  "occupations": [
+    "mathematician",
+    "university teacher",
+    "computer scientist",
+    "academic administrator"
+  ],
+  "education": [
+    "Strathcona Composite High School",
+    "University of Alberta"
+  ],
+  "employers": [
+    {
+      "company": "University of Toronto",
+      "start": "1978-01-01",
+      "end": "1980-01-01"
+    },
+    {
+      "company": "IBM",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "University of British Columbia",
+      "start": "1988-01-01",
+      "end": "2002-01-01"
+    },
+    {
+      "company": "University of Alberta",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Oakland University",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Harvey Mudd College",
+      "start": "2006-01-01",
+      "end": null
+    },
+    {
+      "company": "Princeton University",
+      "start": "2002-01-01",
+      "end": "2006-01-01"
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

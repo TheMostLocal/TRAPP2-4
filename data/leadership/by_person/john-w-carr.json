@@ -1,0 +1,36 @@
+{
+  "qid": "Q96096392",
+  "name": "John W. Carr",
+  "dateOfBirth": "1923-05-16",
+  "birthPlace": "Durham",
+  "image": null,
+  "occupations": [
+    "university teacher",
+    "computer scientist"
+  ],
+  "education": [
+    "Massachusetts Institute of Technology",
+    "Duke University"
+  ],
+  "employers": [
+    {
+      "company": "University of Michigan",
+      "start": "1953-01-01",
+      "end": "1957-01-01"
+    },
+    {
+      "company": "University of North Carolina at Chapel Hill",
+      "start": "1957-01-01",
+      "end": "1962-01-01"
+    },
+    {
+      "company": "University of Pennsylvania",
+      "start": "1963-01-01",
+      "end": "1993-01-01"
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

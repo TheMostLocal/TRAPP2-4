@@ -1,0 +1,29 @@
+{
+  "qid": "Q96097234",
+  "name": "Walter M. Carlson",
+  "dateOfBirth": "1916-01-01",
+  "birthPlace": "Denver",
+  "image": null,
+  "occupations": [
+    "industrial engineer"
+  ],
+  "education": [
+    "University of Colorado"
+  ],
+  "employers": [
+    {
+      "company": "DuPont",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Association for Computing Machinery",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

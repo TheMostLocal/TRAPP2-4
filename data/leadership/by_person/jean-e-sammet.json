@@ -1,0 +1,47 @@
+{
+  "qid": "Q14232",
+  "name": "Jean E. Sammet",
+  "dateOfBirth": "1928-03-23",
+  "birthPlace": "New York City",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Sammet%20UMD%201979.jpg",
+  "occupations": [
+    "mathematician",
+    "computer scientist"
+  ],
+  "education": [
+    "Columbia University",
+    "University of Illinois Urbana-Champaign",
+    "Mount Holyoke College"
+  ],
+  "employers": [
+    {
+      "company": "MetLife",
+      "start": "1951-01-01",
+      "end": "1952-01-01"
+    },
+    {
+      "company": "IBM",
+      "start": "1962-01-01",
+      "end": "1988-12-01"
+    },
+    {
+      "company": "Barnard College",
+      "start": "1952-01-01",
+      "end": "1953-01-01"
+    },
+    {
+      "company": "Sperry Corporation",
+      "start": "1953-01-01",
+      "end": "1958-01-01"
+    },
+    {
+      "company": "Sylvania Electric Products",
+      "start": "1958-01-01",
+      "end": "1961-01-01"
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

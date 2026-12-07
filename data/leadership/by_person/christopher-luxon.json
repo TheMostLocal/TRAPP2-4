@@ -1,0 +1,51 @@
+{
+  "qid": "Q74370310",
+  "name": "Christopher Luxon",
+  "dateOfBirth": "1970-07-19",
+  "birthPlace": "Christchurch",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Luxon%202025%20%28mid%20cropped%29.jpg",
+  "occupations": [
+    "political candidate",
+    "chief executive officer",
+    "politician"
+  ],
+  "education": [
+    "Howick College",
+    "University of Canterbury"
+  ],
+  "employers": [
+    {
+      "company": "Air New Zealand",
+      "start": "2011-01-01",
+      "end": "2019-01-01"
+    },
+    {
+      "company": "Unilever",
+      "start": "1993-01-01",
+      "end": "2011-01-01"
+    }
+  ],
+  "positions": [
+    {
+      "title": "Member of the New Zealand Parliament",
+      "company": null,
+      "start": "2020-10-17",
+      "end": null
+    },
+    {
+      "title": "Prime Minister of New Zealand",
+      "company": null,
+      "start": "2023-11-27",
+      "end": null
+    },
+    {
+      "title": "chief executive officer",
+      "company": null,
+      "start": "2012-12-01",
+      "end": "2019-09-01"
+    }
+  ],
+  "currentTickers": [
+    "AIZ"
+  ]
+}

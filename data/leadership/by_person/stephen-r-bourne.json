@@ -1,0 +1,31 @@
+{
+  "qid": "Q92774",
+  "name": "Stephen R. Bourne",
+  "dateOfBirth": "1944-01-07",
+  "birthPlace": "United Kingdom",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Bourne%20at%20SDWest2005.hires.jpg",
+  "occupations": [
+    "computer scientist"
+  ],
+  "education": [
+    "Trinity College",
+    "King's College London",
+    "University of Cambridge"
+  ],
+  "employers": [
+    {
+      "company": "Bell Labs",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Digital Equipment Corporation",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}

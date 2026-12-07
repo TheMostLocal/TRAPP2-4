@@ -1,0 +1,101 @@
+{
+  "ticker": "ACHR",
+  "fetchedAt": "2026-12-07T23:05:47.181363Z",
+  "people": [
+    {
+      "qid": "Q123005060",
+      "name": "Adam Goldstein",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q123005060",
+        "name": "Adam Goldstein",
+        "dateOfBirth": "1979-07-13",
+        "birthPlace": "Tampa",
+        "image": null,
+        "occupations": [
+          "entrepreneur"
+        ],
+        "education": [
+          "University of Florida"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": null,
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q123005060",
+      "name": "Adam Goldstein",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q123005060",
+        "name": "Adam Goldstein",
+        "dateOfBirth": "1979-07-13",
+        "birthPlace": "Tampa",
+        "image": null,
+        "occupations": [
+          "entrepreneur"
+        ],
+        "education": [
+          "University of Florida"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": null,
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q117788077",
+      "name": "Brett Adcock",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q117788077",
+        "name": "Brett Adcock",
+        "dateOfBirth": "1986-01-01",
+        "birthPlace": null,
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brett%20Adcock%2001.jpg",
+        "occupations": [
+          "business executive",
+          "innovator",
+          "entrepreneur"
+        ],
+        "education": [
+          "University of Florida"
+        ],
+        "employers": [
+          {
+            "company": "Figure AI",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Archer Aviation",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Vettery",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    }
+  ]
+}

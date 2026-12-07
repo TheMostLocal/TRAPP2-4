@@ -1,0 +1,27 @@
+{
+  "qid": "Q3081413",
+  "name": "Albert Heijn",
+  "dateOfBirth": "1927-01-25",
+  "birthPlace": "Zaandam",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Albert%20en%20Gerrit-Jan%20voor%20het%20AH%20Museum%20aan%20de%20Zaanse%20Schans.jpg",
+  "occupations": [
+    "entrepreneur"
+  ],
+  "education": [],
+  "employers": [
+    {
+      "company": "Albert Heijn",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Ahold",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "AD"
+  ]
+}

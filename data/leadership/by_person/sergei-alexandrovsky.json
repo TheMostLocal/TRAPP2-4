@@ -1,0 +1,27 @@
+{
+  "qid": "Q4448394",
+  "name": "Sergei Alexandrovsky",
+  "dateOfBirth": "1976-09-09",
+  "birthPlace": "Moscow",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sergey%20Alexandrovsky%20%282023%29.jpg",
+  "occupations": [
+    "manager"
+  ],
+  "education": [],
+  "employers": [
+    {
+      "company": "Aeroflot",
+      "start": "2022-04-08",
+      "end": null
+    },
+    {
+      "company": "Rossiya",
+      "start": "2016-01-01",
+      "end": "2022-04-08"
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "AER"
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "generatedAt": "2026-12-07T23:05:47.187169Z",
+  "totalPeople": 32,
+  "totalTickers": 8,
+  "lastRangeFilter": "A-G",
+  "thisRunPeople": 32,
+  "thisRunTickers": 54,
+  "index": [
+    {
+      "qid": "Q2830557",
+      "name": "Alan Miller",
+      "slug": "alan-miller",
+      "tickers": [
+        "ACCO"
+      ],
+      "positionsCount": 0,
+      "employersCount": 4
+    },
+    {
+      "qid": "Q123005060",
+      "name": "Adam Goldstein",
+      "slug": "adam-goldstein",
+      "tickers": [
+        "ACHR",
+        "ACHR"
+      ],
+      "positionsCount": 1,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q117788077",
+      "name": "Brett Adcock",
+      "slug": "brett-adcock",
+      "tickers": [
+        "ACHR"
+      ],
+      "positionsCount": 0,
+      "employersCount": 3
+    },
+    {
+      "qid": "Q18619030",
+      "name": "Vicki Lynne Hanson",
+      "slug": "vicki-lynne-hanson",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    },
+    {
+      "qid": "Q17102488",
+      "name": "Alexander L. Wolf",
+      "slug": "alexander-l-wolf",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 1,
+      "employersCount": 3
+    },
+    {
+      "qid": "Q5361347",
+      "name": "Elisa Bertino",
+      "slug": "elisa-bertino",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 3
+    },
+    {
+      "qid": "Q5216902",
+      "name": "Daniel D. McCracken",
+      "slug": "daniel-d-mccracken",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q1490424",
+      "name": "Gabriele Kotsis",
+      "slug": "gabriele-kotsis",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    },
+    {
+      "qid": "Q96097234",
+      "name": "Walter M. Carlson",
+      "slug": "walter-m-carlson",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    },
+    {
+      "qid": "Q96096392",
+      "name": "John W. Carr",
+      "slug": "john-w-carr",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 3
+    },
+    {
+      "qid": "Q96080310",
+      "name": "David H. Brandin",
+      "slug": "david-h-brandin",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q62729010",
+      "name": "Yannis Ioannidis",
+      "slug": "yannis-ioannidis",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 1,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q20085773",
+      "name": "Cherri M. Pancake",
+      "slug": "cherri-m-pancake",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 1,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q92743",
+      "name": "Vint Cerf",
+      "slug": "vint-cerf",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 4
+    },
+    {
+      "qid": "Q14250",
+      "name": "Barbara Simons",
+      "slug": "barbara-simons",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 1,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q92976",
+      "name": "Stuart Feldman",
+      "slug": "stuart-feldman",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    },
+    {
+      "qid": "Q92774",
+      "name": "Stephen R. Bourne",
+      "slug": "stephen-r-bourne",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    },
+    {
+      "qid": "Q14232",
+      "name": "Jean E. Sammet",
+      "slug": "jean-e-sammet",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 5
+    },
+    {
+      "qid": "Q11754",
+      "name": "Maria Klawe",
+      "slug": "maria-klawe",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 7
+    },
+    {
+      "qid": "Q11626",
+      "name": "Wendy Hall",
+      "slug": "wendy-hall",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 7
+    },
+    {
+      "qid": "Q11605",
+      "name": "Adele Goldberg",
+      "slug": "adele-goldberg",
+      "tickers": [
+        "ACM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    },
+    {
+      "qid": "Q6254989",
+      "name": "John Rishton",
+      "slug": "john-rishton",
+      "tickers": [
+        "AD"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q3081413",
+      "name": "Albert Heijn",
+      "slug": "albert-heijn",
+      "tickers": [
+        "AD"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    },
+    {
+      "qid": "Q109492715",
+      "name": "Mikhail Poluboyarinov",
+      "slug": "mikhail-poluboyarinov",
+      "tickers": [
+        "AER"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q4448394",
+      "name": "Sergei Alexandrovsky",
+      "slug": "sergei-alexandrovsky",
+      "tickers": [
+        "AER"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    },
+    {
+      "qid": "Q97199778",
+      "name": "Turkka Kuusisto",
+      "slug": "turkka-kuusisto",
+      "tickers": [
+        "AERO"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q33158035",
+      "name": "Guillaume Faury",
+      "slug": "guillaume-faury",
+      "tickers": [
+        "AIR"
+      ],
+      "positionsCount": 5,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q5673253",
+      "name": "Amparo Moraleda",
+      "slug": "amparo-moraleda",
+      "tickers": [
+        "AIR"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q7287915",
+      "name": "Ralph Norris",
+      "slug": "ralph-norris",
+      "tickers": [
+        "AIZ"
+      ],
+      "positionsCount": 0,
+      "employersCount": 3
+    },
+    {
+      "qid": "Q70426295",
+      "name": "Greg Foran",
+      "slug": "greg-foran",
+      "tickers": [
+        "AIZ"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q7340146",
+      "name": "Rob Fyfe",
+      "slug": "rob-fyfe",
+      "tickers": [
+        "AIZ"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q74370310",
+      "name": "Christopher Luxon",
+      "slug": "christopher-luxon",
+      "tickers": [
+        "AIZ"
+      ],
+      "positionsCount": 3,
+      "employersCount": 2
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "qid": "Q33158035",
+  "name": "Guillaume Faury",
+  "dateOfBirth": "1968-02-22",
+  "birthPlace": "Cherbourg",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Guillaume%20Faury%20-%202023%20%28cropped%29.jpg",
+  "occupations": [
+    "manager",
+    "military flight engineer",
+    "chief executive officer",
+    "engineer"
+  ],
+  "education": [
+    "\u00c9cole polytechnique",
+    "Institut Sup\u00e9rieur de l'A\u00e9ronautique et de l'Espace",
+    "IAE Aix-en-Provence"
+  ],
+  "employers": [
+    {
+      "company": "Airbus",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [
+    {
+      "title": "chief executive officer",
+      "company": null,
+      "start": "2019-04-10",
+      "end": null
+    },
+    {
+      "title": "chief executive officer",
+      "company": null,
+      "start": "2013-01-01",
+      "end": "2018-04-01"
+    },
+    {
+      "title": "chairperson",
+      "company": null,
+      "start": "2018-02-19",
+      "end": "2019-04-10"
+    },
+    {
+      "title": "president",
+      "company": null,
+      "start": "2023-06-01",
+      "end": null
+    },
+    {
+      "title": "chairperson",
+      "company": null,
+      "start": "2021-07-08",
+      "end": null
+    }
+  ],
+  "currentTickers": [
+    "AIR"
+  ]
+}

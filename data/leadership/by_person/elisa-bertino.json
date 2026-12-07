@@ -1,0 +1,35 @@
+{
+  "qid": "Q5361347",
+  "name": "Elisa Bertino",
+  "dateOfBirth": "1957-03-27",
+  "birthPlace": "Rome",
+  "image": null,
+  "occupations": [
+    "university teacher",
+    "computer scientist"
+  ],
+  "education": [
+    "University of Pisa"
+  ],
+  "employers": [
+    {
+      "company": "University of Genoa",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Purdue University",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "University of Milan",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ACM"
+  ]
+}
