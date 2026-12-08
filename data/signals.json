@@ -1,27 +1,27 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-08T20:22:11.356124Z",
+  "updatedAt": "2026-12-08T20:37:10.803893Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
-      "raw": -0.048459381364673065,
+      "raw": 0.218293830613622,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "avg_1m_sector_return": -0.0151,
+        "avg_1m_sector_return": 0.0071,
         "n_sectors": 11,
         "indpro_yoy": 0.0166
       }
     },
     "liquidity": {
-      "raw": -0.2167383185383118,
+      "raw": -0.18659336823824862,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
         "t10y2y": 0.22,
         "hy_spread": 3.55,
         "hy_spread_z": 1.53,
-        "hyg_minus_lqd_1m": -0.003
+        "hyg_minus_lqd_1m": -0.0012
       }
     },
     "volatility": {
@@ -34,7 +34,7 @@
       }
     },
     "valuation": {
-      "raw": -0.08430098025080357,
+      "raw": -0.0840926950327448,
       "confidence": 0.85,
       "tier": "LIVE",
       "note": {
@@ -45,23 +45,23 @@
       }
     },
     "trend": {
-      "raw": 0.21723515185297504,
+      "raw": 0.15306237014470192,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "spy_price": 728.08,
-        "sma50": 753.89,
-        "sma200": 734.65,
-        "pct_above_200dma": -0.0089
+        "spy_price": 721.14,
+        "sma50": 752.89,
+        "sma200": 734.81,
+        "pct_above_200dma": -0.0186
       }
     },
     "breadth": {
-      "raw": 0.6363636363636365,
+      "raw": 0.4545454545454546,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "pct_sectors_above_50dma": 0.818,
-        "n_above": 9,
+        "pct_sectors_above_50dma": 0.727,
+        "n_above": 8,
         "n_total": 11
       }
     },
@@ -78,13 +78,13 @@
       }
     },
     "crypto": {
-      "raw": -0.9074142786555633,
+      "raw": -0.9001780279225043,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "btc_30d_return": -0.3873,
-        "btc_pct_from_50dma": -0.3286,
-        "eth_30d_return": -0.3596,
+        "btc_30d_return": -0.3742,
+        "btc_pct_from_50dma": -0.3073,
+        "eth_30d_return": -0.3551,
         "n_components": 3
       }
     }
