@@ -6,7 +6,7 @@
     "macro": -0.048,
     "liquidity": -0.217,
     "volatility": -0.564,
-    "valuation": -0.085,
+    "valuation": -0.082,
     "trend": 0.217,
     "breadth": 0.636,
     "commodity": -0.315,
@@ -25,10 +25,10 @@
   "current_probabilities": {
     "expansion": 0.0264,
     "risk_on_melt_up": 0.0006,
-    "inflation_shock": 0.1024,
-    "recession_fear": 0.0885,
+    "inflation_shock": 0.1026,
+    "recession_fear": 0.0884,
     "risk_off": 0.3543,
-    "neutral": 0.4279
+    "neutral": 0.4278
   },
   "drivers": [
     {
@@ -70,10 +70,10 @@
       "vix9d_over_vix": 1.0911
     },
     "valuation": {
-      "spy_pe": 21.99,
+      "spy_pe": 21.95,
       "earnings_yield": 0.0455,
       "real_10y": 0.0093,
-      "fed_model_spread": 0.0362
+      "fed_model_spread": 0.0363
     },
     "trend": {
       "spy_price": 728.08,
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-08T19:22:12+00:00",
+  "computed_at": "2026-12-08T19:37:09+00:00",
   "inputs_complete": true
 }
