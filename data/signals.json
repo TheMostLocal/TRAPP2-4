@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-08T19:52:09.634360Z",
+  "updatedAt": "2026-12-08T19:53:54.941006Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
@@ -34,7 +34,7 @@
       }
     },
     "valuation": {
-      "raw": -0.0828565563435863,
+      "raw": -0.08337045714692704,
       "confidence": 0.85,
       "tier": "LIVE",
       "note": {
