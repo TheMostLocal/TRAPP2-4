@@ -28,7 +28,7 @@
     "inflation_shock": 0.1028,
     "recession_fear": 0.0883,
     "risk_off": 0.3542,
-    "neutral": 0.4278
+    "neutral": 0.4277
   },
   "drivers": [
     {
@@ -70,8 +70,8 @@
       "vix9d_over_vix": 1.0911
     },
     "valuation": {
-      "spy_pe": 21.91,
-      "earnings_yield": 0.0456,
+      "spy_pe": 21.9,
+      "earnings_yield": 0.0457,
       "real_10y": 0.0093,
       "fed_model_spread": 0.0364
     },
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-08T17:22:10+00:00",
+  "computed_at": "2026-12-08T17:37:10+00:00",
   "inputs_complete": true
 }
