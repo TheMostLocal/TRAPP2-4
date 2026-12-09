@@ -1,27 +1,27 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-09T23:22:05.985249Z",
+  "updatedAt": "2026-12-09T23:37:06.020247Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
-      "raw": 0.218293830613622,
+      "raw": 0.22247979290769332,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "avg_1m_sector_return": 0.0071,
+        "avg_1m_sector_return": 0.0075,
         "n_sectors": 11,
         "indpro_yoy": 0.0166
       }
     },
     "liquidity": {
-      "raw": -0.2096354708724942,
+      "raw": -0.20203406795316328,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
         "t10y2y": 0.18,
         "hy_spread": 3.6,
         "hy_spread_z": 1.69,
-        "hyg_minus_lqd_1m": -0.0012
+        "hyg_minus_lqd_1m": -0.0008
       }
     },
     "volatility": {
@@ -45,14 +45,14 @@
       }
     },
     "trend": {
-      "raw": 0.15306237014470192,
+      "raw": 0.15941613142478261,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "spy_price": 721.14,
-        "sma50": 752.89,
-        "sma200": 734.81,
-        "pct_above_200dma": -0.0186
+        "spy_price": 724.36,
+        "sma50": 752.06,
+        "sma200": 735.02,
+        "pct_above_200dma": -0.0145
       }
     },
     "breadth": {
@@ -78,13 +78,13 @@
       }
     },
     "crypto": {
-      "raw": -0.9001780279225043,
+      "raw": -0.8864192434508582,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "btc_30d_return": -0.3742,
-        "btc_pct_from_50dma": -0.3073,
-        "eth_30d_return": -0.3551,
+        "btc_30d_return": -0.3659,
+        "btc_pct_from_50dma": -0.3018,
+        "eth_30d_return": -0.3263,
         "n_components": 3
       }
     }
