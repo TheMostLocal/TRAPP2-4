@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0624,
-    "risk_on_melt_up": 0.0021,
-    "inflation_shock": 0.062,
-    "recession_fear": 0.034,
-    "risk_off": 0.2396,
-    "neutral": 0.5999
+    "expansion": 0.0452,
+    "risk_on_melt_up": 0.0013,
+    "inflation_shock": 0.0712,
+    "recession_fear": 0.0492,
+    "risk_off": 0.2995,
+    "neutral": 0.5336
   },
   "drivers": [
     {
@@ -66,8 +66,8 @@
       "hyg_minus_lqd_1m": -0.0008
     },
     "volatility": {
-      "vix_level": 21.83,
-      "vix9d_over_vix": 0.9936
+      "vix_level": 20.73,
+      "vix9d_over_vix": 1.0463
     },
     "valuation": {
       "spy_pe": 21.43,
