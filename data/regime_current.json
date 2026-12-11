@@ -47,9 +47,9 @@
     },
     {
       "signal": "volatility",
-      "score": -0.524,
+      "score": -0.61,
       "confidence": 1.0,
-      "weight": 0.524,
+      "weight": 0.61,
       "direction": "bearish"
     }
   ],
@@ -61,13 +61,13 @@
     },
     "liquidity": {
       "t10y2y": 0.15,
-      "hy_spread": 3.65,
-      "hy_spread_z": 1.84,
+      "hy_spread": 3.76,
+      "hy_spread_z": 2.18,
       "hyg_minus_lqd_1m": -0.0054
     },
     "volatility": {
-      "vix_level": 20.73,
-      "vix9d_over_vix": 1.3671
+      "vix_level": 26.23,
+      "vix9d_over_vix": 1.0804
     },
     "valuation": {
       "spy_pe": 22.05,
