@@ -6,15 +6,30 @@
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Klawe%202015.jpg",
   "occupations": [
     "mathematician",
-    "university teacher",
     "computer scientist",
-    "academic administrator"
+    "academic administrator",
+    "university teacher"
   ],
   "education": [
     "Strathcona Composite High School",
     "University of Alberta"
   ],
   "employers": [
+    {
+      "company": "University of British Columbia",
+      "start": "1988-01-01",
+      "end": "2002-01-01"
+    },
+    {
+      "company": "Oakland University",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Harvey Mudd College",
+      "start": "2006-01-01",
+      "end": null
+    },
     {
       "company": "University of Toronto",
       "start": "1978-01-01",
@@ -26,23 +41,8 @@
       "end": null
     },
     {
-      "company": "University of British Columbia",
-      "start": "1988-01-01",
-      "end": "2002-01-01"
-    },
-    {
       "company": "University of Alberta",
       "start": null,
-      "end": null
-    },
-    {
-      "company": "Oakland University",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "Harvey Mudd College",
-      "start": "2006-01-01",
       "end": null
     },
     {

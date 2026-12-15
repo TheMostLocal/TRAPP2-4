@@ -2,12 +2,12 @@
   "qid": "Q117788077",
   "name": "Brett Adcock",
   "dateOfBirth": "1986-01-01",
-  "birthPlace": null,
+  "birthPlace": "Moweaqua",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brett%20Adcock%2001.jpg",
   "occupations": [
-    "business executive",
     "innovator",
-    "entrepreneur"
+    "entrepreneur",
+    "business executive"
   ],
   "education": [
     "University of Florida"
