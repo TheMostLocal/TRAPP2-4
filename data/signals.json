@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-15T16:37:12.159181Z",
+  "updatedAt": "2026-12-15T16:39:49.456454Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
@@ -25,12 +25,12 @@
       }
     },
     "volatility": {
-      "raw": -0.5427419354838712,
+      "raw": -0.2877584992550455,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "vix_level": 23.25,
-        "vix9d_over_vix": 1.0869
+        "vix_level": 24.61,
+        "vix9d_over_vix": 1.0268
       }
     },
     "valuation": {
