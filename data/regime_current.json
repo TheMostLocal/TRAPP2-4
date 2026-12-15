@@ -23,7 +23,7 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0002,
+    "expansion": 0.0003,
     "risk_on_melt_up": 0.0,
     "inflation_shock": 0.0526,
     "recession_fear": 0.4213,
@@ -66,8 +66,8 @@
       "hyg_minus_lqd_1m": -0.0225
     },
     "volatility": {
-      "vix_level": 23.25,
-      "vix9d_over_vix": 1.0869
+      "vix_level": 24.61,
+      "vix9d_over_vix": 1.0268
     },
     "valuation": {
       "spy_pe": 21.34,
