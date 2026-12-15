@@ -1,6 +1,6 @@
 {
   "ticker": "AD",
-  "fetchedAt": "2026-12-07T23:05:47.182270Z",
+  "fetchedAt": "2026-12-15T06:58:18.587775Z",
   "people": [
     {
       "qid": "Q6254989",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur"
         ],
         "education": [
           "University of Nottingham"

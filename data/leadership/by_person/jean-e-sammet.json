@@ -5,12 +5,12 @@
   "birthPlace": "New York City",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Sammet%20UMD%201979.jpg",
   "occupations": [
-    "mathematician",
-    "computer scientist"
+    "computer scientist",
+    "mathematician"
   ],
   "education": [
-    "Columbia University",
     "University of Illinois Urbana-Champaign",
+    "Columbia University",
     "Mount Holyoke College"
   ],
   "employers": [

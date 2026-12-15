@@ -1,6 +1,6 @@
 {
   "ticker": "ACM",
-  "fetchedAt": "2026-12-07T23:05:47.181510Z",
+  "fetchedAt": "2026-12-15T06:58:18.586652Z",
   "people": [
     {
       "qid": "Q18619030",
@@ -17,9 +17,9 @@
           "computer scientist"
         ],
         "education": [
-          "University of Colorado",
           "University of Oregon",
-          "University of Colorado Boulder"
+          "University of Colorado Boulder",
+          "University of Colorado"
         ],
         "employers": [
           {
@@ -48,8 +48,8 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alw-portrait-2014.jpg",
         "occupations": [
-          "university teacher",
-          "computer scientist"
+          "computer scientist",
+          "university teacher"
         ],
         "education": [
           "Stuyvesant High School",
@@ -57,6 +57,11 @@
           "University of Massachusetts Amherst"
         ],
         "employers": [
+          {
+            "company": "Imperial College London",
+            "start": null,
+            "end": null
+          },
           {
             "company": "University of California, Santa Cruz",
             "start": null,
@@ -66,11 +71,6 @@
             "company": "Universit\u00e0 della Svizzera italiana",
             "start": "2004-08-01",
             "end": "2006-12-31"
-          },
-          {
-            "company": "Imperial College London",
-            "start": null,
-            "end": null
           }
         ],
         "positions": [
@@ -95,18 +95,13 @@
         "birthPlace": "Rome",
         "image": null,
         "occupations": [
-          "university teacher",
-          "computer scientist"
+          "computer scientist",
+          "university teacher"
         ],
         "education": [
           "University of Pisa"
         ],
         "employers": [
-          {
-            "company": "University of Genoa",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Purdue University",
             "start": null,
@@ -114,6 +109,11 @@
           },
           {
             "company": "University of Milan",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "University of Genoa",
             "start": null,
             "end": null
           }
@@ -156,8 +156,8 @@
         "birthPlace": "Vienna",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gabriele%20Kotsis%202014.jpg",
         "occupations": [
-          "university teacher",
-          "computer scientist"
+          "computer scientist",
+          "university teacher"
         ],
         "education": [
           "University of Vienna"
@@ -221,8 +221,8 @@
         "birthPlace": "Durham",
         "image": null,
         "occupations": [
-          "university teacher",
-          "computer scientist"
+          "computer scientist",
+          "university teacher"
         ],
         "education": [
           "Massachusetts Institute of Technology",
@@ -354,24 +354,24 @@
         "birthPlace": "New Haven",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Vint%20Cerf%20ForMemRS.jpg",
         "occupations": [
+          "computer scientist",
           "university teacher",
           "technology evangelist",
-          "engineer",
-          "computer scientist"
+          "engineer"
         ],
         "education": [
-          "University of California, Los Angeles",
           "Van Nuys High School",
+          "University of California, Los Angeles",
           "Stanford University"
         ],
         "employers": [
           {
-            "company": "Defense Advanced Research Projects Agency",
+            "company": "Google",
             "start": null,
             "end": null
           },
           {
-            "company": "Google",
+            "company": "Defense Advanced Research Projects Agency",
             "start": null,
             "end": null
           },
@@ -441,8 +441,8 @@
           "computer scientist"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "Princeton University"
+          "Princeton University",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [
           {
@@ -505,12 +505,12 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Sammet%20UMD%201979.jpg",
         "occupations": [
-          "mathematician",
-          "computer scientist"
+          "computer scientist",
+          "mathematician"
         ],
         "education": [
-          "Columbia University",
           "University of Illinois Urbana-Champaign",
+          "Columbia University",
           "Mount Holyoke College"
         ],
         "employers": [
@@ -556,15 +556,30 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Klawe%202015.jpg",
         "occupations": [
           "mathematician",
-          "university teacher",
           "computer scientist",
-          "academic administrator"
+          "academic administrator",
+          "university teacher"
         ],
         "education": [
           "Strathcona Composite High School",
           "University of Alberta"
         ],
         "employers": [
+          {
+            "company": "University of British Columbia",
+            "start": "1988-01-01",
+            "end": "2002-01-01"
+          },
+          {
+            "company": "Oakland University",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Harvey Mudd College",
+            "start": "2006-01-01",
+            "end": null
+          },
           {
             "company": "University of Toronto",
             "start": "1978-01-01",
@@ -576,23 +591,8 @@
             "end": null
           },
           {
-            "company": "University of British Columbia",
-            "start": "1988-01-01",
-            "end": "2002-01-01"
-          },
-          {
             "company": "University of Alberta",
             "start": null,
-            "end": null
-          },
-          {
-            "company": "Oakland University",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Harvey Mudd College",
-            "start": "2006-01-01",
             "end": null
           },
           {
@@ -616,8 +616,8 @@
         "birthPlace": "London",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wendy%20hall%202011.jpg",
         "occupations": [
-          "university teacher",
           "mathematician",
+          "university teacher",
           "computer scientist"
         ],
         "education": [
@@ -640,11 +640,6 @@
             "company": "University of Southampton",
             "start": "2010-01-01",
             "end": "2014-01-01"
-          },
-          {
-            "company": "University of Southampton",
-            "start": null,
-            "end": null
           },
           {
             "company": "University of Southampton",
