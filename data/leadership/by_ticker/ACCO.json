@@ -1,6 +1,6 @@
 {
   "ticker": "ACCO",
-  "fetchedAt": "2026-12-07T23:05:47.181118Z",
+  "fetchedAt": "2026-12-15T06:58:18.585749Z",
   "people": [
     {
       "qid": "Q2830557",
@@ -14,9 +14,9 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
+          "engineer",
           "video game designer",
-          "programmer",
-          "engineer"
+          "programmer"
         ],
         "education": [
           "University of California, Berkeley",

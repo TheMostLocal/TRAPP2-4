@@ -5,9 +5,9 @@
   "birthPlace": "Moscow",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mikhail%20Poluboyarinov.jpg",
   "occupations": [
-    "economist",
     "businessperson",
-    "business executive"
+    "business executive",
+    "economist"
   ],
   "education": [
     "Finance University under the Government of the Russian Federation"
