@@ -27,7 +27,7 @@
     "risk_on_melt_up": 0.0,
     "inflation_shock": 0.0511,
     "recession_fear": 0.409,
-    "risk_off": 0.4818,
+    "risk_off": 0.4817,
     "neutral": 0.0579
   },
   "drivers": [
@@ -70,8 +70,8 @@
       "vix9d_over_vix": 1.0581
     },
     "valuation": {
-      "spy_pe": 20.94,
-      "earnings_yield": 0.0478,
+      "spy_pe": 20.95,
+      "earnings_yield": 0.0477,
       "real_10y": 0.0113,
       "fed_model_spread": 0.0365
     },
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-16T15:37:09+00:00",
+  "computed_at": "2026-12-16T15:52:09+00:00",
   "inputs_complete": true
 }
