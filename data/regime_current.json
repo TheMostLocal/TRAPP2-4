@@ -5,12 +5,12 @@
   "scores": {
     "macro": -0.467,
     "liquidity": -0.575,
-    "volatility": -0.288,
-    "valuation": -0.022,
+    "volatility": -0.444,
+    "valuation": -0.0,
     "trend": -0.094,
     "breadth": -0.636,
-    "commodity": -0.455,
-    "crypto": -0.812
+    "commodity": -0.495,
+    "crypto": -0.798
   },
   "signal_confidences": {
     "macro": 1.0,
@@ -23,19 +23,19 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0003,
+    "expansion": 0.0002,
     "risk_on_melt_up": 0.0,
-    "inflation_shock": 0.0595,
-    "recession_fear": 0.3719,
-    "risk_off": 0.4923,
-    "neutral": 0.076
+    "inflation_shock": 0.0513,
+    "recession_fear": 0.4086,
+    "risk_off": 0.4819,
+    "neutral": 0.058
   },
   "drivers": [
     {
       "signal": "crypto",
-      "score": -0.812,
+      "score": -0.798,
       "confidence": 1.0,
-      "weight": 0.812,
+      "weight": 0.798,
       "direction": "bearish"
     },
     {
@@ -67,13 +67,13 @@
     },
     "volatility": {
       "vix_level": 24.61,
-      "vix9d_over_vix": 1.0268
+      "vix9d_over_vix": 1.0581
     },
     "valuation": {
-      "spy_pe": 21.12,
-      "earnings_yield": 0.0473,
+      "spy_pe": 20.89,
+      "earnings_yield": 0.0479,
       "real_10y": 0.0115,
-      "fed_model_spread": 0.0359
+      "fed_model_spread": 0.0364
     },
     "trend": {
       "spy_price": 697.43,
@@ -87,19 +87,19 @@
       "n_total": 11
     },
     "commodity": {
-      "copper_60d_return": -0.1873,
-      "oil_60d_return": -0.2086,
-      "gold_oil_ratio": 47.974,
-      "gold_oil_zscore": -0.535,
+      "copper_60d_return": -0.1906,
+      "oil_60d_return": -0.2521,
+      "gold_oil_ratio": 49.028,
+      "gold_oil_zscore": -0.447,
       "n_components": 3
     },
     "crypto": {
-      "btc_30d_return": -0.3028,
-      "btc_pct_from_50dma": -0.2603,
-      "eth_30d_return": -0.2376,
+      "btc_30d_return": -0.2874,
+      "btc_pct_from_50dma": -0.282,
+      "eth_30d_return": -0.218,
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-16T00:07:10+00:00",
+  "computed_at": "2026-12-16T03:01:37+00:00",
   "inputs_complete": true
 }
