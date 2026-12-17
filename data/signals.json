@@ -1,27 +1,27 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-17T15:07:05.016032Z",
+  "updatedAt": "2026-12-17T15:22:06.037713Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
-      "raw": -0.4527216448246797,
+      "raw": -0.43799200736529353,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "avg_1m_sector_return": -0.0648,
+        "avg_1m_sector_return": -0.0488,
         "n_sectors": 11,
         "indpro_yoy": 0.0184
       }
     },
     "liquidity": {
-      "raw": -0.5796986364988386,
+      "raw": -0.5253610591667691,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
         "t10y2y": 0.19,
         "hy_spread": 3.91,
         "hy_spread_z": 2.63,
-        "hyg_minus_lqd_1m": -0.0236
+        "hyg_minus_lqd_1m": -0.0167
       }
     },
     "volatility": {
@@ -34,25 +34,25 @@
       }
     },
     "valuation": {
-      "raw": -0.04083245096883331,
+      "raw": -0.04062423533359183,
       "confidence": 0.85,
       "tier": "LIVE",
       "note": {
         "spy_pe": 21.36,
         "earnings_yield": 0.0468,
         "real_10y": 0.0111,
-        "fed_model_spread": 0.0357
+        "fed_model_spread": 0.0358
       }
     },
     "trend": {
-      "raw": -0.1777646330933288,
+      "raw": -0.15038190492493425,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "spy_price": 688.57,
-        "sma50": 745.75,
-        "sma200": 735.4,
-        "pct_above_200dma": -0.0637
+        "spy_price": 696.15,
+        "sma50": 744.09,
+        "sma200": 735.48,
+        "pct_above_200dma": -0.0535
       }
     },
     "breadth": {
@@ -78,13 +78,13 @@
       }
     },
     "crypto": {
-      "raw": -0.8337586857429681,
+      "raw": -0.8354942690684825,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "btc_30d_return": -0.3226,
-        "btc_pct_from_50dma": -0.2971,
-        "eth_30d_return": -0.2484,
+        "btc_30d_return": -0.3217,
+        "btc_pct_from_50dma": -0.2927,
+        "eth_30d_return": -0.2531,
         "n_components": 3
       }
     }
