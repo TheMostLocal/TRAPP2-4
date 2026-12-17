@@ -6,6 +6,9 @@
 #  the time a book five times larger needs.
 #  Intraday: the 15-minute quote + tape loop (shared scripts from TRAPP2-CORE), offset 7 minutes. Secrets:
 #  ALPACA_KEY_ID / ALPACA_SECRET_KEY, SUPABASE_LIVE_URL / SUPABASE_LIVE_KEY (same values as the other books).
+#  z217: the loop also bridges WEEKENDS and holiday weekends (LOOP_BRIDGE_MAX_H 84): Friday's job queues the next one
+#  every ~5h40m until Monday's window opens, so the Monday open needs no outside start. TRAPP2-4 had none on 11-16,
+#  11-30, 12-07 and 12-14 (the Supabase heartbeat never reached it). The heartbeat and this schedule stay as backstops.
 # ============================================================
 name: Intraday Quotes + 15-min Tape
 
@@ -75,6 +78,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}          # z161: for chain_next (gh workflow run)
           LOOP_START_UTC: '0800'      # z131: 04:00 EDT / 03:00 EST - the bars step skips anything outside 04:00-20:15 ET
           LOOP_STOP_UTC: '2400'       # z131: through 20:00 EDT (19:00 EST)
+          LOOP_BRIDGE_MAX_H: '84'     # z217: bridge weekends (Fri 24:00 -> Mon 08:00 UTC = 56 h) and holiday weekends (80 h)
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           git config user.name "github-actions[bot]"
