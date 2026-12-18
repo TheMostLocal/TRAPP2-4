@@ -38,6 +38,13 @@ which mirrors FMP's statement objects so the frontend needs no shape changes:
                      freeCashFlow, stockBasedCompensation, dividendsPaid}, ... ]
     }
 
+z220 - EVERY LINE THE FINANCIALS PAGE USES (owner 12-17: "I really need the financials to load, all of them"):
+the mappers below read ~10 balance-sheet rows - no current liabilities, inventory, receivables, payables, debt split,
+interest expense, tax, R&D, SG&A, D&A, share counts or buybacks - so the page's current / quick / cash ratios and
+interest coverage were blank for all 2,183 companies (TRAPP2-ANALYTICS audit, 12-17). They now map Yahoo's rows for
+all of them (several labels per line - Yahoo renames rows). The SEC statements as filed (TRAPP2-ANALYTICS data/fin)
+come first in the app; these fill what the SEC doesn't cover (foreign issuers: TSM, ASML, SAP ...).
+
 USAGE
 -----
     python pipeline/fetch_financials.py                 # all tickers in data/tickers.txt
@@ -115,7 +122,8 @@ def _row(df, *names):
 
 def fetch_income(df) -> list:
     """Income statement df → list of FMP-shaped dicts (newest first).
-    Works for BOTH annual (t.financials) and quarterly (t.quarterly_financials)."""
+    Works for BOTH annual (t.financials) and quarterly (t.quarterly_financials).
+    z220: + R&D, SG&A, interest expense, pre-tax income, tax, EBIT, D&A and the share counts."""
     if df is None or getattr(df, "empty", True):
         return []
     revenue = _row(df, "Total Revenue", "Operating Revenue")
@@ -128,6 +136,16 @@ def fetch_income(df) -> list:
                   "Net Income From Continuing Operation Net Minority Interest")
     eps_d = _row(df, "Diluted EPS")
     eps_b = _row(df, "Basic EPS")
+    rnd = _row(df, "Research And Development", "Research Development")
+    sga = _row(df, "Selling General And Administration", "Selling General And Administrative")
+    intexp = _row(df, "Interest Expense", "Interest Expense Non Operating")
+    pretax = _row(df, "Pretax Income")
+    tax = _row(df, "Tax Provision", "Income Tax Expense")
+    ebit = _row(df, "EBIT")
+    da = _row(df, "Reconciled Depreciation", "Depreciation And Amortization In Income Statement",
+              "Depreciation Amortization Depletion Income Statement")
+    sh_d = _row(df, "Diluted Average Shares")
+    sh_b = _row(df, "Basic Average Shares")
     out = []
     for col in df.columns:
         out.append({
@@ -136,17 +154,28 @@ def fetch_income(df) -> list:
             "revenue": revenue(col),
             "costOfRevenue": cost(col),
             "grossProfit": gross(col),
+            "researchAndDevelopmentExpenses": rnd(col),
+            "sellingGeneralAndAdministrativeExpenses": sga(col),
             "operatingExpenses": opex(col),
             "operatingIncome": opinc(col),
+            "interestExpense": abs(intexp(col)) if intexp(col) is not None else None,
+            "incomeBeforeTax": pretax(col),
+            "incomeTaxExpense": tax(col),
+            "ebit": ebit(col),
             "ebitda": ebitda(col),
+            "depreciationAndAmortization": da(col),
             "netIncome": netinc(col),
             "epsdiluted": eps_d(col),
             "eps": eps_d(col) if eps_d(col) is not None else eps_b(col),
+            "weightedAverageShsOut": sh_b(col),
+            "weightedAverageShsOutDil": sh_d(col),
         })
     return out
 
 
 def fetch_balance(df) -> list:
+    """z220: + receivables, inventory, PP&E, goodwill, intangibles, payables, short- / long-term debt, CURRENT
+    LIABILITIES, total equity incl. minority interest, retained earnings, deferred revenue."""
     if df is None or getattr(df, "empty", True):
         return []
     cash = _row(df, "Cash And Cash Equivalents", "Cash Cash Equivalents And Short Term Investments")
@@ -157,6 +186,19 @@ def fetch_balance(df) -> list:
     tl = _row(df, "Total Liabilities Net Minority Interest", "Total Liabilities")
     teq = _row(df, "Stockholders Equity", "Total Equity Gross Minority Interest", "Common Stock Equity")
     netdebt = _row(df, "Net Debt")
+    rec = _row(df, "Receivables", "Accounts Receivable")
+    inv = _row(df, "Inventory")
+    ppe = _row(df, "Net PPE")
+    gw = _row(df, "Goodwill")
+    intang = _row(df, "Other Intangible Assets")
+    ap = _row(df, "Accounts Payable", "Payables")
+    std = _row(df, "Current Debt", "Current Debt And Capital Lease Obligation")
+    tcl = _row(df, "Current Liabilities", "Total Current Liabilities")
+    ltd = _row(df, "Long Term Debt", "Long Term Debt And Capital Lease Obligation")
+    tot_eq = _row(df, "Total Equity Gross Minority Interest")
+    mi = _row(df, "Minority Interest")
+    re_ = _row(df, "Retained Earnings")
+    defrev = _row(df, "Current Deferred Revenue", "Current Deferred Liabilities")
     out = []
     for col in df.columns:
         out.append({
@@ -164,17 +206,31 @@ def fetch_balance(df) -> list:
             "date": _col_date(col),
             "cashAndCashEquivalents": cash(col),
             "shortTermInvestments": sti(col),
+            "netReceivables": rec(col),
+            "inventory": inv(col),
             "totalCurrentAssets": tca(col),
+            "propertyPlantEquipmentNet": ppe(col),
+            "goodwill": gw(col),
+            "intangibleAssets": intang(col),
             "totalAssets": ta(col),
+            "accountPayables": ap(col),
+            "shortTermDebt": std(col),
+            "deferredRevenue": defrev(col),
+            "totalCurrentLiabilities": tcl(col),
+            "longTermDebt": ltd(col),
             "totalDebt": debt(col),
             "totalLiabilities": tl(col),
             "totalStockholdersEquity": teq(col),
+            "totalEquity": tot_eq(col),
+            "minorityInterest": mi(col),
+            "retainedEarnings": re_(col),
             "netDebt": netdebt(col),
         })
     return out
 
 
 def fetch_cashflow(df) -> list:
+    """z220: + buybacks and D&A."""
     if df is None or getattr(df, "empty", True):
         return []
     ocf = _row(df, "Operating Cash Flow", "Cash Flow From Continuing Operating Activities")
@@ -182,6 +238,8 @@ def fetch_cashflow(df) -> list:
     fcf = _row(df, "Free Cash Flow")
     sbc = _row(df, "Stock Based Compensation")
     div = _row(df, "Cash Dividends Paid", "Common Stock Dividend Paid")
+    rep = _row(df, "Repurchase Of Capital Stock", "Common Stock Payments")
+    da = _row(df, "Depreciation And Amortization", "Depreciation Amortization Depletion")
     out = []
     for col in df.columns:
         ocf_v, capex_v = ocf(col), capex(col)
@@ -197,6 +255,8 @@ def fetch_cashflow(df) -> list:
             "freeCashFlow": fcf_v,
             "stockBasedCompensation": sbc(col),
             "dividendsPaid": div(col),
+            "commonStockRepurchased": rep(col),
+            "depreciationAndAmortization": da(col),
         })
     return out
 
@@ -251,6 +311,7 @@ def fetch_one(ticker: str) -> bool:
             "ticker": ticker,
             "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "source": "yahoo",
+            "mapping": "z220",          # every line the Financials page uses (TRAPP2-ANALYTICS fin_audit holds gaps back until this)
             "currency": currency,
             "financialCurrency": fin_ccy,
             "tradingCurrency": trade_ccy,
