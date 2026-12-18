@@ -251,10 +251,15 @@ def classify_instrument(ticker):
     # Yahoo uses .SS (Shanghai), .ME (Moscow), .TA (Tel Aviv), .JO (Johannesburg),
     # etc. for foreign-listed indexes that don't fit the ^XXX pattern.
     INDEX_SUFFIXES = (".SS", ".HK", ".SZ", ".KS", ".KQ", ".SI", ".AX")
+    # z230: a Korean listing - a 6-character KRX code + .KS (KOSPI) / .KQ (KOSDAQ), e.g. 001720.KS - is a company,
+    # not an index (Korea's indices are ^KS11 / ^KQ11). Filed as "Index" it got no company, no research grade and no
+    # equity cohort (z190 skips non-equities). TRAPP2-1 fixed this in its own copy (z188); this book had none until z230.
+    import re as _re
+    krx_company = bool(_re.fullmatch(r"[0-9][0-9A-Z]{5}\.(KS|KQ)", t))
     if (t.startswith("^")
         or ".ME" in t
         or "-STRD" in t
-        or any(t.endswith(s) for s in INDEX_SUFFIXES)
+        or (any(t.endswith(s) for s in INDEX_SUFFIXES) and not krx_company)
         or t == "DX-Y.NYB"):
         INDEX_MAP = {
             "^GSPC": "S&P 500", "^DJI": "Dow Jones", "^IXIC": "Nasdaq Composite",

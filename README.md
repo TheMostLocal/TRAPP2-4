@@ -2,7 +2,8 @@
 
 Book repo #5 of Valuatio (TRAPP2). Same pipeline as TRAPP2-3; holds the **NYSE-listed equities that weren't in the
 app** on 2026-11-07 — common stock, ADRs, REITs, MLP / LP units, royalty trusts, BDCs and SPAC class A shares:
-**1,622 tickers** (`data/tickers.txt`). Preferreds, notes / debentures, closed-end funds, ETFs / ETNs, structured
+**1,622 tickers** (`data/tickers.txt`). Since z230 (2026-12-18) it also holds **12 Korean small caps** (`.KS` KOSPI / `.KQ` KOSDAQ, priced and
+reported in KRW, Yahoo only) picked by Collin from the governance screen in TRAPP2-FIRM STATUS §1p. Preferreds, notes / debentures, closed-end funds, ETFs / ETNs, structured
 trusts and SPAC units / warrants / rights were split off for a TRAPP2-1-style repo (they need a different kind of
 research than a company); tickers already in another book were left where they are.
 
