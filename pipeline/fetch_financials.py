@@ -44,6 +44,9 @@ interest expense, tax, R&D, SG&A, D&A, share counts or buybacks - so the page's 
 interest coverage were blank for all 2,183 companies (TRAPP2-ANALYTICS audit, 12-17). They now map Yahoo's rows for
 all of them (several labels per line - Yahoo renames rows). The SEC statements as filed (TRAPP2-ANALYTICS data/fin)
 come first in the app; these fill what the SEC doesn't cover (foreign issuers: TSM, ASML, SAP ...).
+z221 - the rest of the page's lines (non-current totals, common stock, long-term investments, investing / financing
+totals, acquisitions, investment purchases / sales, debt repaid, stock issued, the change in cash, cash at the end, the
+change in working capital), and no all-blank column (Yahoo's fifth year is often empty: it showed as a column of '—').
 
 USAGE
 -----
@@ -120,6 +123,14 @@ def _row(df, *names):
     return lambda col: None
 
 
+_META = {"calendarYear", "date", "period"}
+
+
+def _has_figures(row) -> bool:
+    """z221: a column with no figure at all is not a period (Yahoo's fifth annual column is often all blank)."""
+    return any(v is not None for k, v in row.items() if k not in _META)
+
+
 def fetch_income(df) -> list:
     """Income statement df → list of FMP-shaped dicts (newest first).
     Works for BOTH annual (t.financials) and quarterly (t.quarterly_financials).
@@ -170,7 +181,7 @@ def fetch_income(df) -> list:
             "weightedAverageShsOut": sh_b(col),
             "weightedAverageShsOutDil": sh_d(col),
         })
-    return out
+    return [r for r in out if _has_figures(r)]
 
 
 def fetch_balance(df) -> list:
@@ -199,6 +210,10 @@ def fetch_balance(df) -> list:
     mi = _row(df, "Minority Interest")
     re_ = _row(df, "Retained Earnings")
     defrev = _row(df, "Current Deferred Revenue", "Current Deferred Liabilities")
+    tnca = _row(df, "Total Non Current Assets")
+    tncl = _row(df, "Total Non Current Liabilities Net Minority Interest")
+    cstock = _row(df, "Common Stock", "Capital Stock")
+    ltinv = _row(df, "Investments And Advances", "Long Term Equity Investment", "Investmentin Financial Assets")
     out = []
     for col in df.columns:
         out.append({
@@ -225,8 +240,12 @@ def fetch_balance(df) -> list:
             "minorityInterest": mi(col),
             "retainedEarnings": re_(col),
             "netDebt": netdebt(col),
+            "totalNonCurrentAssets": tnca(col),
+            "totalNonCurrentLiabilities": tncl(col),
+            "commonStock": cstock(col),
+            "longTermInvestments": ltinv(col),
         })
-    return out
+    return [r for r in out if _has_figures(r)]
 
 
 def fetch_cashflow(df) -> list:
@@ -240,6 +259,16 @@ def fetch_cashflow(df) -> list:
     div = _row(df, "Cash Dividends Paid", "Common Stock Dividend Paid")
     rep = _row(df, "Repurchase Of Capital Stock", "Common Stock Payments")
     da = _row(df, "Depreciation And Amortization", "Depreciation Amortization Depletion")
+    inv = _row(df, "Investing Cash Flow", "Cash Flow From Continuing Investing Activities")
+    fin = _row(df, "Financing Cash Flow", "Cash Flow From Continuing Financing Activities")
+    acq = _row(df, "Purchase Of Business", "Net Business Purchase And Sale")
+    buy_inv = _row(df, "Purchase Of Investment")
+    sell_inv = _row(df, "Sale Of Investment")
+    repay = _row(df, "Repayment Of Debt", "Long Term Debt Payments")
+    issue = _row(df, "Issuance Of Capital Stock", "Common Stock Issuance")
+    dcash = _row(df, "Changes In Cash")
+    endcash = _row(df, "End Cash Position")
+    wc = _row(df, "Change In Working Capital")
     out = []
     for col in df.columns:
         ocf_v, capex_v = ocf(col), capex(col)
@@ -257,8 +286,18 @@ def fetch_cashflow(df) -> list:
             "dividendsPaid": div(col),
             "commonStockRepurchased": rep(col),
             "depreciationAndAmortization": da(col),
+            "netCashUsedForInvestingActivites": inv(col),
+            "netCashUsedProvidedByFinancingActivities": fin(col),
+            "acquisitionsNet": acq(col),
+            "purchasesOfInvestments": buy_inv(col),
+            "salesMaturitiesOfInvestments": sell_inv(col),
+            "debtRepayment": repay(col),
+            "commonStockIssued": issue(col),
+            "netChangeInCash": dcash(col),
+            "cashAtEndOfPeriod": endcash(col),
+            "changeInWorkingCapital": wc(col),
         })
-    return out
+    return [r for r in out if _has_figures(r)]
 
 
 def fetch_one(ticker: str) -> bool:
@@ -311,7 +350,7 @@ def fetch_one(ticker: str) -> bool:
             "ticker": ticker,
             "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "source": "yahoo",
-            "mapping": "z220",          # every line the Financials page uses (TRAPP2-ANALYTICS fin_audit holds gaps back until this)
+            "mapping": "z221",          # every line the Financials page uses (TRAPP2-ANALYTICS fin_audit holds gaps back until this)
             "currency": currency,
             "financialCurrency": fin_ccy,
             "tradingCurrency": trade_ccy,
