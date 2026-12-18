@@ -1631,3 +1631,19 @@ ZKH
 ZTO
 ZVIA
 ZWS
+
+# z230 (2026-12-18, Collin: "All of them, let's add them to TRAPP2-4"): 12 Korean small caps that passed the governance /
+# capital-allocation screen (STATUS §1p). Yahoo forms: .KS = KOSPI, .KQ = KOSDAQ; prices and statements in KRW.
+# Yahoo is their only source (no SEC filings; DART not wired). Kept apart from the NYSE list above.
+001720.KS
+003540.KS
+095660.KQ
+002960.KS
+017800.KS
+000220.KS
+079960.KQ
+052330.KQ
+024800.KQ
+101160.KQ
+244920.KS
+005680.KS
