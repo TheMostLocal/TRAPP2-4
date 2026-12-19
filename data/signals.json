@@ -1,27 +1,27 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-19T08:54:57.524670Z",
+  "updatedAt": "2026-12-19T14:32:39.620305Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
-      "raw": -0.07279831756344596,
+      "raw": 0.13414634736402728,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "avg_1m_sector_return": -0.0183,
+        "avg_1m_sector_return": -0.0011,
         "n_sectors": 11,
         "indpro_yoy": 0.0184
       }
     },
     "liquidity": {
-      "raw": -0.4095980561045809,
+      "raw": -0.35466369511164997,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
         "t10y2y": 0.18,
         "hy_spread": 3.71,
         "hy_spread_z": 2.0,
-        "hyg_minus_lqd_1m": -0.0117
+        "hyg_minus_lqd_1m": -0.0084
       }
     },
     "volatility": {
@@ -45,23 +45,23 @@
       }
     },
     "trend": {
-      "raw": -0.013349003740411272,
+      "raw": 0.02536505216748952,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "spy_price": 719.14,
-        "sma50": 742.93,
-        "sma200": 735.65,
-        "pct_above_200dma": -0.0224
+        "spy_price": 727.39,
+        "sma50": 742.0,
+        "sma200": 735.88,
+        "pct_above_200dma": -0.0115
       }
     },
     "breadth": {
-      "raw": -0.6363636363636364,
+      "raw": -0.4545454545454546,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "pct_sectors_above_50dma": 0.182,
-        "n_above": 2,
+        "pct_sectors_above_50dma": 0.273,
+        "n_above": 3,
         "n_total": 11
       }
     },
@@ -78,13 +78,13 @@
       }
     },
     "crypto": {
-      "raw": -0.8011379987368635,
+      "raw": -0.7274331273199435,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "btc_30d_return": -0.3101,
-        "btc_pct_from_50dma": -0.2715,
-        "eth_30d_return": -0.2127,
+        "btc_30d_return": -0.2744,
+        "btc_pct_from_50dma": -0.2486,
+        "eth_30d_return": -0.1465,
         "n_components": 3
       }
     }
