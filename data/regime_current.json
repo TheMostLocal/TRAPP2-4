@@ -6,10 +6,10 @@
     "macro": 0.134,
     "liquidity": -0.355,
     "volatility": 0.487,
-    "valuation": -0.002,
+    "valuation": -0.111,
     "trend": 0.025,
     "breadth": -0.455,
-    "commodity": -0.417,
+    "commodity": -0.424,
     "crypto": -0.727
   },
   "signal_confidences": {
@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0188,
-    "risk_on_melt_up": 0.0004,
-    "inflation_shock": 0.0532,
-    "recession_fear": 0.0653,
-    "risk_off": 0.3447,
-    "neutral": 0.5176
+    "expansion": 0.0187,
+    "risk_on_melt_up": 0.0005,
+    "inflation_shock": 0.0491,
+    "recession_fear": 0.0681,
+    "risk_off": 0.3465,
+    "neutral": 0.5171
   },
   "drivers": [
     {
@@ -70,10 +70,10 @@
       "vix9d_over_vix": 0.7012
     },
     "valuation": {
-      "spy_pe": 20.89,
-      "earnings_yield": 0.0479,
+      "spy_pe": 22.07,
+      "earnings_yield": 0.0453,
       "real_10y": 0.0117,
-      "fed_model_spread": 0.0362
+      "fed_model_spread": 0.0336
     },
     "trend": {
       "spy_price": 727.39,
@@ -87,10 +87,10 @@
       "n_total": 11
     },
     "commodity": {
-      "copper_60d_return": -0.1639,
-      "oil_60d_return": -0.2181,
-      "gold_oil_ratio": 45.344,
-      "gold_oil_zscore": -0.715,
+      "copper_60d_return": -0.1664,
+      "oil_60d_return": -0.2216,
+      "gold_oil_ratio": 45.581,
+      "gold_oil_zscore": -0.697,
       "n_components": 3
     },
     "crypto": {
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-20T01:48:45+00:00",
+  "computed_at": "2026-12-20T07:26:42+00:00",
   "inputs_complete": true
 }
