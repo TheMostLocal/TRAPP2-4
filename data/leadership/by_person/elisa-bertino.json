@@ -13,17 +13,17 @@
   ],
   "employers": [
     {
+      "company": "University of Genoa",
+      "start": null,
+      "end": null
+    },
+    {
       "company": "Purdue University",
       "start": null,
       "end": null
     },
     {
       "company": "University of Milan",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "University of Genoa",
       "start": null,
       "end": null
     }

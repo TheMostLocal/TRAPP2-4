@@ -5,14 +5,14 @@
   "birthPlace": "New Haven",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Vint%20Cerf%20ForMemRS.jpg",
   "occupations": [
-    "computer scientist",
     "university teacher",
-    "technology evangelist",
-    "engineer"
+    "engineer",
+    "computer scientist",
+    "technology evangelist"
   ],
   "education": [
-    "Van Nuys High School",
     "University of California, Los Angeles",
+    "Van Nuys High School",
     "Stanford University"
   ],
   "employers": [

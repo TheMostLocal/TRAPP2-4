@@ -1,6 +1,6 @@
 {
   "ticker": "ACHR",
-  "fetchedAt": "2026-12-15T06:58:18.586367Z",
+  "fetchedAt": "2026-12-21T19:16:01.429920Z",
   "people": [
     {
       "qid": "Q123005060",
@@ -70,9 +70,9 @@
         "birthPlace": "Moweaqua",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brett%20Adcock%2001.jpg",
         "occupations": [
+          "business executive",
           "innovator",
-          "entrepreneur",
-          "business executive"
+          "entrepreneur"
         ],
         "education": [
           "University of Florida"
