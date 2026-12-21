@@ -26,7 +26,7 @@
     "expansion": 0.0305,
     "risk_on_melt_up": 0.0011,
     "inflation_shock": 0.0429,
-    "recession_fear": 0.0473,
+    "recession_fear": 0.0472,
     "risk_off": 0.2551,
     "neutral": 0.6233
   },
@@ -72,8 +72,8 @@
     "valuation": {
       "spy_pe": 22.19,
       "earnings_yield": 0.0451,
-      "real_10y": 0.0126,
-      "fed_model_spread": 0.0325
+      "real_10y": 0.0125,
+      "fed_model_spread": 0.0326
     },
     "trend": {
       "spy_price": 727.39,
