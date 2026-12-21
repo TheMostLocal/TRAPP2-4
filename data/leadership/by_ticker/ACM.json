@@ -1,6 +1,6 @@
 {
   "ticker": "ACM",
-  "fetchedAt": "2026-12-15T06:58:18.586652Z",
+  "fetchedAt": "2026-12-21T19:16:01.430163Z",
   "people": [
     {
       "qid": "Q18619030",
@@ -48,8 +48,8 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alw-portrait-2014.jpg",
         "occupations": [
-          "computer scientist",
-          "university teacher"
+          "university teacher",
+          "computer scientist"
         ],
         "education": [
           "Stuyvesant High School",
@@ -57,11 +57,6 @@
           "University of Massachusetts Amherst"
         ],
         "employers": [
-          {
-            "company": "Imperial College London",
-            "start": null,
-            "end": null
-          },
           {
             "company": "University of California, Santa Cruz",
             "start": null,
@@ -71,6 +66,11 @@
             "company": "Universit\u00e0 della Svizzera italiana",
             "start": "2004-08-01",
             "end": "2006-12-31"
+          },
+          {
+            "company": "Imperial College London",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
@@ -103,17 +103,17 @@
         ],
         "employers": [
           {
+            "company": "University of Genoa",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Purdue University",
             "start": null,
             "end": null
           },
           {
             "company": "University of Milan",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "University of Genoa",
             "start": null,
             "end": null
           }
@@ -156,8 +156,8 @@
         "birthPlace": "Vienna",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gabriele%20Kotsis%202014.jpg",
         "occupations": [
-          "computer scientist",
-          "university teacher"
+          "university teacher",
+          "computer scientist"
         ],
         "education": [
           "University of Vienna"
@@ -221,12 +221,12 @@
         "birthPlace": "Durham",
         "image": null,
         "occupations": [
-          "computer scientist",
-          "university teacher"
+          "university teacher",
+          "computer scientist"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "Duke University"
+          "Duke University",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [
           {
@@ -280,8 +280,8 @@
         "birthPlace": "Istanbul",
         "image": null,
         "occupations": [
-          "university teacher",
-          "computer scientist"
+          "computer scientist",
+          "university teacher"
         ],
         "education": [
           "National Technical University of Athens",
@@ -354,14 +354,14 @@
         "birthPlace": "New Haven",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Vint%20Cerf%20ForMemRS.jpg",
         "occupations": [
-          "computer scientist",
           "university teacher",
-          "technology evangelist",
-          "engineer"
+          "engineer",
+          "computer scientist",
+          "technology evangelist"
         ],
         "education": [
-          "Van Nuys High School",
           "University of California, Los Angeles",
+          "Van Nuys High School",
           "Stanford University"
         ],
         "employers": [
@@ -436,13 +436,13 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stuart%20Feldman%202007%20retouched.jpg",
         "occupations": [
-          "mathematician",
           "engineer",
+          "mathematician",
           "computer scientist"
         ],
         "education": [
-          "Princeton University",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Princeton University"
         ],
         "employers": [
           {
@@ -505,8 +505,8 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Sammet%20UMD%201979.jpg",
         "occupations": [
-          "computer scientist",
-          "mathematician"
+          "mathematician",
+          "computer scientist"
         ],
         "education": [
           "University of Illinois Urbana-Champaign",
@@ -555,10 +555,10 @@
         "birthPlace": "Toronto",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Klawe%202015.jpg",
         "occupations": [
-          "mathematician",
-          "computer scientist",
           "academic administrator",
-          "university teacher"
+          "university teacher",
+          "mathematician",
+          "computer scientist"
         ],
         "education": [
           "Strathcona Composite High School",
@@ -581,16 +581,6 @@
             "end": null
           },
           {
-            "company": "University of Toronto",
-            "start": "1978-01-01",
-            "end": "1980-01-01"
-          },
-          {
-            "company": "IBM",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "University of Alberta",
             "start": null,
             "end": null
@@ -599,6 +589,16 @@
             "company": "Princeton University",
             "start": "2002-01-01",
             "end": "2006-01-01"
+          },
+          {
+            "company": "University of Toronto",
+            "start": "1978-01-01",
+            "end": "1980-01-01"
+          },
+          {
+            "company": "IBM",
+            "start": null,
+            "end": null
           }
         ],
         "positions": []
