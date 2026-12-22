@@ -49,6 +49,8 @@ jobs:
       - name: Install requirements
         run: pip install -r requirements.txt
 
+      - name: Self-test - the fetch finds the company, not the ticker string (z262; never blocks)
+        run: python tests/test_company_facts.py > /tmp/cf_tests.txt 2>&1 && tail -2 /tmp/cf_tests.txt || { tail -20 /tmp/cf_tests.txt; echo "::warning::company-facts self-test failed"; }
       - name: Fetch company facts (Wikidata)
         env:
           PRIVATE_READ_TOKEN: ${{ secrets.PRIVATE_READ_TOKEN }}   # z239: XTRAPP is key-only (read through the API once private)

@@ -56,6 +56,17 @@ Output schema:
 
 Runs in the nightly workflow. Best-effort: individual ticker failures don't
 break the workflow.
+
+z262 - WHICH ENTITY IS THE COMPANY. Until z262 a ticker with no clean P249 went to Wikidata's free-text search and
+took the first hit counted as a business: UNH = University of New Hampshire, MS = EgyptAir, KO = University of
+Copenhagen, BA = British Airways - 257 of 614 checkable profiles across the four books (12-22). Now, in order:
+  cik     - the SEC's company number (TRAPP2-ANALYTICS data/sec/<T>.json) on Wikidata (P5531): the company itself
+  listing - an NYSE / NASDAQ listing (P414) whose ticker qualifier is ours and that hasn't ended
+  ticker  - P249, then a listing on any exchange (as before)
+  search  - the text search, only for a candidate whose label passes company_identity.check
+Every match but cik is checked against the book row (data/master.json) with the full facts before it is written
+(company_identity.check - the app's companyProfileCheck rule): a mismatch is written as no entity, with what was
+turned down. Each run re-checks every existing file against its row; a wrong one is fetched again first.
 """
 
 import json
@@ -65,6 +76,9 @@ from datetime import datetime
 from pathlib import Path
 
 import requests
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import company_identity                     # noqa: E402 - z262: is this entity the company?
 
 # Repo owner — resolved at runtime so the pipeline follows the repos to any
 # GitHub account. Actions sets GITHUB_REPOSITORY_OWNER automatically;
@@ -87,6 +101,9 @@ COMPANY_DIR = ROOT / "data" / "company"
 TICKERS_FILE = ROOT / "data" / "tickers.txt"
 COMPANY_DIR.mkdir(parents=True, exist_ok=True)
 MANIFEST_FILE = COMPANY_DIR / "_manifest.json"
+MASTER_FILE = ROOT / "data" / "master.json"                  # z262: the book rows the identity check reads
+SEC_FILE = f"https://raw.githubusercontent.com/{_GH_OWNER}/TRAPP2-ANALYTICS/main/data/sec/{{}}.json"   # z262: CIK
+US_EXCHANGES = ("Q13677", "Q82059")                         # z262: NYSE, NASDAQ (as the headcount's listing lookup)
 
 # Skip tickers that can't have meaningful Wikidata company entries.
 # These are derivatives / indexes / ETFs / FX / crypto / futures — no company behind them.
@@ -263,107 +280,129 @@ def sparql_query(query, retries=4):
     return None
 
 
-def find_qid_for_ticker(ticker):
+_CIK = {}
+
+
+def sec_cik(ticker):
+    """z262: the SEC's company number for a ticker - TRAPP2-ANALYTICS data/sec/<T>.json (its SEC run keeps one per book
+    ticker the SEC lists); None without a file (a foreign listing, a fund, a ticker the SEC doesn't list)."""
+    if ticker in _CIK:
+        return _CIK[ticker]
+    cik = None
+    try:
+        r = requests.get(SEC_FILE.format(ticker), headers={"User-Agent": UA}, timeout=20)
+        if r.status_code == 200:
+            c = (r.json() or {}).get("cik")
+            cik = int(c) if str(c or "").strip().isdigit() else None
+    except Exception:                                    # noqa: BLE001 - no CIK: the other ways
+        cik = None
+    _CIK[ticker] = cik
+    return cik
+
+
+def _first(result):
+    b = ((result or {}).get("results") or {}).get("bindings") or []
+    if not b:
+        return None, None
+    return b[0]["company"]["value"].rsplit("/", 1)[-1], (b[0].get("companyLabel") or {}).get("value")
+
+
+def load_rows():
+    """z262: {TICKER: master row} - the names, websites and countries the identity check reads."""
+    try:
+        d = json.loads(MASTER_FILE.read_text())
+    except Exception:                                    # noqa: BLE001
+        return {}
+    rows = d if isinstance(d, list) else (d.get("rows") or [])
+    return {str(r.get("ticker") or "").strip().upper(): r for r in rows if isinstance(r, dict) and r.get("ticker")}
+
+
+def row_for(rows, ticker):
+    t = str(ticker or "").upper()
+    return rows.get(t) or rows.get(t.replace(".", "-")) or rows.get(t.replace("-", "."))
+
+
+def find_qid_for_ticker(ticker, row=None):
     """
-    Look up the Wikidata QID for a ticker.
-
-    THREE STRATEGIES tried in order, because Wikidata's P249 (ticker symbol)
-    is sparsely populated and only the most-followed companies have it set
-    cleanly. Without these fallbacks, the script returns None for ~70% of
-    tickers and writes no JSON file — which is exactly the bug the user
-    reported (only NFLX worked).
-
-      1. P249 exact match — works for ~30% of tickers (well-curated entries)
-      2. Wikidata Search API by ticker — works for ~50% more (uses Elastic
-         search index which is less strict than SPARQL P249)
-      3. Common-name fallback — last resort, queries by ticker as a name
-
-    Returns (qid, label) or (None, None).
+    z262: (qid, label, how) or (None, None, None). `how` says how the entity was found - 'cik', 'listing', 'ticker'
+    or 'search' (see the module note); everything but 'cik' is checked against the book row in fetch_ticker before a
+    file is written. The text search keeps only a candidate whose label and description already pass that check.
     """
-    # Strategy 1: P249 SPARQL lookup (most precise when it works)
-    query = f"""
+    label_q = 'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }'
+    # 1. the SEC's company number - the company itself
+    cik = sec_cik(ticker)
+    if cik:
+        qid, label = _first(sparql_query(f"""
+        SELECT ?company ?companyLabel WHERE {{
+          VALUES ?k {{ "{cik:010d}" "{cik}" }}
+          ?company wdt:P5531 ?k .
+          {label_q}
+        }} LIMIT 1"""))
+        if qid:
+            log(f"  ✓ CIK match: {qid} ({label})")
+            return qid, label, "cik"
+    # 2. an NYSE / NASDAQ listing whose ticker qualifier is ours (Wikidata writes classes with a dot: BRK.B)
+    if not any(ticker.endswith(sfx) for sfx in (".L", ".PA", ".T", ".TO", ".HK", ".SW", ".DE", ".AS", ".MI", ".KS",
+                                                  ".SS", ".SZ", ".TW", ".AX", ".CO", ".ST", ".OL", ".HE", ".MC", ".BR")):
+        tk = ticker.replace("-", ".")
+        qid, label = _first(sparql_query(f"""
+        SELECT ?company ?companyLabel WHERE {{
+          VALUES ?ex {{ {' '.join('wd:' + x for x in US_EXCHANGES)} }}
+          ?company p:P414 ?st . ?st ps:P414 ?ex ; pq:P249 "{tk}" .
+          FILTER NOT EXISTS {{ ?st pq:P582 ?ended . }}
+          {label_q}
+        }} LIMIT 1"""))
+        if qid:
+            log(f"  ✓ NYSE / NASDAQ listing match: {qid} ({label})")
+            return qid, label, "listing"
+    # 3. P249 exact (a business), as before
+    qid, label = _first(sparql_query(f"""
     SELECT ?company ?companyLabel (COUNT(?sitelink) AS ?links) WHERE {{
       ?company wdt:P249 "{ticker}" .
       ?company wdt:P31/wdt:P279* wd:Q4830453 .
       OPTIONAL {{ ?sitelink schema:about ?company . }}
-      SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }}
+      {label_q}
     }}
     GROUP BY ?company ?companyLabel
     ORDER BY DESC(?links)
-    LIMIT 1
-    """
-    result = sparql_query(query)
-    if result:
-        bindings = result.get("results", {}).get("bindings", [])
-        if bindings:
-            qid_uri = bindings[0]["company"]["value"]
-            qid = qid_uri.rsplit("/", 1)[-1]
-            label = bindings[0].get("companyLabel", {}).get("value")
-            log(f"  ✓ P249 match: {qid} ({label})")
-            return qid, label
-
-    # Strategy 2: Wikidata Search API (Elastic-based, much more forgiving)
-    # Returns an array of candidates; we filter to those that look like companies
-    # by checking their P31 (instance-of) values match Q4830453 (business).
-    try:
-        time.sleep(0.5)
-        r = requests.get(
-            "https://www.wikidata.org/w/api.php",
-            params={
-                "action": "wbsearchentities",
-                "search": ticker,
-                "language": "en",
-                "format": "json",
-                "type": "item",
-                "limit": 10,
-            },
-            headers=HEADERS,
-            timeout=20,
-        )
-        if r.status_code == 200:
-            candidates = r.json().get("search", [])
-            for cand in candidates:
-                qid = cand.get("id")
-                if not qid:
-                    continue
-                # Verify it's actually a company via a focused SPARQL check
-                verify_q = f"""
-                ASK {{
-                  wd:{qid} wdt:P31/wdt:P279* wd:Q4830453 .
-                }}
-                """
-                time.sleep(0.5)
-                vr = sparql_query(verify_q)
-                if vr and vr.get("boolean") is True:
-                    label = cand.get("label") or cand.get("description") or ticker
-                    log(f"  ✓ Search API match: {qid} ({label})")
-                    return qid, label
-    except Exception as e:
-        log(f"  Search API error: {e}")
-
-    # Strategy 3: P414 (stock exchange) + ticker partial-match via SPARQL
-    # Some entities have ticker info on the stock-exchange statement rather than
-    # via P249. This catches another ~10% of tickers.
-    query3 = f"""
+    LIMIT 1"""))
+    if qid:
+        log(f"  ✓ P249 match: {qid} ({label})")
+        return qid, label, "ticker"
+    # 4. a listing on any exchange with our ticker as its qualifier, as before
+    qid, label = _first(sparql_query(f"""
     SELECT ?company ?companyLabel WHERE {{
       ?company p:P414 ?ex .
       ?ex pq:P249 "{ticker}" .
       ?company wdt:P31/wdt:P279* wd:Q4830453 .
-      SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }}
+      {label_q}
     }}
-    LIMIT 1
-    """
-    result = sparql_query(query3)
-    if result:
-        bindings = result.get("results", {}).get("bindings", [])
-        if bindings:
-            qid_uri = bindings[0]["company"]["value"]
-            qid = qid_uri.rsplit("/", 1)[-1]
-            label = bindings[0].get("companyLabel", {}).get("value")
-            log(f"  ✓ P414 qualifier match: {qid} ({label})")
-            return qid, label
-
-    return None, None
+    LIMIT 1"""))
+    if qid:
+        log(f"  ✓ P414 qualifier match: {qid} ({label})")
+        return qid, label, "listing"
+    # 5. the text search - only a candidate that already looks like this company (z262: it took the first business)
+    try:
+        time.sleep(0.5)
+        r = requests.get(WIKIDATA_API, params={"action": "wbsearchentities", "search": ticker, "language": "en",
+                                               "format": "json", "type": "item", "limit": 10}, headers=HEADERS, timeout=20)
+        if r.status_code == 200:
+            for cand in r.json().get("search", []):
+                qid = cand.get("id")
+                if not qid:
+                    continue
+                ok, why = company_identity.check(row, {"name": cand.get("label"), "description": cand.get("description")})
+                if not ok:
+                    continue
+                time.sleep(0.5)
+                vr = sparql_query(f"ASK {{ wd:{qid} wdt:P31/wdt:P279* wd:Q4830453 . }}")
+                if vr and vr.get("boolean") is True:
+                    label = cand.get("label") or ticker
+                    log(f"  ✓ Search API match: {qid} ({label}; {why})")
+                    return qid, label, "search"
+    except Exception as e:                               # noqa: BLE001
+        log(f"  Search API error: {e}")
+    return None, None, None
 
 
 def fetch_company_facts(qid, ticker):
@@ -473,31 +512,38 @@ def fetch_company_facts(qid, ticker):
     }
 
 
-def fetch_ticker(ticker):
-    """Resolve a ticker → write its company facts JSON file. Returns (ok, msg)."""
-    qid, _label = find_qid_for_ticker(ticker)
+def _write_no_entity(ticker, rejected=None):
+    """The no-entity marker (re-checked after the freshness window). z262: with what was turned down, if anything."""
+    try:
+        (COMPANY_DIR / f"{ticker}.json").write_text(json.dumps(dict({
+            "ticker": ticker, "fetchedAt": datetime.utcnow().isoformat() + "Z",
+            "source": "wikidata", "_noEntity": True, "name": None,
+        }, **({"_rejected": rejected} if rejected else {})), indent=2))
+    except Exception:
+        pass
+
+
+def fetch_ticker(ticker, row=None):
+    """Resolve a ticker → write its company facts JSON file. Returns (ok, msg). z262: `row` = its book row."""
+    qid, _label, how = find_qid_for_ticker(ticker, row)
     if not qid:
-        # Write a lightweight marker so this ticker isn't re-attempted every
-        # night (no-QID tickers — ETFs, obscure foreign listings — rarely gain
-        # a Wikidata entry suddenly). It still re-checks after the freshness
-        # window expires, in case an entry was added.
-        try:
-            (COMPANY_DIR / f"{ticker}.json").write_text(json.dumps({
-                "ticker": ticker, "fetchedAt": datetime.utcnow().isoformat() + "Z",
-                "source": "wikidata", "_noEntity": True, "name": None,
-            }, indent=2))
-        except Exception:
-            pass
+        _write_no_entity(ticker)                         # re-checked after the freshness window
         return False, "no Wikidata QID found"
     facts = fetch_company_facts(qid, ticker)
     if not facts or not facts.get("name"):
         return False, f"empty facts for QID {qid}"
-
+    if how != "cik":                                     # z262: is it this company? (the app checks the same way)
+        ok, why = company_identity.check(row, facts)
+        if not ok:
+            _write_no_entity(ticker, {"qid": qid, "name": facts.get("name"), "how": how, "why": why})
+            return False, f"QID {qid} ({facts.get('name')}, by {how}) is not this company - {why}"
     output = {
         "ticker": ticker,
         "qid": qid,
         "fetchedAt": datetime.utcnow().isoformat() + "Z",
         "source": "wikidata",
+        "matchedBy": how,                                # z262: cik | listing | ticker | search
+        **({"cik": f"{_CIK[ticker]:010d}"} if _CIK.get(ticker) else {}),
         **facts,
     }
     out_path = COMPANY_DIR / f"{ticker}.json"
@@ -506,7 +552,7 @@ def fetch_ticker(ticker):
     n_exec = len(facts["executives"])
     n_board = len(facts["board"])
     n_products = len(facts["products"])
-    return True, f"QID={qid}, {n_exec} execs, {n_board} board, {n_products} products"
+    return True, f"QID={qid} by {how}, {n_exec} execs, {n_board} board, {n_products} products"
 
 
 def _is_fresh(ticker, max_age_days=30):
@@ -548,8 +594,27 @@ def main():
     force = _os.environ.get("FACTS_FORCE", "") == "1"
     start = time.time()
 
+    # z262: every existing profile checked against its book row - a wrong one (the fetch before z262) goes first
+    rows = load_rows()
+    wrong = []
+    for t in tickers:
+        f = COMPANY_DIR / f"{t}.json"
+        if not f.exists():
+            continue
+        try:
+            d = json.loads(f.read_text())
+        except Exception:
+            continue
+        if d.get("_noEntity") or d.get("matchedBy") == "cik":
+            continue
+        if not company_identity.check(row_for(rows, t), d)[0]:
+            wrong.append(t)
+    if wrong:
+        log(f"z262: {len(wrong)} profile(s) on file are not their company - fetched again first: "
+            + ", ".join(wrong[:20]) + (f" … (+{len(wrong) - 20})" if len(wrong) > 20 else ""))
     # Partition: stale/missing first (these need work), skip the fresh ones.
-    to_fetch = tickers if force else [t for t in tickers if not _is_fresh(t, max_age_days)]
+    to_fetch = tickers if force else [t for t in tickers if t in set(wrong) or not _is_fresh(t, max_age_days)]
+    to_fetch = [t for t in to_fetch if t in set(wrong)] + [t for t in to_fetch if t not in set(wrong)]
     skipped = len(tickers) - len(to_fetch)
     log(f"Company facts: {len(tickers)} total · {skipped} fresh (skipped) · {len(to_fetch)} to fetch · budget {budget_secs}s")
 
@@ -570,7 +635,7 @@ def main():
             log(f"⏱ Hit time budget after {fetched_count} fetches — stopping; remaining stale tickers will refresh next run.")
             break
         try:
-            ok, msg = fetch_ticker(ticker)
+            ok, msg = fetch_ticker(ticker, row_for(rows, ticker))
             if ok:
                 log(f"✓ {ticker:7s} — {msg}")
                 success += 1
