@@ -41,8 +41,9 @@ class Fetch(unittest.TestCase):
         (self.tmp / "company").mkdir()
         (self.tmp / "master.json").write_text(json.dumps(ROWS))
         self.saved = (fcf.COMPANY_DIR, fcf.MASTER_FILE, fcf.TICKERS_FILE, fcf.requests.get, fcf.sparql_query,
-                      fcf.fetch_company_facts, fcf.time.sleep, fcf.log, dict(fcf._CIK))
+                      fcf.fetch_company_facts, fcf.time.sleep, fcf.log, dict(fcf._CIK), fcf.MANIFEST_FILE)
         fcf.COMPANY_DIR, fcf.MASTER_FILE = self.tmp / "company", self.tmp / "master.json"
+        fcf.MANIFEST_FILE = self.tmp / "company" / "_manifest.json"          # never the book's own manifest
         fcf.TICKERS_FILE = self.tmp / "tickers.txt"
         fcf.time.sleep = lambda s: None
         self.logs, self.queries = [], []
@@ -51,7 +52,7 @@ class Fetch(unittest.TestCase):
 
     def tearDown(self):
         (fcf.COMPANY_DIR, fcf.MASTER_FILE, fcf.TICKERS_FILE, fcf.requests.get, fcf.sparql_query,
-         fcf.fetch_company_facts, fcf.time.sleep, fcf.log, cik) = self.saved
+         fcf.fetch_company_facts, fcf.time.sleep, fcf.log, cik, fcf.MANIFEST_FILE) = self.saved
         fcf._CIK.clear()
         fcf._CIK.update(cik)
 
