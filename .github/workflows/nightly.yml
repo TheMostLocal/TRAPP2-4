@@ -100,6 +100,8 @@ jobs:
       # and every cross-repo reader (bot, research, Supabase). master.csv stays
       # pure-pulled; the app layers the same corrections itself. Never blocks.
       - name: Apply human corrections (XTRAPP)
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.PRIVATE_READ_TOKEN }}   # z239: XTRAPP is key-only (read through the API once private)
         run: python pipeline/human_corrections.py master
         continue-on-error: true
 
