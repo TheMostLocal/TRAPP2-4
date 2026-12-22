@@ -121,12 +121,48 @@ class Fetch(unittest.TestCase):
         fcf.find_qid_for_ticker("7203.T", {"name": "Toyota Motor Corporation"})
         self.assertFalse(any("VALUES ?ex" in x for x in self.queries), "a Tokyo listing skips the US query")
 
+    def test_z263_the_facts_query_reads_current_officers_only(self):
+        seen = []
+        fcf.sparql_query = lambda q, retries=4: (seen.append(q) or {"results": {"bindings": []}})
+        saved = self.saved[5]                                            # the real fetch_company_facts
+        saved("Q37156", "IBM")
+        q = seen[0]
+        for prop, var in (("P169", "ceo"), ("P488", "chair"), ("P3320", "board")):
+            self.assertIn(f"p:{prop} ?{var}St", q)
+            self.assertIn(f"FILTER NOT EXISTS {{ ?{var}St pq:P582 ?{var}End }}", q)
+            self.assertIn(f"FILTER(?{var}Rk != wikibase:DeprecatedRank)", q)
+            self.assertNotIn(f"wdt:{prop} ", q)
+
+    def test_z263_a_file_written_before_is_fetched_again_after_the_wrong_ones(self):
+        rows = [dict(r) for r in ROWS] + [{"ticker": "KO", "name": "The Coca-Cola Company", "web_url": "https://www.coca-colacompany.com",
+                                           "country": "United States"}]
+        fcf.MASTER_FILE.write_text(json.dumps(rows))
+        fresh = "2099-01-01T00:00:00Z"
+        files = {"UNH": {"name": "University of New Hampshire", "description": "public research university", "website": "https://www.unh.edu/"},
+                 "IBM": {"name": "IBM", "website": "https://www.ibm.com/"},
+                 "KO": {"name": "The Coca-Cola Company", "website": "https://www.coca-colacompany.com/", "officers": "current", "matchedBy": "cik"},
+                 "DELL": {"ticker": "DELL", "_noEntity": True, "name": None}}
+        for t, d in files.items():
+            (fcf.COMPANY_DIR / f"{t}.json").write_text(json.dumps(dict(d, ticker=t, fetchedAt=fresh)))
+        fcf.TICKERS_FILE.write_text("IBM\nKO\nUNH\nDELL\n")
+        calls = []
+        saved_ft = fcf.fetch_ticker
+        fcf.fetch_ticker = lambda t, row=None: (calls.append(t) or (True, "ok"))
+        sys.modules["human_corrections"] = types.SimpleNamespace(apply_leadership_to_dir=lambda d, t: {})
+        try:
+            fcf.main()
+        finally:
+            fcf.fetch_ticker = saved_ft
+            sys.modules.pop("human_corrections", None)
+        self.assertEqual(calls, ["UNH", "IBM"], "the wrong file first, then the one written before z263; KO (current) and the marker left")
+        self.assertTrue(any("z263: 1 profile(s) written before z263" in m for m in self.logs), self.logs)
+
     def test_each_run_fetches_a_wrong_file_first(self):
         (fcf.COMPANY_DIR / "UNH.json").write_text(json.dumps({"ticker": "UNH", "qid": "Q49207", "name": "University of New Hampshire",
                                                               "description": "public research university", "website": "https://www.unh.edu/",
                                                               "fetchedAt": "2099-01-01T00:00:00Z"}))
         (fcf.COMPANY_DIR / "IBM.json").write_text(json.dumps({"ticker": "IBM", "qid": "Q37156", "name": "IBM", "website": "https://www.ibm.com/",
-                                                              "fetchedAt": "2099-01-01T00:00:00Z"}))
+                                                              "officers": "current", "fetchedAt": "2099-01-01T00:00:00Z"}))
         fcf.TICKERS_FILE.write_text("IBM\nUNH\n")
         calls = []
         saved_ft = fcf.fetch_ticker
