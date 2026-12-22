@@ -1,27 +1,27 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-22T15:52:11.250603Z",
+  "updatedAt": "2026-12-22T16:07:10.961362Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
-      "raw": 0.13414634736402728,
+      "raw": 0.6062284561541781,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "avg_1m_sector_return": -0.0011,
+        "avg_1m_sector_return": 0.0382,
         "n_sectors": 11,
         "indpro_yoy": 0.0184
       }
     },
     "liquidity": {
-      "raw": -0.3453478032264978,
+      "raw": -0.1260213700755056,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
         "t10y2y": 0.16,
         "hy_spread": 3.65,
         "hy_spread_z": 1.82,
-        "hyg_minus_lqd_1m": -0.0084
+        "hyg_minus_lqd_1m": 0.0047
       }
     },
     "volatility": {
@@ -34,34 +34,34 @@
       }
     },
     "valuation": {
-      "raw": -0.10662347704186625,
+      "raw": -0.10594639295225933,
       "confidence": 0.85,
       "tier": "LIVE",
       "note": {
-        "spy_pe": 21.95,
+        "spy_pe": 21.94,
         "earnings_yield": 0.0456,
         "real_10y": 0.0125,
         "fed_model_spread": 0.0331
       }
     },
     "trend": {
-      "raw": 0.02536505216748952,
+      "raw": 0.034319389665611495,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "spy_price": 727.39,
-        "sma50": 742.0,
-        "sma200": 735.88,
-        "pct_above_200dma": -0.0115
+        "spy_price": 731.48,
+        "sma50": 741.06,
+        "sma200": 736.18,
+        "pct_above_200dma": -0.0064
       }
     },
     "breadth": {
-      "raw": -0.4545454545454546,
+      "raw": -0.2727272727272727,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "pct_sectors_above_50dma": 0.273,
-        "n_above": 3,
+        "pct_sectors_above_50dma": 0.364,
+        "n_above": 4,
         "n_total": 11
       }
     },
@@ -78,13 +78,13 @@
       }
     },
     "crypto": {
-      "raw": -0.5832628769144108,
+      "raw": -0.6843730146362001,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "btc_30d_return": -0.2108,
-        "btc_pct_from_50dma": -0.2213,
-        "eth_30d_return": -0.049,
+        "btc_30d_return": -0.2514,
+        "btc_pct_from_50dma": -0.2367,
+        "eth_30d_return": -0.1168,
         "n_components": 3
       }
     }
