@@ -10,7 +10,8 @@ right after the pull. The app already does the same on the frontend
     python pipeline/human_corrections.py master   # equity repos: data/master.json
     python pipeline/human_corrections.py grades   # TRAPP2-ANALYTICS: data/research_grades.json
 
-Source: <owner>/XTRAPP/main/data/xtrapp_data.json (raw, public).
+Source: <owner>/XTRAPP/main/data/xtrapp_data.json (raw, public until z239; key-only from z239: read through the
+        GitHub API with the Actions secret PRIVATE_READ_TOKEN when it is set - see _request below).
     - overrides:   { TICKER: { field: {value, setAt, expiresAt, verified, source} } }
                    (legacy flat values are accepted and treated as permanent)
     - humanGrades: { TICKER: {ticker, grade, status, note, updatedAt} }
@@ -37,6 +38,7 @@ same corrections itself, which keeps its "pulled X -> you set Y" display honest.
 import json
 import math
 import os
+import re
 import sys
 import urllib.request
 from datetime import datetime, timezone
@@ -104,14 +106,35 @@ def _finite(o):
     return o
 
 
+# z239 SR-TOP: XTRAPP is key-only (the owner's corrections, Review decisions, theses) and goes private. With the Actions
+# secret PRIVATE_READ_TOKEN (a fine-grained token with Contents: Read on XTRAPP and TRAPP2-PORT) the file comes through
+# the GitHub API, so this keeps working once the repo is private; without it, the public raw URL as before. The token
+# goes to api.github.com only, only for those two repos, and is never printed. The same lines are in every copy of this
+# file (TRAPP2, TRAPP2-2, -3, -4, TRAPP2-ANALYTICS).
+_PRIVATE_REPOS = ("XTRAPP", "TRAPP2-PORT")
+_RAW_RE = re.compile(r"^https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/(?:refs/heads/)?main/([^?#]+)")
+
+
+def _request(url, headers):
+    tok = (os.environ.get("PRIVATE_READ_TOKEN") or "").strip()
+    m = _RAW_RE.match(url or "")
+    if tok and m and m.group(2) in _PRIVATE_REPOS:
+        h = dict(headers, Authorization=f"Bearer {tok}", Accept="application/vnd.github.raw")
+        h["X-GitHub-Api-Version"] = "2022-11-28"
+        return urllib.request.Request(
+            f"https://api.github.com/repos/{m.group(1)}/{m.group(2)}/contents/{m.group(3)}?ref=main", headers=h)
+    return urllib.request.Request(url, headers=headers)
+
+
 def load_xtrapp():
     try:
-        req = urllib.request.Request(XTRAPP_URL, headers={"User-Agent": "ValuatioHumanCorrections",
-                                                          "Cache-Control": "no-cache"})
+        req = _request(XTRAPP_URL, {"User-Agent": "ValuatioHumanCorrections", "Cache-Control": "no-cache"})
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.loads(r.read().decode("utf-8"))
     except Exception as e:
-        print(f"::warning::human corrections: could not read XTRAPP ({e}) - pulled data left as-is")
+        hint = "" if (os.environ.get("PRIVATE_READ_TOKEN") or "").strip() else \
+            " (XTRAPP is key-only from z239 - set the Actions secret PRIVATE_READ_TOKEN once it is private)"
+        print(f"::warning::human corrections: could not read XTRAPP ({e}) - pulled data left as-is{hint}")
         return None
 
 
