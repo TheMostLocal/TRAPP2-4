@@ -55,9 +55,13 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 TICKERS_FILE = DATA / "tickers.txt"
 HISTORY_DIR = DATA / "history"
+BARS_DIR = DATA / "bars"                         # z269: the book's own day tape (pipeline/fetch_intraday_bars.py)
 MANIFEST = DATA / "history_manifest.json"
 
 DEFAULT_YEARS = 20
+SHORT_DAYS = 40                                  # z269: what a healthy stored file fetches (the split check needs >= 5 shared dates)
+NAN_ROWS = {}                                    # z269: ticker -> {date: volume} - Yahoo's bars with no close (yet)
+TAPE_FILLS = {}                                  # z269: ticker -> [dates] whose close came from the day tape
 
 
 def log(*args):
@@ -157,7 +161,7 @@ def needs_refetch(ticker):
     except Exception:
         return False
     tail = [b for b in data[-6:] if isinstance(b, dict)]
-    if any(b.get("close") in (None, "", 0) for b in tail):
+    if any(b.get("close") in (None, "", 0) or b.get("src") == "tape" for b in tail):   # z269: + a tape close to replace
         return True
     cl = [float(b["close"]) for b in tail if b.get("close")]
     return any(_split_like(cl[i] / cl[i - 1]) for i in range(1, len(cl)) if cl[i - 1] > 0)
@@ -176,14 +180,19 @@ def is_fresh(ticker, max_age_days):
     return (datetime.now(timezone.utc).date() - last_dt).days <= max_age_days
 
 
-def fetch_one(ticker, years, retries=2):
-    """Return [{date, close, volume}] ascending, or None. Ends YESTERDAY (UTC)."""
+def fetch_one(ticker, years, retries=2, days=None):
+    """Return [{date, close, volume}] ascending, or None. Ends YESTERDAY (UTC).
+    z269: days = a short window for a healthy stored file (write_merged keeps the rest). A bar whose close isn't a finite
+    positive number is never returned - its date and volume go to NAN_ROWS[ticker]. Yahoo has a session's volume before
+    its close: 'not close' let NaN through, _finite() wrote it as close: null, and fresh bars win per date - the nightly
+    run wrote ~90 % of TRAPP2-4's newest rows that way every evening (12-19 to 12-23)."""
     last_err = None
+    NAN_ROWS.pop(ticker, None)
     for attempt in range(retries + 1):
         try:
             today = datetime.now(timezone.utc).date()
             end = today                  # 'end' exclusive → last bar = yesterday
-            start = end - timedelta(days=int(years * 365.25) + 5)
+            start = end - timedelta(days=int(days) if days else int(years * 365.25) + 5)
             t = yf.Ticker(ticker)
             df = t.history(start=start.isoformat(), end=end.isoformat(),
                            interval="1d", auto_adjust=False)
@@ -193,20 +202,23 @@ def fetch_one(ticker, years, retries=2):
                     time.sleep(1.5 * (attempt + 1))
                     continue
                 return None
-            bars = []
+            bars, nan_rows = [], {}
             for idx, row in df.iterrows():
-                try:
-                    close = float(row["Close"])
-                except (KeyError, ValueError, TypeError):
-                    continue
-                if not close or close <= 0:
-                    continue
                 date_iso = idx.strftime("%Y-%m-%d") if hasattr(idx, "strftime") else str(idx)[:10]
                 try:
                     vol = int(row["Volume"]) if row["Volume"] is not None else 0
                 except (KeyError, ValueError, TypeError):
                     vol = 0
+                try:
+                    close = float(row["Close"])
+                except (KeyError, ValueError, TypeError):
+                    close = None
+                if close is None or not math.isfinite(close) or close <= 0:     # z269: NaN passed 'not close'
+                    nan_rows[date_iso] = vol
+                    continue
                 bars.append({"date": date_iso, "close": round(close, 4), "volume": vol})
+            if nan_rows:
+                NAN_ROWS[ticker] = nan_rows
             bars.sort(key=lambda b: b["date"])
             return bars if bars else None
         except Exception as e:
@@ -219,6 +231,84 @@ def fetch_one(ticker, years, retries=2):
     if last_err:
         log(f"  ✗ {ticker}: {last_err}")
     return None
+
+
+def _pos(v):
+    try:
+        x = float(v)
+    except (TypeError, ValueError):
+        return None
+    return x if math.isfinite(x) and x > 0 else None
+
+
+def tape_row(ticker, day, volume=None):
+    """z269: a settled session's close from the book's own day tape - data/bars/<day>/<T>.json 'oc' (the quote's price
+    taken after that session, fetch_intraday_bars.py), else the next session's 'pc' (the same close, seen the morning
+    after). -> {date, close, volume, src: 'tape'} or None. Yahoo's settled close replaces it on a later run."""
+    def read(d):
+        try:
+            x = json.loads((BARS_DIR / d / f"{ticker}.json").read_text())
+            return x if isinstance(x, dict) else None
+        except Exception:
+            return None
+    doc = read(day)
+    close = _pos((doc or {}).get("oc"))
+    if close is None:
+        try:
+            later = sorted(q.name for q in BARS_DIR.iterdir() if q.is_dir() and q.name > day)
+        except Exception:
+            later = []
+        if later:
+            close = _pos((read(later[0]) or {}).get("pc"))
+    if close is None:
+        return None
+    if not volume:
+        try:
+            volume = sum(int(b[5]) for b in ((doc or {}).get("b") or []) if isinstance(b, list) and len(b) > 5 and b[5])
+        except (TypeError, ValueError):
+            volume = 0
+    return {"date": day, "close": round(close, 4), "volume": int(volume or 0), "src": "tape"}
+
+
+def fill_from_tape(ticker, bars, today=None):
+    """z269: the settled sessions Yahoo has no close for yet - its NaN rows, or a session newer than its last bar - take
+    the day tape's close. Only sessions before today (UTC), the window fetch_one asks for, and only where a tape exists."""
+    today = (today or datetime.now(timezone.utc).date()).isoformat()
+    have = {b["date"] for b in bars}
+    last = bars[-1]["date"] if bars else ""
+    nan = NAN_ROWS.get(ticker) or {}
+    try:
+        tape_days = {q.name for q in BARS_DIR.iterdir() if q.is_dir() and len(q.name) == 10 and q.name[4] == q.name[7] == "-"}
+    except Exception:
+        tape_days = set()
+    want = sorted(d for d in (set(nan) | {d for d in tape_days if d > last}) if d < today and d not in have)
+    added = [r for r in (tape_row(ticker, d, nan.get(d)) for d in want) if r]
+    if added:
+        TAPE_FILLS[ticker] = [r["date"] for r in added]
+        bars = sorted(list(bars) + added, key=lambda b: b["date"])
+    return bars
+
+
+def short_window(ticker):
+    """z269: a stored file with enough history and no split-like jump in its newest closes fetches a short window - the
+    merge keeps the rest and the z166 split check still has >= 5 shared dates - instead of 20 years every run (with the
+    null rows, needs_refetch sent ~1,500 TRAPP2-4 names back to Yahoo for 20 years each, twice a day). None = full."""
+    p = HISTORY_DIR / f"{ticker}.json"
+    try:
+        data = json.loads(p.read_text())
+    except Exception:
+        return None
+    rows = [b for b in data if isinstance(b, dict) and b.get("date") and _pos(b.get("close"))] if isinstance(data, list) else []
+    if len(rows) < 60:
+        return None
+    cl = [float(b["close"]) for b in rows[-6:]]
+    if any(_split_like(cl[i] / cl[i - 1]) for i in range(1, len(cl))):
+        return None
+    try:
+        age = (datetime.now(timezone.utc).date() - datetime.strptime(rows[-1]["date"], "%Y-%m-%d").date()).days
+    except ValueError:
+        return None
+    return max(SHORT_DAYS, age + 10)
 
 
 def write_merged(ticker, bars):
@@ -256,6 +346,9 @@ def write_merged(ticker, bars):
         if d and b.get("close") not in (None, ""):          # a bar without a close is never kept over a real one
             by_date[d] = b
     for b in bars:                       # fresh settled history wins per date
+        cur = by_date.get(b["date"])
+        if b.get("src") == "tape" and cur and cur.get("close") and cur.get("src") != "tape":
+            continue                     # z269: a tape close never replaces Yahoo's settled one
         by_date[b["date"]] = b
     merged = [by_date[d] for d in sorted(by_date.keys())]
     out_path.write_text(json.dumps(_finite(merged), separators=(",", ":")))
@@ -317,6 +410,7 @@ def main():
 
     spans = {}
     successful, skipped_fresh, failed = [], [], []
+    short = 0                                                  # z269
 
     for i, tic in enumerate(tickers, 1):
         if not args.force and is_fresh(tic, args.max_age_days):
@@ -325,11 +419,14 @@ def main():
             if last:
                 spans[tic] = {"last": last}
             continue
-        bars = fetch_one(tic, args.years)
+        days = None if args.force else short_window(tic)        # z269: a healthy file tops up, not 20 years again
+        bars = fetch_one(tic, args.years, days=days)
         if not bars:
             failed.append(tic)
             continue
+        bars = fill_from_tape(tic, bars)                         # z269: the newest close Yahoo doesn't have yet
         merged = write_merged(tic, bars)
+        short += 1 if days else 0
         spans[tic] = {"first": merged[0]["date"], "last": merged[-1]["date"], "rows": len(merged)}
         successful.append(tic)
         if i % 20 == 0:
@@ -392,6 +489,10 @@ def main():
         f"{len(failed)} failed · {len(removed)} pruned · manifest has {len(all_have_history)} tickers")
     if failed:
         log(f"  Failed (will retry next run): {', '.join(failed[:30])}{' …' if len(failed) > 30 else ''}")
+    nan_n = sum(1 for t in successful if NAN_ROWS.get(t))
+    log(f"  z269: {short} short top-up(s) of {len(successful)} fetched · {nan_n} with a Yahoo bar that has no close yet (never written) · "
+        f"{len(TAPE_FILLS)} newest close(s) from the day tape" + (": " + ", ".join(f"{t} {','.join(d)}" for t, d in list(TAPE_FILLS.items())[:12])
+                                                                + (" …" if len(TAPE_FILLS) > 12 else "") if TAPE_FILLS else ""))
 
 
 if __name__ == "__main__":
