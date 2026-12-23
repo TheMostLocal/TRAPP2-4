@@ -76,6 +76,7 @@ jobs:
           LOOP_MAX_ITERS: ${{ github.event.inputs.single == 'true' && '1' || '1000' }}
           LOOP_OFFSET_SEC: '420'       # TRAPP2 0 · TRAPP2-1 180 · TRAPP2-2 300 · TRAPP2-4 420 · TRAPP2-3 600
           GH_TOKEN: ${{ github.token }}          # z161: for chain_next (gh workflow run)
+          PRIVATE_READ_TOKEN: ${{ secrets.PRIVATE_READ_TOKEN }}   # z271: every pass re-applies the XTRAPP corrections (TRAPP2-CORE human_corrections.py) - key-only once XTRAPP is private (z239)
           LOOP_START_UTC: '0800'      # z131: 04:00 EDT / 03:00 EST - the bars step skips anything outside 04:00-20:15 ET
           LOOP_STOP_UTC: '2400'       # z131: through 20:00 EDT (19:00 EST)
           LOOP_BRIDGE_MAX_H: '84'     # z217: bridge weekends (Fri 24:00 -> Mon 08:00 UTC = 56 h) and holiday weekends (80 h)
