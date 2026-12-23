@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-23T13:07:11.505329Z",
+  "updatedAt": "2026-12-23T13:14:54.740287Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
@@ -14,11 +14,11 @@
       }
     },
     "liquidity": {
-      "raw": -0.1043731391089886,
+      "raw": -0.10215091688676638,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "t10y2y": 0.16,
+        "t10y2y": 0.17,
         "hy_spread": 3.57,
         "hy_spread_z": 1.57,
         "hyg_minus_lqd_1m": 0.0047
