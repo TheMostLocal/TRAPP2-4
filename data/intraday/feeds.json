@@ -1,0 +1,60 @@
+{
+ "by": "TRAPP2-CORE feeds.py z273",
+ "from": [
+  "TRAPP2-CORE feeds.json"
+ ],
+ "inputs": {
+  "bars": {
+   "at": "2026-12-23T18:54:18Z",
+   "eligibleFirst": 1592,
+   "errors": {},
+   "fellBack": false,
+   "maxAgeMin": 20,
+   "missing": 35,
+   "notes": {},
+   "order": [
+    "alpaca",
+    "yahoo"
+   ],
+   "providers": {
+    "alpaca": {
+     "latest": "iex",
+     "plan": "free",
+     "sipDelayMin": 16
+    },
+    "yahoo": {}
+   },
+   "served": {
+    "alpaca": 1541,
+    "yahoo": 70
+   },
+   "wanted": 1646
+  },
+  "quotes": {
+   "at": "2026-12-23T18:53:54Z",
+   "eligibleFirst": 1592,
+   "errors": {},
+   "fellBack": false,
+   "maxAgeMin": 20,
+   "missing": 16,
+   "notes": {},
+   "order": [
+    "alpaca",
+    "yahoo"
+   ],
+   "providers": {
+    "alpaca": {
+     "latest": "iex",
+     "plan": "free",
+     "sipDelayMin": 16
+    },
+    "yahoo": {}
+   },
+   "served": {
+    "alpaca": 1571,
+    "yahoo": 71
+   },
+   "wanted": 1658
+  }
+ }
+}
