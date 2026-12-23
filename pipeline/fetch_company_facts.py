@@ -67,6 +67,10 @@ Copenhagen, BA = British Airways - 257 of 614 checkable profiles across the four
 Every match but cik is checked against the book row (data/master.json) with the full facts before it is written
 (company_identity.check - the app's companyProfileCheck rule): a mismatch is written as no entity, with what was
 turned down. Each run re-checks every existing file against its row; a wrong one is fetched again first.
+
+z263 - CURRENT OFFICERS ONLY. The CEO (P169), chair (P488) and board (P3320) are read statement by statement and an
+ended (P582) or deprecated one is dropped - the truthy form listed IBM's 1986-1993 chairman as its 'Chairperson'.
+Files carry "officers": "current"; one written before is fetched again (after the wrong ones), once.
 """
 
 import json
@@ -436,9 +440,17 @@ def fetch_company_facts(qid, ticker):
       OPTIONAL {{ ?company wdt:P1128 ?employees }}
       OPTIONAL {{ ?company wdt:P452  ?industry .  ?industry rdfs:label ?industryLabel . FILTER(LANG(?industryLabel) = "en") }}
       OPTIONAL {{ ?company wdt:P159  ?hq .        ?hq       rdfs:label ?hqLabel       . FILTER(LANG(?hqLabel)       = "en") }}
-      OPTIONAL {{ ?company wdt:P169  ?ceo .       ?ceo      rdfs:label ?ceoLabel      . FILTER(LANG(?ceoLabel)      = "en") }}
-      OPTIONAL {{ ?company wdt:P488  ?chair .     ?chair    rdfs:label ?chairLabel    . FILTER(LANG(?chairLabel)    = "en") }}
-      OPTIONAL {{ ?company wdt:P3320 ?board .     ?board    rdfs:label ?boardLabel    . FILTER(LANG(?boardLabel)    = "en") }}
+      # z263: CURRENT officers only - a statement with an end date (P582) or a deprecated rank is a former one. The
+      # truthy wdt: form kept them: IBM's 'Chairperson' John Akers (1986-1993), Michael Eskew on its board (2003-2024).
+      OPTIONAL {{ ?company p:P169 ?ceoSt . ?ceoSt ps:P169 ?ceo . ?ceoSt wikibase:rank ?ceoRk .
+                  FILTER(?ceoRk != wikibase:DeprecatedRank) FILTER NOT EXISTS {{ ?ceoSt pq:P582 ?ceoEnd }}
+                  ?ceo rdfs:label ?ceoLabel . FILTER(LANG(?ceoLabel) = "en") }}
+      OPTIONAL {{ ?company p:P488 ?chairSt . ?chairSt ps:P488 ?chair . ?chairSt wikibase:rank ?chairRk .
+                  FILTER(?chairRk != wikibase:DeprecatedRank) FILTER NOT EXISTS {{ ?chairSt pq:P582 ?chairEnd }}
+                  ?chair rdfs:label ?chairLabel . FILTER(LANG(?chairLabel) = "en") }}
+      OPTIONAL {{ ?company p:P3320 ?boardSt . ?boardSt ps:P3320 ?board . ?boardSt wikibase:rank ?boardRk .
+                  FILTER(?boardRk != wikibase:DeprecatedRank) FILTER NOT EXISTS {{ ?boardSt pq:P582 ?boardEnd }}
+                  ?board rdfs:label ?boardLabel . FILTER(LANG(?boardLabel) = "en") }}
       OPTIONAL {{ ?company wdt:P112  ?founder .   ?founder  rdfs:label ?founderLabel  . FILTER(LANG(?founderLabel)  = "en") }}
       OPTIONAL {{ ?company wdt:P1056 ?product .   ?product  rdfs:label ?productLabel  . FILTER(LANG(?productLabel)  = "en") }}
       OPTIONAL {{ ?company wdt:P2541 ?country .   ?country  rdfs:label ?countryLabel  . FILTER(LANG(?countryLabel)  = "en") }}
@@ -543,6 +555,7 @@ def fetch_ticker(ticker, row=None):
         "fetchedAt": datetime.utcnow().isoformat() + "Z",
         "source": "wikidata",
         "matchedBy": how,                                # z262: cik | listing | ticker | search
+        "officers": "current",                           # z263: no ended (P582) or deprecated officer statements
         **({"cik": f"{_CIK[ticker]:010d}"} if _CIK.get(ticker) else {}),
         **facts,
     }
@@ -612,9 +625,26 @@ def main():
     if wrong:
         log(f"z262: {len(wrong)} profile(s) on file are not their company - fetched again first: "
             + ", ".join(wrong[:20]) + (f" … (+{len(wrong) - 20})" if len(wrong) > 20 else ""))
+    # z263: a profile written before z263 lists former officers as current (and was matched the old way) - fetched again
+    # after the wrong ones, once; a fresh file written since carries "officers": "current"
+    old_form = []
+    for t in tickers:
+        f = COMPANY_DIR / f"{t}.json"
+        if t in set(wrong) or not f.exists():
+            continue
+        try:
+            d = json.loads(f.read_text())
+        except Exception:
+            continue
+        if not d.get("_noEntity") and d.get("officers") != "current":
+            old_form.append(t)
+    if old_form:
+        log(f"z263: {len(old_form)} profile(s) written before z263 (former officers listed as current) - fetched again next")
     # Partition: stale/missing first (these need work), skip the fresh ones.
-    to_fetch = tickers if force else [t for t in tickers if t in set(wrong) or not _is_fresh(t, max_age_days)]
-    to_fetch = [t for t in to_fetch if t in set(wrong)] + [t for t in to_fetch if t not in set(wrong)]
+    redo = set(wrong) | set(old_form)
+    to_fetch = tickers if force else [t for t in tickers if t in redo or not _is_fresh(t, max_age_days)]
+    to_fetch = ([t for t in to_fetch if t in set(wrong)] + [t for t in to_fetch if t in set(old_form)]
+                + [t for t in to_fetch if t not in redo])
     skipped = len(tickers) - len(to_fetch)
     log(f"Company facts: {len(tickers)} total · {skipped} fresh (skipped) · {len(to_fetch)} to fetch · budget {budget_secs}s")
 
