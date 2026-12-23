@@ -6,7 +6,7 @@
     "macro": 0.606,
     "liquidity": -0.102,
     "volatility": 0.688,
-    "valuation": -0.121,
+    "valuation": -0.123,
     "trend": 0.034,
     "breadth": -0.273,
     "commodity": -0.359,
@@ -70,7 +70,7 @@
       "vix9d_over_vix": 0.8824
     },
     "valuation": {
-      "spy_pe": 22.07,
+      "spy_pe": 22.09,
       "earnings_yield": 0.0453,
       "real_10y": 0.0129,
       "fed_model_spread": 0.0324
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-23T15:37:05+00:00",
+  "computed_at": "2026-12-23T15:52:05+00:00",
   "inputs_complete": true
 }
