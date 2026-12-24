@@ -25,12 +25,12 @@
       }
     },
     "volatility": {
-      "raw": 0.6656249999999999,
+      "raw": 0.77,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "vix_level": 17.35,
-        "vix9d_over_vix": 0.7349
+        "vix_level": 15.68,
+        "vix9d_over_vix": 0.8131
       }
     },
     "valuation": {
