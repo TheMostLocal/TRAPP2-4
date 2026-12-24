@@ -1,27 +1,27 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-24T00:31:44.349347Z",
+  "updatedAt": "2026-12-24T06:09:31.778374Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
-      "raw": 0.6062284561541781,
+      "raw": 0.4065115984581519,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "avg_1m_sector_return": 0.0382,
+        "avg_1m_sector_return": 0.0216,
         "n_sectors": 11,
         "indpro_yoy": 0.0184
       }
     },
     "liquidity": {
-      "raw": -0.10469486384072345,
+      "raw": -0.10867555825872034,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
         "t10y2y": 0.17,
         "hy_spread": 3.58,
         "hy_spread_z": 1.6,
-        "hyg_minus_lqd_1m": 0.0047
+        "hyg_minus_lqd_1m": 0.0045
       }
     },
     "volatility": {
@@ -30,50 +30,50 @@
       "tier": "LIVE",
       "note": {
         "vix_level": 17.35,
-        "vix9d_over_vix": 0.8646
+        "vix9d_over_vix": 0.7349
       }
     },
     "valuation": {
-      "raw": -0.13626649425879095,
+      "raw": -0.1399170484088102,
       "confidence": 0.85,
       "tier": "LIVE",
       "note": {
-        "spy_pe": 22.24,
-        "earnings_yield": 0.045,
+        "spy_pe": 22.28,
+        "earnings_yield": 0.0449,
         "real_10y": 0.0129,
-        "fed_model_spread": 0.0321
+        "fed_model_spread": 0.032
       }
     },
     "trend": {
-      "raw": 0.034319389665611495,
+      "raw": 0.018181299913061177,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "spy_price": 731.48,
-        "sma50": 741.06,
-        "sma200": 736.18,
-        "pct_above_200dma": -0.0064
+        "spy_price": 734.44,
+        "sma50": 739.2,
+        "sma200": 736.72,
+        "pct_above_200dma": -0.0031
       }
     },
     "breadth": {
-      "raw": -0.2727272727272727,
+      "raw": -0.09090909090909094,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "pct_sectors_above_50dma": 0.364,
-        "n_above": 4,
+        "pct_sectors_above_50dma": 0.455,
+        "n_above": 5,
         "n_total": 11
       }
     },
     "commodity": {
-      "raw": -0.359305393144241,
+      "raw": -0.400231447850439,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "copper_60d_return": -0.1536,
-        "oil_60d_return": -0.1844,
-        "gold_oil_ratio": 42.892,
-        "gold_oil_zscore": -0.897,
+        "copper_60d_return": -0.1516,
+        "oil_60d_return": -0.2144,
+        "gold_oil_ratio": 44.733,
+        "gold_oil_zscore": -0.744,
         "n_components": 3
       }
     },
