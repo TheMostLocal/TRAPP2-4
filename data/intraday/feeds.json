@@ -5,7 +5,7 @@
  ],
  "inputs": {
   "bars": {
-   "at": "2026-12-24T09:23:52Z",
+   "at": "2026-12-24T09:38:47Z",
    "eligibleFirst": 1592,
    "errors": {},
    "fellBack": false,
@@ -25,13 +25,13 @@
     "yahoo": {}
    },
    "served": {
-    "alpaca": 85,
-    "yahoo": 1526
+    "alpaca": 114,
+    "yahoo": 1497
    },
    "wanted": 1646
   },
   "quotes": {
-   "at": "2026-12-24T09:22:09Z",
+   "at": "2026-12-24T09:37:10Z",
    "eligibleFirst": 1592,
    "errors": {},
    "fellBack": false,
