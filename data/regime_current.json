@@ -4,13 +4,13 @@
   "confidence": 0.981,
   "scores": {
     "macro": 0.445,
-    "liquidity": -0.067,
+    "liquidity": -0.062,
     "volatility": 0.77,
     "valuation": -0.14,
     "trend": 0.043,
     "breadth": -0.091,
     "commodity": -0.403,
-    "crypto": -0.517
+    "crypto": -0.522
   },
   "signal_confidences": {
     "macro": 1.0,
@@ -24,11 +24,11 @@
   },
   "current_probabilities": {
     "expansion": 0.1381,
-    "risk_on_melt_up": 0.0109,
+    "risk_on_melt_up": 0.0108,
     "inflation_shock": 0.0175,
     "recession_fear": 0.0086,
-    "risk_off": 0.0867,
-    "neutral": 0.7383
+    "risk_off": 0.0869,
+    "neutral": 0.7382
   },
   "drivers": [
     {
@@ -40,9 +40,9 @@
     },
     {
       "signal": "crypto",
-      "score": -0.517,
+      "score": -0.522,
       "confidence": 1.0,
-      "weight": 0.517,
+      "weight": 0.522,
       "direction": "bearish"
     },
     {
@@ -60,7 +60,7 @@
       "indpro_yoy": 0.0184
     },
     "liquidity": {
-      "t10y2y": 0.17,
+      "t10y2y": 0.19,
       "hy_spread": 3.55,
       "hy_spread_z": 1.5,
       "hyg_minus_lqd_1m": 0.0064
@@ -94,12 +94,100 @@
       "n_components": 3
     },
     "crypto": {
-      "btc_30d_return": -0.1751,
-      "btc_pct_from_50dma": -0.1373,
-      "eth_30d_return": -0.0683,
+      "btc_30d_return": -0.1767,
+      "btc_pct_from_50dma": -0.139,
+      "eth_30d_return": -0.0702,
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-25T15:31:40+00:00",
-  "inputs_complete": true
+  "computed_at": "2026-12-25T19:19:54+00:00",
+  "inputs_complete": true,
+  "transitions": {
+    "1_step": {
+      "expansion": 0.0286,
+      "risk_on_melt_up": 0.0286,
+      "inflation_shock": 0.0286,
+      "recession_fear": 0.0286,
+      "risk_off": 0.1143,
+      "neutral": 0.7714
+    },
+    "5_step": {
+      "expansion": 0.0722,
+      "risk_on_melt_up": 0.0722,
+      "inflation_shock": 0.0722,
+      "recession_fear": 0.0722,
+      "risk_off": 0.2145,
+      "neutral": 0.4967
+    },
+    "20_step": {
+      "expansion": 0.0789,
+      "risk_on_melt_up": 0.0789,
+      "inflation_shock": 0.0789,
+      "recession_fear": 0.0789,
+      "risk_off": 0.2237,
+      "neutral": 0.4605
+    }
+  },
+  "stationary": {
+    "expansion": 0.0789,
+    "risk_on_melt_up": 0.0789,
+    "inflation_shock": 0.0789,
+    "recession_fear": 0.0789,
+    "risk_off": 0.2237,
+    "neutral": 0.4605
+  },
+  "expected_persistence_days": 4.4,
+  "transition_matrix": [
+    [
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667
+    ],
+    [
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667
+    ],
+    [
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667
+    ],
+    [
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667
+    ],
+    [
+      0.0588,
+      0.0588,
+      0.0588,
+      0.0588,
+      0.5294,
+      0.2353
+    ],
+    [
+      0.0286,
+      0.0286,
+      0.0286,
+      0.0286,
+      0.1143,
+      0.7714
+    ]
+  ],
+  "transition_observation_count": 40,
+  "transition_warning": "Only 40 transitions observed \u2014 need \u226560 for high confidence",
+  "transitions_computed_at": "2026-12-25T19:19:54+00:00"
 }
