@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-27T06:57:29.747355Z",
+  "updatedAt": "2026-12-27T12:35:34.411158Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
@@ -66,25 +66,25 @@
       }
     },
     "commodity": {
-      "raw": -0.4115218368351785,
+      "raw": -0.40795868582449124,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "copper_60d_return": -0.1577,
-        "oil_60d_return": -0.2163,
-        "gold_oil_ratio": 45.06,
-        "gold_oil_zscore": -0.711,
+        "copper_60d_return": -0.1488,
+        "oil_60d_return": -0.2192,
+        "gold_oil_ratio": 45.287,
+        "gold_oil_zscore": -0.693,
         "n_components": 3
       }
     },
     "crypto": {
-      "raw": -0.4879490783776244,
+      "raw": -0.5033004911182818,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "btc_30d_return": -0.1743,
-        "btc_pct_from_50dma": -0.1192,
-        "eth_30d_return": -0.0609,
+        "btc_30d_return": -0.1851,
+        "btc_pct_from_50dma": -0.1209,
+        "eth_30d_return": -0.065,
         "n_components": 3
       }
     }
