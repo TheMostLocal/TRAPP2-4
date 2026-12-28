@@ -5,8 +5,8 @@
   "birthPlace": "Toronto",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Klawe%202015.jpg",
   "occupations": [
-    "academic administrator",
     "university teacher",
+    "academic administrator",
     "mathematician",
     "computer scientist"
   ],
@@ -31,16 +31,6 @@
       "end": null
     },
     {
-      "company": "University of Alberta",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "Princeton University",
-      "start": "2002-01-01",
-      "end": "2006-01-01"
-    },
-    {
       "company": "University of Toronto",
       "start": "1978-01-01",
       "end": "1980-01-01"
@@ -49,6 +39,16 @@
       "company": "IBM",
       "start": null,
       "end": null
+    },
+    {
+      "company": "University of Alberta",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Princeton University",
+      "start": "2002-01-01",
+      "end": "2006-01-01"
     }
   ],
   "positions": [],

@@ -1,6 +1,6 @@
 {
   "ticker": "AIR",
-  "fetchedAt": "2026-12-21T19:16:01.435386Z",
+  "fetchedAt": "2026-12-28T20:13:42.042022Z",
   "people": [
     {
       "qid": "Q33158035",
@@ -14,8 +14,8 @@
         "birthPlace": "Cherbourg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Guillaume%20Faury%20-%202023%20%28cropped%29.jpg",
         "occupations": [
-          "military flight engineer",
           "manager",
+          "military flight engineer",
           "engineer",
           "chief executive officer"
         ],
@@ -77,9 +77,9 @@
         "birthPlace": "Madrid",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Amparo-moraleda-martinez.jpg",
         "occupations": [
+          "businessperson",
           "business executive",
-          "industrial engineer",
-          "businessperson"
+          "industrial engineer"
         ],
         "education": [
           "Comillas Pontifical University",

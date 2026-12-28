@@ -1,6 +1,6 @@
 {
   "ticker": "AIZ",
-  "fetchedAt": "2026-12-21T19:16:01.435967Z",
+  "fetchedAt": "2026-12-28T20:13:42.042614Z",
   "people": [
     {
       "qid": "Q7287915",
@@ -98,8 +98,8 @@
         "birthPlace": "Christchurch",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Luxon%202025%20%28mid%20cropped%29.jpg",
         "occupations": [
-          "politician",
           "political candidate",
+          "politician",
           "chief executive officer"
         ],
         "education": [
