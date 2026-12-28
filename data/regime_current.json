@@ -33,9 +33,9 @@
   "drivers": [
     {
       "signal": "volatility",
-      "score": 0.77,
+      "score": 0.824,
       "confidence": 1.0,
-      "weight": 0.77,
+      "weight": 0.824,
       "direction": "bullish"
     },
     {
@@ -61,13 +61,13 @@
     },
     "liquidity": {
       "t10y2y": 0.19,
-      "hy_spread": 3.55,
-      "hy_spread_z": 1.5,
+      "hy_spread": 3.53,
+      "hy_spread_z": 1.44,
       "hyg_minus_lqd_1m": 0.0064
     },
     "volatility": {
-      "vix_level": 15.68,
-      "vix9d_over_vix": 0.7468
+      "vix_level": 14.82,
+      "vix9d_over_vix": 0.7901
     },
     "valuation": {
       "spy_pe": 22.37,
