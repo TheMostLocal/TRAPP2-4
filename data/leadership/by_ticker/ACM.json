@@ -1,6 +1,6 @@
 {
   "ticker": "ACM",
-  "fetchedAt": "2026-12-21T19:16:01.430163Z",
+  "fetchedAt": "2026-12-28T20:13:42.036277Z",
   "people": [
     {
       "qid": "Q18619030",
@@ -103,17 +103,17 @@
         ],
         "employers": [
           {
-            "company": "University of Genoa",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Purdue University",
             "start": null,
             "end": null
           },
           {
             "company": "University of Milan",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "University of Genoa",
             "start": null,
             "end": null
           }
@@ -221,8 +221,8 @@
         "birthPlace": "Durham",
         "image": null,
         "occupations": [
-          "university teacher",
-          "computer scientist"
+          "computer scientist",
+          "university teacher"
         ],
         "education": [
           "Duke University",
@@ -280,8 +280,8 @@
         "birthPlace": "Istanbul",
         "image": null,
         "occupations": [
-          "computer scientist",
-          "university teacher"
+          "university teacher",
+          "computer scientist"
         ],
         "education": [
           "National Technical University of Athens",
@@ -355,9 +355,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Vint%20Cerf%20ForMemRS.jpg",
         "occupations": [
           "university teacher",
-          "engineer",
+          "technology evangelist",
           "computer scientist",
-          "technology evangelist"
+          "engineer"
         ],
         "education": [
           "University of California, Los Angeles",
@@ -436,9 +436,9 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stuart%20Feldman%202007%20retouched.jpg",
         "occupations": [
-          "engineer",
           "mathematician",
-          "computer scientist"
+          "computer scientist",
+          "engineer"
         ],
         "education": [
           "Massachusetts Institute of Technology",
@@ -446,12 +446,12 @@
         ],
         "employers": [
           {
-            "company": "Schmidt Sciences",
+            "company": "Google",
             "start": null,
             "end": null
           },
           {
-            "company": "Google",
+            "company": "Schmidt Sciences",
             "start": null,
             "end": null
           }
@@ -475,8 +475,8 @@
         ],
         "education": [
           "Trinity College",
-          "King's College London",
-          "University of Cambridge"
+          "University of Cambridge",
+          "King's College London"
         ],
         "employers": [
           {
@@ -509,9 +509,9 @@
           "computer scientist"
         ],
         "education": [
-          "University of Illinois Urbana-Champaign",
           "Columbia University",
-          "Mount Holyoke College"
+          "Mount Holyoke College",
+          "University of Illinois Urbana-Champaign"
         ],
         "employers": [
           {
@@ -555,8 +555,8 @@
         "birthPlace": "Toronto",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Klawe%202015.jpg",
         "occupations": [
-          "academic administrator",
           "university teacher",
+          "academic administrator",
           "mathematician",
           "computer scientist"
         ],
@@ -581,16 +581,6 @@
             "end": null
           },
           {
-            "company": "University of Alberta",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Princeton University",
-            "start": "2002-01-01",
-            "end": "2006-01-01"
-          },
-          {
             "company": "University of Toronto",
             "start": "1978-01-01",
             "end": "1980-01-01"
@@ -599,6 +589,16 @@
             "company": "IBM",
             "start": null,
             "end": null
+          },
+          {
+            "company": "University of Alberta",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Princeton University",
+            "start": "2002-01-01",
+            "end": "2006-01-01"
           }
         ],
         "positions": []
@@ -672,8 +672,8 @@
         "birthPlace": "Cleveland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adele%20Goldberg%20at%20PyCon%202007.jpg",
         "occupations": [
-          "programmer",
-          "computer scientist"
+          "computer scientist",
+          "programmer"
         ],
         "education": [
           "University of Michigan College of Literature, Science, and the Arts"

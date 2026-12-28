@@ -5,9 +5,9 @@
   "birthPlace": null,
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stuart%20Feldman%202007%20retouched.jpg",
   "occupations": [
-    "engineer",
     "mathematician",
-    "computer scientist"
+    "computer scientist",
+    "engineer"
   ],
   "education": [
     "Massachusetts Institute of Technology",
@@ -15,12 +15,12 @@
   ],
   "employers": [
     {
-      "company": "Schmidt Sciences",
+      "company": "Google",
       "start": null,
       "end": null
     },
     {
-      "company": "Google",
+      "company": "Schmidt Sciences",
       "start": null,
       "end": null
     }
