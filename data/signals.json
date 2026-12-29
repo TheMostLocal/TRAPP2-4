@@ -14,11 +14,11 @@
       }
     },
     "liquidity": {
-      "raw": -0.05667605676044856,
+      "raw": -0.05000939009378189,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "t10y2y": 0.19,
+        "t10y2y": 0.22,
         "hy_spread": 3.52,
         "hy_spread_z": 1.41,
         "hyg_minus_lqd_1m": 0.0062
