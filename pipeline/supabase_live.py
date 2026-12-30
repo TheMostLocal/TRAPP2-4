@@ -33,6 +33,16 @@ KEY = (os.environ.get("SUPABASE_LIVE_KEY") or "").strip()
 CHUNK = 400
 
 
+def _sb_auth(key):
+    """z345 (STATUS ⏰ 168 (a)): Supabase's new keys (sb_secret_... / sb_publishable_...) are not JWTs and go on the `apikey`
+    header only. A legacy JWT key also goes on `Authorization: Bearer`, exactly as before - today's requests don't change,
+    and a new key works the day it is swapped into the secret."""
+    h = {"apikey": key}
+    if isinstance(key, str) and key.startswith("eyJ") and key.count(".") == 2:
+        h["Authorization"] = f"Bearer {key}"
+    return h
+
+
 def log(*a):
     print("[live]", *a, flush=True)
 
@@ -58,7 +68,7 @@ def enabled():
 
 def _req(method, path, body=None, prefer="resolution=merge-duplicates,return=minimal"):
     req = urllib.request.Request(f"{URL}{path}", method=method, data=json.dumps(body).encode() if body is not None else None,
-                                 headers={"apikey": KEY, "Authorization": f"Bearer {KEY}", "Content-Type": "application/json", "Prefer": prefer})
+                                 headers={**_sb_auth(KEY), "Content-Type": "application/json", "Prefer": prefer})
     for k in range(3):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
