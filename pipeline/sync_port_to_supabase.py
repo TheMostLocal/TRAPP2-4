@@ -50,6 +50,16 @@ _GH_OWNER = (__import__("os").environ.get("VALUATIO_OWNER")
 # role=service_role, or a new sb_secret_ key), so a wrong value in ONE of the
 # two secret names can't silently downgrade writes to anon. Never prints keys.
 import base64 as _sb_b64, json as _sb_json, os as _sb_os, re as _sb_re
+def _sb_auth(key):
+    """z345 (STATUS ⏰ 168 (a)): Supabase's new keys (sb_secret_... / sb_publishable_...) are not JWTs and go on the `apikey`
+    header only. A legacy JWT key also goes on `Authorization: Bearer`, exactly as before - today's requests don't change,
+    and a new key works the day it is swapped into the secret."""
+    h = {"apikey": key}
+    if isinstance(key, str) and key.startswith("eyJ") and key.count(".") == 2:
+        h["Authorization"] = f"Bearer {key}"
+    return h
+
+
 def _sb_claims(k):
     try:
         seg = k.split(".")[1]; seg += "=" * (-len(seg) % 4)
@@ -137,7 +147,7 @@ def now_iso():
 
 # ------------------------------------------------------------------ http -----
 def _req(method, path, body=None, headers=None):
-    h = {"apikey": KEY, "Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
+    h = {**_sb_auth(KEY), "Content-Type": "application/json"}
     if headers:
         h.update(headers)
     data = json.dumps(_sb_finite(body), allow_nan=False).encode() if body is not None else None
