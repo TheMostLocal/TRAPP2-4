@@ -4,11 +4,12 @@ fetch_history.py — 20-year daily price history fetcher (single-pass or batched
 
 FIXES IN THIS VERSION (vs the batched-race version)
 ---------------------------------------------------
-1. ORPHAN CLEANUP. After fetching, it deletes data/history/<T>.json files whose
-   ticker is no longer in tickers.txt (and isn't a required reference ticker).
+1. ORPHAN CLEANUP. After fetching, it sets data/history/<T>.json files aside whose
+   ticker is no longer in tickers.txt (and isn't a required reference ticker):
+   moved to data/archive/history/, never deleted (z373, archive_gone.py).
    This is what removes the equities you pulled out of TRAPP2-1's tickers.txt
    but whose history files lingered and kept feeding the app stale/wrong data.
-   Cleanup runs ONLY on a full pass (--of 1) so a single stripe can't delete
+   Cleanup runs ONLY on a full pass (--of 1) so a single stripe can't move
    another stripe's files. Disable with --no-prune.
 
 2. NEVER TRUNCATES. Writing a ticker always MERGES the freshly-fetched bars with
@@ -27,7 +28,7 @@ USAGE
     python fetch_history.py --years 20            # explicit 20y
     python fetch_history.py --max-age-days 1      # incremental top-up (skip fresh)
     python fetch_history.py --batch 0 --of 4      # one stripe (legacy batched mode)
-    python fetch_history.py --no-prune            # don't delete orphan files
+    python fetch_history.py --no-prune            # leave orphan files where they are
 """
 import argparse
 import json
@@ -356,20 +357,17 @@ def write_merged(ticker, bars):
 
 
 def prune_orphans(valid_tickers):
-    """Delete history files whose ticker is no longer wanted. Returns removed list."""
+    """Set aside the history files whose ticker is no longer listed: data/archive/history/, never deleted (z373). -> the list.
+    A line's file may carry either form of its name (BRK.B / BRK-B). Nothing moves in a run that doesn't save the archive."""
     if not HISTORY_DIR.exists():
         return []
-    valid = set(t.upper() for t in valid_tickers)
-    removed = []
-    for p in HISTORY_DIR.glob("*.json"):
-        tic = p.stem.upper()
-        if tic not in valid:
-            try:
-                p.unlink()
-                removed.append(tic)
-            except Exception as e:
-                log(f"  ! could not remove orphan {p.name}: {e}")
-    return removed
+    try:
+        import archive_gone as ag
+    except ImportError:
+        log("Orphans left where they are: pipeline/archive_gone.py isn't here, and no history is removed without a copy")
+        return []
+    names = ag.listed(TICKERS_FILE, valid_tickers)
+    return ag.prune(ROOT, "history", names, log=log)
 
 
 def load_manifest():
@@ -391,7 +389,7 @@ def main():
     ap.add_argument("--max-age-days", type=int, default=4,
                     help="Skip a ticker whose stored history is at most this many days old")
     ap.add_argument("--force", action="store_true", help="Refetch even fresh tickers")
-    ap.add_argument("--no-prune", action="store_true", help="Do NOT delete orphan history files")
+    ap.add_argument("--no-prune", action="store_true", help="Do NOT set orphan history files aside")
     args = ap.parse_args()
 
     if args.of < 1:
@@ -439,10 +437,10 @@ def main():
     if full_pass and not args.no_prune:
         removed = prune_orphans(all_tickers)
         if removed:
-            log(f"Pruned {len(removed)} orphan history file(s): "
+            log(f"Set aside {len(removed)} history file(s) of tickers no longer listed: "
                 f"{', '.join(removed[:20])}{' …' if len(removed) > 20 else ''}")
         else:
-            log("No orphan history files to prune.")
+            log("No history file to set aside.")
     elif not full_pass:
         log("(skipping orphan cleanup — only runs on a full pass, --of 1)")
 
@@ -486,7 +484,7 @@ def main():
     MANIFEST.write_text(json.dumps(new_manifest, separators=(",", ":")))
 
     log(f"Done. {len(successful)} fetched · {len(skipped_fresh)} fresh-skip · "
-        f"{len(failed)} failed · {len(removed)} pruned · manifest has {len(all_have_history)} tickers")
+        f"{len(failed)} failed · {len(removed)} set aside · manifest has {len(all_have_history)} tickers")
     if failed:
         log(f"  Failed (will retry next run): {', '.join(failed[:30])}{' …' if len(failed) > 30 else ''}")
     nan_n = sum(1 for t in successful if NAN_ROWS.get(t))

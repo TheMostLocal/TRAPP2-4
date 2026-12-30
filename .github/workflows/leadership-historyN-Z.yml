@@ -28,6 +28,9 @@ concurrency:
   group: trapp2-leadership-nz
   cancel-in-progress: false
 
+env:
+  ARCHIVE_GONE: '1'                 # z373: this job's commit has data/archive/, so it may set a dropped ticker's files aside there
+
 jobs:
   refresh-leadership-nz:
     runs-on: ubuntu-latest
@@ -60,9 +63,10 @@ jobs:
 
       - name: Commit & push
         run: |
+          git config pack.usePathWalk true    # z379: a changed file is stored as its change, not whole
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/leadership/
+          git add -A data/leadership/ data/archive/
           echo "=== git status before commit ==="
           git status --short
           if git diff --staged --quiet; then
@@ -79,7 +83,7 @@ jobs:
 
               git merge -X ours origin/main 2>/dev/null || git merge -X ours origin/master 2>/dev/null || true
 
-              if [ -f .git/MERGE_HEAD ] || [ -d .git/rebase-merge ]; then git checkout --ours -- data/leadership/ 2>/dev/null || true; git add -A data/leadership/ 2>/dev/null || true; git commit --no-edit 2>/dev/null || true; fi
+              if [ -f .git/MERGE_HEAD ] || [ -d .git/rebase-merge ]; then git checkout --ours -- data/leadership/ data/archive/ 2>/dev/null || true; git add -A data/leadership/ data/archive/ 2>/dev/null || true; git commit --no-edit 2>/dev/null || true; fi
               sleep 5
             done
           fi

@@ -701,32 +701,20 @@ def main():
     manifest["generatedAt"] = datetime.utcnow().isoformat() + "Z"
     MANIFEST_FILE.write_text(json.dumps(manifest, indent=2))
     log(f"Done: fetched {fetched_count}, {success} successful, {skipped} skipped as fresh, "
-        f"{len(pruned)} orphan file(s) pruned")
+        f"{len(pruned)} file(s) set aside")
     return 0
 
 
-PRUNE_MIN_UNIVERSE = 20   # a tickers.txt smaller than this looks truncated - don't prune
-
-
 def prune_orphans(universe):
-    """Delete company files whose ticker is no longer in this repo's universe
-    (dropped tickers, or a past fallback run). Universe files - fresh, stale or
-    _noEntity markers - are never touched. Skipped when the universe looks
-    truncated, so a half-uploaded tickers.txt can't empty the folder."""
-    keep = {str(t).upper() for t in universe}
-    if len(keep) < PRUNE_MIN_UNIVERSE:
-        log(f"Prune skipped: universe has only {len(keep)} tickers (< {PRUNE_MIN_UNIVERSE})")
+    """Set aside the company files whose ticker is no longer in this repo's universe: data/archive/company/, never deleted
+    (z373). Universe files - fresh, stale or _noEntity markers - are never touched. Skipped when the universe looks
+    truncated, and in a run that doesn't save the archive."""
+    try:
+        import archive_gone as ag
+    except ImportError:
+        log("Orphans left where they are: pipeline/archive_gone.py isn't here, and no profile is removed without a copy")
         return []
-    pruned = []
-    for f in sorted(COMPANY_DIR.glob("*.json")):
-        if f.name.startswith("_"):
-            continue
-        if f.stem.upper() not in keep:
-            f.unlink()
-            pruned.append(f.stem)
-    if pruned:
-        log(f"Pruned {len(pruned)} orphan company file(s): {', '.join(pruned[:12])}{' ...' if len(pruned) > 12 else ''}")
-    return pruned
+    return ag.prune(ROOT, "company", universe, log=log)
 
 
 if __name__ == "__main__":
