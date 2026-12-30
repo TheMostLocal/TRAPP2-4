@@ -37,6 +37,9 @@ concurrency:
   group: history-20y
   cancel-in-progress: false
 
+env:
+  ARCHIVE_GONE: '1'                 # z373: this job's commit has data/archive/, so it may set a dropped ticker's files aside there
+
 jobs:
   fetch-history:
     runs-on: ubuntu-latest
@@ -78,7 +81,7 @@ jobs:
           # Stage history files + the manifest INCLUDING deletions (orphan prune).
           # Scoped to these paths ONLY so this job can never touch master/
           # leadership/signals and can't revert another workflow.
-          git add -A data/history/ data/history_manifest.json
+          git add -A data/history/ data/history_manifest.json data/archive/
           if git diff --staged --quiet; then
             echo "No history changes to commit"
             exit 0
@@ -96,8 +99,8 @@ jobs:
             git fetch origin
             git merge -X ours origin/${{ github.ref_name }} 2>/dev/null || true
             if [ -f .git/MERGE_HEAD ]; then
-              git checkout --ours -- data/history/ data/history_manifest.json 2>/dev/null || true
-              git add -A data/history/ data/history_manifest.json 2>/dev/null || true
+              git checkout --ours -- data/history/ data/history_manifest.json data/archive/ 2>/dev/null || true
+              git add -A data/history/ data/history_manifest.json data/archive/ 2>/dev/null || true
               git commit --no-edit 2>/dev/null || true
             fi
             sleep 5

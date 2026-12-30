@@ -1,20 +1,29 @@
 #!/usr/bin/env python3
 """
-cleanup_history_orphans.py — delete history files no longer in tickers.txt.
+cleanup_history_orphans.py - set aside every file of a ticker that is no longer in data/tickers.txt.
 
-Removes data/history/<T>.json for any ticker that is NOT in data/tickers.txt and
-NOT a required reference ticker, then rewrites data/history_manifest.json to drop
-the removed tickers. This purges equities you pulled out of a repo's tickers.txt
-whose history files lingered and kept feeding the app stale/wrong data.
+z373: this used to DELETE price histories, and only those; the profile, financials and leadership of the same company
+stayed behind. Now everything a ticker has here moves to data/archive/ (archive_gone.py): its price history, company
+profile, financials and leadership, with a card saying when and why. Nothing is deleted, and the app still shows the old
+chart next to what happened to the company.
 
-Set DRY_RUN=true (env) to list orphans without deleting.
+The nightly and the daily history job do the same for histories by themselves, and the company-facts and leadership jobs for
+theirs. This is the clean-up by hand that does all of it at once, and the only one that covers data/financials.
 
-Stdlib only.
+    python pipeline/cleanup_history_orphans.py          the list, nothing moves (DRY_RUN=true, the default)
+    DRY_RUN=false ARCHIVE_GONE=1 python ...             moves them (the workflow does this; its commit has data/archive/)
+    PRUNE_MANY=1                                        also when many of a folder's files have no line (a split, a big clean-up)
+
+Stdlib only. Offline self-test: tests/test_archive_gone.py.
 """
 import json
 import os
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import archive_gone as ag  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -45,90 +54,55 @@ def log(*a):
     print("[cleanup]", *a, flush=True)
 
 
-# z178 - listing symbols -> the form Yahoo, the SEC and every book use. Exchange lists (NYSE / Nasdaq "ACT"
-# symbols, datahub.io, the app's CSV) write preferreds with "$" and share classes with ".": Yahoo has no
-# "ABR$D" or "BRK.B", so those lines fetched nothing ("$" also breaks shell steps and file names). Normalized
-# where tickers.txt is read, so the txt files can hold either form:
-#   ABR$D -> ABR-PD (preferred)   BRK.B -> BRK-B (class)   XYZ.U -> XYZ-UN (unit)   XYZ.W / .WS -> XYZ-WT (warrant)
-#   XYZ.R -> XYZ-RI (right)       exchange suffixes (.L .PA .SW .HK .T .TO ...) and everything else unchanged
-def norm_symbol(t):
-    import re as _re
-    t = (t or "").strip().upper()
-    if "$" in t:
-        root, ser = t.split("$", 1)
-        return f"{root}-P{ser}" if ser else f"{root}-P"
-    m = _re.fullmatch(r"([A-Z]{1,5})\.(U|W|WS|R)", t)
-    if m:
-        return m.group(1) + {"U": "-UN", "W": "-WT", "WS": "-WT", "R": "-RI"}[m.group(2)]
-    m = _re.fullmatch(r"([A-Z]{1,5})\.([A-C]|V)", t)
-    if m:
-        return f"{m.group(1)}-{m.group(2)}"
-    return t
-
-
 def load_valid():
-    valid = set(t.upper() for t in REQUIRED_REFERENCE_TICKERS)
-    if TICKERS_FILE.exists():
-        for line in TICKERS_FILE.read_text().splitlines():
-            t = norm_symbol(line.strip().split("#")[0])        # z178: same names fetch_history.py writes
-            if t:
-                valid.add(t)
-    return valid
+    """Every name a listed line may have as a file, and the engine's own references. None: tickers.txt can't be read."""
+    return ag.listed(TICKERS_FILE, REQUIRED_REFERENCE_TICKERS)
+
+
+def drop_from_manifest(gone):
+    """data/history_manifest.json without the tickers whose history was set aside."""
+    try:
+        m = json.loads(MANIFEST.read_text())
+    except (OSError, ValueError):
+        return
+    bt = m.get("by_ticker", {}) if isinstance(m, dict) else {}
+    bt = {t: v for t, v in bt.items() if t.upper() not in gone}
+    m = dict(m if isinstance(m, dict) else {}, generated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"), count=len(bt), tickers=sorted(bt), by_ticker=bt)
+    MANIFEST.write_text(json.dumps(m, separators=(",", ":")))
+    log(f"Manifest rewritten: {len(bt)} tickers remain.")
 
 
 def main():
     dry = os.environ.get("DRY_RUN", "true").lower() != "false"
-    if not HISTORY_DIR.exists():
-        log("no data/history/ directory — nothing to do")
-        return
     valid = load_valid()
-    orphans = []
-    for p in sorted(HISTORY_DIR.glob("*.json")):
-        if p.stem.upper() not in valid:
-            orphans.append(p)
-
-    log(f"{len(list(HISTORY_DIR.glob('*.json')))} history files · "
-        f"{len(valid)} valid tickers · {len(orphans)} orphans")
-    if not orphans:
-        log("No orphans found.")
-        return
-
-    names = [p.stem for p in orphans]
-    log("Orphans: " + ", ".join(names[:50]) + (" …" if len(names) > 50 else ""))
-
+    if valid is None:
+        log("data/tickers.txt can't be read - nothing to do")
+        return 0
+    seen, moved = {}, {}
+    for kind in ("history", "company", "financials", "leadership"):
+        gone, files = ag.orphans(ROOT, kind, valid)
+        for p in gone:
+            seen.setdefault(p.stem.upper(), []).append(kind)
+        if not files:
+            log(f"{kind}: no files here")
+            continue
+        log(f"{kind}: {len(files)} files, {len(gone)} of a ticker that isn't listed")
+        if gone and dry:
+            stop = ag.held_back(kind, gone, files, valid)
+            if stop and "does not save" not in stop:
+                log(f"  a real run would leave them: {stop}")
+        elif gone:
+            moved[kind] = ag.prune(ROOT, kind, valid, log=log)
+    if seen:
+        log("Not listed: " + ", ".join(f"{t} ({', '.join(k)})" for t, k in sorted(seen.items())))
     if dry:
-        log(f"DRY RUN — would delete {len(orphans)} file(s). Set DRY_RUN=false to apply.")
-        return
-
-    removed = []
-    for p in orphans:
-        try:
-            p.unlink()
-            removed.append(p.stem.upper())
-        except Exception as e:
-            log(f"  ! could not remove {p.name}: {e}")
-    log(f"Deleted {len(removed)} orphan file(s).")
-
-    # Rewrite the manifest to drop removed tickers.
-    if MANIFEST.exists():
-        try:
-            m = json.loads(MANIFEST.read_text())
-        except Exception:
-            m = {}
-        bt = m.get("by_ticker", {}) if isinstance(m, dict) else {}
-        for t in removed:
-            bt.pop(t, None)
-            bt.pop(t.upper(), None)
-        kept = sorted(bt.keys())
-        new_m = {
-            "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            "count": len(kept),
-            "tickers": kept,
-            "by_ticker": bt,
-        }
-        MANIFEST.write_text(json.dumps(new_m, separators=(",", ":")))
-        log(f"Manifest rewritten: {len(kept)} tickers remain.")
+        log(f"DRY RUN - nothing was moved. {len(seen)} ticker(s) would be set aside in data/archive/." if seen else "DRY RUN - nothing to set aside.")
+        return 0
+    if moved.get("history"):
+        drop_from_manifest(set(moved["history"]))
+    log(f"Done: {sum(len(v) for v in moved.values())} file(s) of {len(set(t for v in moved.values() for t in v))} ticker(s) set aside in data/archive/.")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
