@@ -1,0 +1,26 @@
+{
+  "ticker": "GBCI",
+  "qid": "Q17183462",
+  "fetchedAt": "2026-12-30T23:05:29.813053Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000868671",
+  "name": "Glacier Bancorp, Inc",
+  "description": "U.S. banking company",
+  "website": "https://www.glacierbancorp.com/",
+  "isin": "US37637Q1058",
+  "inception": "1990-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Kalispell",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "retail banking"
+    }
+  ],
+  "countries": []
+}

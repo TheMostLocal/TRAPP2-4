@@ -1,0 +1,26 @@
+{
+  "ticker": "ABM",
+  "qid": "Q4650338",
+  "fetchedAt": "2026-12-30T22:42:58.041128Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000771497",
+  "name": "ABM Industries",
+  "description": "United States facility management provider",
+  "website": "https://www.abm.com/",
+  "isin": "US0009571003",
+  "inception": "1909-01-01",
+  "employees": null,
+  "industry": "facility management",
+  "headquarters": "Fred F. French Building",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "facility management"
+    }
+  ],
+  "countries": []
+}

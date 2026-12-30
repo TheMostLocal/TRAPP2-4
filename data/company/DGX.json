@@ -1,0 +1,41 @@
+{
+  "ticker": "DGX",
+  "qid": "Q7271456",
+  "fetchedAt": "2026-12-30T22:58:56.864191Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001022079",
+  "name": "Quest Diagnostics",
+  "description": "medical research company",
+  "website": "https://www.questdiagnostics.com/",
+  "isin": null,
+  "inception": "1967-01-01",
+  "employees": null,
+  "industry": "health care",
+  "headquarters": "Secaucus",
+  "executives": [
+    {
+      "name": "Steve Rusckowski",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Paul A. Brown"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "Brazil"
+    },
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "United States"
+    }
+  ]
+}

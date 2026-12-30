@@ -1,0 +1,45 @@
+{
+  "ticker": "BMO",
+  "qid": "Q806693",
+  "fetchedAt": "2026-12-30T22:50:45.826464Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000927971",
+  "name": "Bank of Montreal",
+  "description": "Canadian investment bank",
+  "website": "http://www.bmo.com/",
+  "isin": "CA0636711016",
+  "inception": "1817-06-23",
+  "employees": 46778,
+  "industry": "financial services",
+  "headquarters": "First Canadian Place",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "John Richardson"
+    },
+    {
+      "name": "Robert Armour"
+    },
+    {
+      "name": "Horatio Gates"
+    },
+    {
+      "name": "George Moffatt"
+    },
+    {
+      "name": "Austin Cuvillier"
+    },
+    {
+      "name": "George Garden"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "Canada"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "PB",
+  "qid": "Q7250893",
+  "fetchedAt": "2026-12-30T23:24:40.627256Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001068851",
+  "name": "Prosperity Bancshares",
+  "description": "bank holding company headquartered in Houston, Texas",
+  "website": "https://www.prosperitybankusa.com/Personal",
+  "isin": "US7436061052",
+  "inception": "1983-01-01",
+  "employees": null,
+  "industry": "economics of banking",
+  "headquarters": "Houston",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

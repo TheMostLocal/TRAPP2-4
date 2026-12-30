@@ -1,0 +1,13 @@
+{
+  "ticker": "CIB",
+  "fetchedAt": "2026-12-30T22:54:07.471299Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q806206",
+    "name": "Bancolombia",
+    "how": "listing",
+    "why": "another name ('Bancolombia' for 'Grupo Cibest S.A.')"
+  }
+}

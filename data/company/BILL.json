@@ -1,0 +1,22 @@
+{
+  "ticker": "BILL",
+  "qid": "Q18205529",
+  "fetchedAt": "2026-12-30T22:50:00.165148Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001786352",
+  "name": "Bill.com, LLC",
+  "description": "American technology company",
+  "website": "http://www.bill.com",
+  "isin": null,
+  "inception": "2006-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Palo Alto",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

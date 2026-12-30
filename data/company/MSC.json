@@ -1,0 +1,13 @@
+{
+  "ticker": "MSC",
+  "fetchedAt": "2026-12-30T23:18:41.859918Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139354717",
+    "name": "Metro Systems Corporation",
+    "how": "listing",
+    "why": "another name ('Metro Systems Corporation' for 'Studio City International Holdings Limited')"
+  }
+}

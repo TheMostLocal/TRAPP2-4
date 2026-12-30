@@ -1,0 +1,26 @@
+{
+  "ticker": "FHI",
+  "qid": "Q5440684",
+  "fetchedAt": "2026-12-30T23:03:58.921203Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001056288",
+  "name": "Federated Hermes",
+  "description": "American financial services company",
+  "website": "http://www.federatedinvestors.com/",
+  "isin": "US3142111034",
+  "inception": "1957-10-18",
+  "employees": null,
+  "industry": "investment management",
+  "headquarters": "Federated Tower",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "mutual fund"
+    }
+  ],
+  "countries": []
+}

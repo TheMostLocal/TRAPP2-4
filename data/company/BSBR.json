@@ -1,0 +1,26 @@
+{
+  "ticker": "BSBR",
+  "qid": "Q2882087",
+  "fetchedAt": "2026-12-30T22:51:47.206397Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001471055",
+  "name": "Banco Santander (Brasil)",
+  "description": "Brazilian subsidiary of Spanish banking institution",
+  "website": "https://www.santander.com.br/",
+  "isin": "US05967A1079",
+  "inception": "1982-01-01",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "S\u00e3o Paulo",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": []
+}

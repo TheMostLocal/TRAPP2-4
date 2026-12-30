@@ -1,0 +1,31 @@
+{
+  "ticker": "ICL",
+  "qid": "Q903957",
+  "fetchedAt": "2026-12-30T23:10:29.314631Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000941221",
+  "name": "Icl Group Ltd",
+  "description": "Global\u00a0manufacturer of mineral based products",
+  "website": "https://www.icl-group.com",
+  "isin": "IL0002810146",
+  "inception": "1968-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Tel Aviv",
+  "executives": [
+    {
+      "name": "Stefan Borgas",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Israel"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "BEBE",
+  "fetchedAt": "2026-12-30T22:49:11.409457Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q4878313",
+    "name": "Bebe Stores",
+    "how": "listing",
+    "why": "a company of united states; the listing's is france"
+  }
+}

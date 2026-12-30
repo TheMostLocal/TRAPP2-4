@@ -1,0 +1,52 @@
+{
+  "ticker": "RL",
+  "qid": "Q1641437",
+  "fetchedAt": "2026-12-30T23:28:34.528323Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001037038",
+  "name": "Ralph Lauren Corporation",
+  "description": "American fashion and lifestyle company",
+  "website": "https://www.ralphlauren.com/",
+  "isin": "US7512121010",
+  "inception": "1967-01-01",
+  "employees": 23400,
+  "industry": "clothing industry",
+  "headquarters": "New York City",
+  "executives": [
+    {
+      "name": "Patrice Louvet",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Ralph Lauren",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Ralph Lauren"
+    }
+  ],
+  "products": [
+    {
+      "name": "household goods"
+    },
+    {
+      "name": "perfume"
+    },
+    {
+      "name": "footwear"
+    },
+    {
+      "name": "clothing"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

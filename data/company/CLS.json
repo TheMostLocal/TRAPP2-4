@@ -1,0 +1,26 @@
+{
+  "ticker": "CLS",
+  "qid": "Q225440",
+  "fetchedAt": "2026-12-30T22:54:41.375790Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001030894",
+  "name": "Celestica",
+  "description": "Canadian technology company",
+  "website": "https://www.celestica.com/",
+  "isin": "CA15101Q1081",
+  "inception": "1994-01-01",
+  "employees": 42000,
+  "industry": "electronics",
+  "headquarters": "Toronto",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "IBM"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "BAP",
+  "qid": "Q126559",
+  "fetchedAt": "2026-12-30T22:48:15.678311Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001001290",
+  "name": "Credicorp",
+  "description": "company",
+  "website": "http://www.credicorpnet.com",
+  "isin": "BMG2519Y1084",
+  "inception": "1995-01-01",
+  "employees": null,
+  "industry": "insurance",
+  "headquarters": "Lima",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "credit"
+    }
+  ],
+  "countries": []
+}

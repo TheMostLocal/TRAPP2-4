@@ -1,0 +1,26 @@
+{
+  "ticker": "ALSN",
+  "qid": "Q2036530",
+  "fetchedAt": "2026-12-30T22:44:28.057471Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001411207",
+  "name": "Allison Transmission",
+  "description": "American company",
+  "website": "http://www.allisontransmission.com/",
+  "isin": "US01973R1014",
+  "inception": "1916-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Indianapolis",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "James A. Allison"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

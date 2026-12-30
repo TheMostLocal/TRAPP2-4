@@ -1,0 +1,26 @@
+{
+  "ticker": "DG",
+  "qid": "Q145168",
+  "fetchedAt": "2026-12-30T22:58:54.867780Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000029534",
+  "name": "Dollar General",
+  "description": "discount variety store chain in the USA",
+  "website": "https://www.dollargeneral.com/",
+  "isin": "US2566771059",
+  "inception": "1939-01-01",
+  "employees": null,
+  "industry": "retail",
+  "headquarters": "Goodlettsville",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

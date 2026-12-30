@@ -1,0 +1,22 @@
+{
+  "ticker": "HY",
+  "qid": "Q19876423",
+  "fetchedAt": "2026-12-30T23:10:14.724557Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001173514",
+  "name": "Hyster-Yale Materials Handling",
+  "description": "United States manufacturing company",
+  "website": "http://www.hyster-yale.com",
+  "isin": "US4491721050",
+  "inception": "2012-01-01",
+  "employees": 5400,
+  "industry": null,
+  "headquarters": "Cleveland",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

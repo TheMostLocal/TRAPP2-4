@@ -1,0 +1,13 @@
+{
+  "ticker": "PS",
+  "fetchedAt": "2026-12-30T23:26:39.211314Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q19757566",
+    "name": "Pluralsight",
+    "how": "listing",
+    "why": "another name ('Pluralsight' for 'Pershing Square Inc.')"
+  }
+}

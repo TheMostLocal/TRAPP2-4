@@ -1,0 +1,27 @@
+{
+  "ticker": "FCN",
+  "qid": "Q5427196",
+  "fetchedAt": "2026-12-30T23:03:30.750215Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000887936",
+  "name": "FTI Consulting",
+  "description": "business advisory services company",
+  "website": "https://www.fticonsulting.com/",
+  "isin": null,
+  "inception": "1982-01-01",
+  "employees": 4400,
+  "industry": "professional services industry",
+  "headquarters": "Washington, D.C.",
+  "executives": [
+    {
+      "name": "Steven H. Gunby",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

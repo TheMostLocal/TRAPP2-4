@@ -1,0 +1,26 @@
+{
+  "ticker": "CMP",
+  "qid": "Q5156101",
+  "fetchedAt": "2026-12-30T22:55:03.538592Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001227654",
+  "name": "Compass Minerals",
+  "description": "company",
+  "website": "https://www.compassminerals.com/",
+  "isin": "US20451N1019",
+  "inception": "2001-01-01",
+  "employees": null,
+  "industry": "mining industry",
+  "headquarters": "Overland Park",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "magnesium chloride"
+    }
+  ],
+  "countries": []
+}

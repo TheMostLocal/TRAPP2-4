@@ -1,0 +1,26 @@
+{
+  "ticker": "POST",
+  "qid": "Q27988145",
+  "fetchedAt": "2026-12-30T23:26:06.491678Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001530950",
+  "name": "Post Holdings",
+  "description": "American consumer packaged goods holding company",
+  "website": "https://www.postholdings.com/",
+  "isin": "US7374461041",
+  "inception": "2012-01-01",
+  "employees": null,
+  "industry": "food processing",
+  "headquarters": "St. Louis",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "breakfast cereal"
+    }
+  ],
+  "countries": []
+}

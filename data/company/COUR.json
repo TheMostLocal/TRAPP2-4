@@ -1,0 +1,34 @@
+{
+  "ticker": "COUR",
+  "qid": "Q499962",
+  "fetchedAt": "2026-12-30T22:56:05.653045Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001651562",
+  "name": "Coursera",
+  "description": "online education technology company",
+  "website": "https://www.coursera.org",
+  "isin": "US22266M1045",
+  "inception": "2012-01-01",
+  "employees": null,
+  "industry": "educational technology",
+  "headquarters": "Mountain View",
+  "executives": [
+    {
+      "name": "Jeff Maggioncalda",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Andrew Y. Ng"
+    },
+    {
+      "name": "Daphne Koller"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

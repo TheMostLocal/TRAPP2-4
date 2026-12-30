@@ -1,0 +1,29 @@
+{
+  "ticker": "BSX",
+  "qid": "Q894585",
+  "fetchedAt": "2026-12-30T22:51:51.099179Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000885725",
+  "name": "Boston Scientific",
+  "description": "U.S. multinational medical devices manufacturer",
+  "website": "http://www.bostonscientific.com",
+  "isin": "US1011371077",
+  "inception": "1979-06-29",
+  "employees": 59000,
+  "industry": "neuromodulation",
+  "headquarters": "Marlborough",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Peter Nicholas"
+    },
+    {
+      "name": "John Abele"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

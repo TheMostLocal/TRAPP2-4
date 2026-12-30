@@ -1,0 +1,76 @@
+{
+  "ticker": "AOS",
+  "qid": "Q4648219",
+  "fetchedAt": "2026-12-30T22:45:41.946973Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000091142",
+  "name": "A. O. Smith",
+  "description": "American manufacturer of residential and commercial water heaters and boilers",
+  "website": "https://www.aosmith.com/",
+  "isin": "US8318652091",
+  "inception": "1889-01-01",
+  "employees": null,
+  "industry": "water collection, treatment and supply",
+  "headquarters": "Milwaukee",
+  "executives": [
+    {
+      "name": "Kevin J. Wheeler",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Todd W. Fister",
+      "role": "Board Member"
+    },
+    {
+      "name": "Christopher L. Mapes",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ajita G. Rajendra",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mark D. Smith",
+      "role": "Board Member"
+    },
+    {
+      "name": "Michael M. Larsen",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ronald D. Brown",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ilham Kadri",
+      "role": "Board Member"
+    },
+    {
+      "name": "Lois Martin",
+      "role": "Board Member"
+    },
+    {
+      "name": "Victoria M. Holt",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kevin J. Wheeler",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Arthur Oliver Smith"
+    }
+  ],
+  "products": [
+    {
+      "name": "hot water dispenser"
+    }
+  ],
+  "countries": []
+}

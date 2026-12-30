@@ -1,0 +1,13 @@
+{
+  "ticker": "FN",
+  "fetchedAt": "2026-12-30T23:04:33.692547Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139353682",
+    "name": "Fn Factory Outlet",
+    "how": "listing",
+    "why": "another name ('Fn Factory Outlet' for 'Fabrinet')"
+  }
+}

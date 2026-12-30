@@ -1,0 +1,30 @@
+{
+  "ticker": "OI",
+  "qid": "Q180106",
+  "fetchedAt": "2026-12-30T23:22:52.998130Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000812074",
+  "name": "Owens-Illinois",
+  "description": "American manufacturing company",
+  "website": "http://www.o-i.com",
+  "isin": "US6907684038",
+  "inception": "1903-01-01",
+  "employees": null,
+  "industry": "product packaging industry",
+  "headquarters": "Toledo",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Michael Joseph Owens"
+    }
+  ],
+  "products": [
+    {
+      "name": "glass"
+    }
+  ],
+  "countries": []
+}

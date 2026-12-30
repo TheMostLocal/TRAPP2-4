@@ -1,0 +1,33 @@
+{
+  "ticker": "OTIS",
+  "qid": "Q1134069",
+  "fetchedAt": "2026-12-30T23:23:56.480760Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001781335",
+  "name": "Otis Worldwide Corporation",
+  "description": "American elevator and escalator manufacturer",
+  "website": "https://www.otis.com/",
+  "isin": "US68902V1070",
+  "inception": "1853-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Farmington",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Elisha Otis"
+    }
+  ],
+  "products": [
+    {
+      "name": "escalator"
+    },
+    {
+      "name": "elevator"
+    }
+  ],
+  "countries": []
+}

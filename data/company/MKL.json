@@ -1,0 +1,22 @@
+{
+  "ticker": "MKL",
+  "qid": "Q6770621",
+  "fetchedAt": "2026-12-30T23:17:49.795665Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001096343",
+  "name": "Markel Corporation",
+  "description": "US financial services company",
+  "website": "http://www.markelcorp.com/",
+  "isin": "US5705351048",
+  "inception": "1920-01-01",
+  "employees": null,
+  "industry": "insurance",
+  "headquarters": "Richmond",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

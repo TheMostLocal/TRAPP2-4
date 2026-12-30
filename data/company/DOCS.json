@@ -1,0 +1,22 @@
+{
+  "ticker": "DOCS",
+  "qid": "Q5303699",
+  "fetchedAt": "2026-12-30T22:59:29.495815Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001516513",
+  "name": "Doximity",
+  "description": "company in San Mateo, United States",
+  "website": "https://www.doximity.com/",
+  "isin": "US26622P1075",
+  "inception": "2011-01-01",
+  "employees": null,
+  "industry": "online service provider",
+  "headquarters": "San Mateo",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

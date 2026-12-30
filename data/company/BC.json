@@ -1,0 +1,30 @@
+{
+  "ticker": "BC",
+  "qid": "Q994153",
+  "fetchedAt": "2026-12-30T22:48:48.087614Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000014930",
+  "name": "Brunswick Corporation",
+  "description": "American corporation",
+  "website": "https://www.brunswick.com/",
+  "isin": "US1170431092",
+  "inception": "1845-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Lake Forest",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "J. M. Brunswick"
+    }
+  ],
+  "products": [
+    {
+      "name": "sports equipment"
+    }
+  ],
+  "countries": []
+}

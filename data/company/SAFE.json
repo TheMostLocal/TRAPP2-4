@@ -1,0 +1,13 @@
+{
+  "ticker": "SAFE",
+  "fetchedAt": "2026-12-30T23:29:52.251058Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q12516371",
+    "name": "Steady Safe",
+    "how": "listing",
+    "why": "a company of indonesia; the listing's is united states"
+  }
+}

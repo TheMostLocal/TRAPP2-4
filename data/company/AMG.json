@@ -1,0 +1,26 @@
+{
+  "ticker": "AMG",
+  "qid": "Q25775",
+  "fetchedAt": "2026-12-30T22:44:48.514263Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001004434",
+  "name": "Affiliated Managers Group",
+  "description": "global investment management company",
+  "website": "http://www.amg.com/",
+  "isin": null,
+  "inception": "1980-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Beverly",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "investment"
+    }
+  ],
+  "countries": []
+}

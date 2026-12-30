@@ -1,0 +1,30 @@
+{
+  "ticker": "CPT",
+  "qid": "Q5025803",
+  "fetchedAt": "2026-12-30T22:56:21.874983Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000906345",
+  "name": "Camden Property Trust",
+  "description": "real estate investment trust",
+  "website": "https://www.camdenliving.com/",
+  "isin": "US1331311027",
+  "inception": "1981-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Greenway Plaza",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "apartment"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

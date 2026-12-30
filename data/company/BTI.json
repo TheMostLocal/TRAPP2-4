@@ -1,0 +1,31 @@
+{
+  "ticker": "BTI",
+  "qid": "Q856411",
+  "fetchedAt": "2026-12-30T22:52:00.558145Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001303523",
+  "name": "British American Tobacco",
+  "description": "British multinational tobacco company",
+  "website": "https://bat.com",
+  "isin": "GB0002875804",
+  "inception": "1902-09-01",
+  "employees": 55000,
+  "industry": "food and tobacco industry",
+  "headquarters": "London",
+  "executives": [
+    {
+      "name": "Jack Bowles",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "James Buchanan Duke"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

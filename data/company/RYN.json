@@ -1,0 +1,26 @@
+{
+  "ticker": "RYN",
+  "qid": "Q7299366",
+  "fetchedAt": "2026-12-30T23:29:40.396445Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000052827",
+  "name": "Rayonier",
+  "description": "timberland real estate investment trust",
+  "website": "http://rayonier.com/",
+  "isin": "US7549071030",
+  "inception": "1926-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "structural wood"
+    }
+  ],
+  "countries": []
+}

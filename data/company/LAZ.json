@@ -1,0 +1,80 @@
+{
+  "ticker": "LAZ",
+  "qid": "Q637440",
+  "fetchedAt": "2026-12-30T23:14:41.482233Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001311370",
+  "name": "Lazard",
+  "description": "Global financial advisory, private capital advisory, and asset management firm",
+  "website": "https://www.lazard.com/",
+  "isin": "BMG540501027",
+  "inception": "1848-07-12",
+  "employees": 2523,
+  "industry": "financial sector",
+  "headquarters": "New York City",
+  "executives": [
+    {
+      "name": "Peter R. Orszag",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Dan Schulman",
+      "role": "Board Member"
+    },
+    {
+      "name": "Peter R. Orszag",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ann-Kristin Achleitner",
+      "role": "Board Member"
+    },
+    {
+      "name": "Iris Knobloch",
+      "role": "Board Member"
+    },
+    {
+      "name": "Andrew Alper",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jane Mendillo",
+      "role": "Board Member"
+    },
+    {
+      "name": "Michelle Jarrard",
+      "role": "Board Member"
+    },
+    {
+      "name": "Steve Howe",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Alexandre Lazard"
+    },
+    {
+      "name": "\u00c9lie Lazard"
+    },
+    {
+      "name": "Simon Lazard"
+    }
+  ],
+  "products": [
+    {
+      "name": "asset management"
+    },
+    {
+      "name": "financial services"
+    },
+    {
+      "name": "investment banking"
+    }
+  ],
+  "countries": []
+}

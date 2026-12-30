@@ -1,0 +1,26 @@
+{
+  "ticker": "CUZ",
+  "qid": "Q5178840",
+  "fetchedAt": "2026-12-30T22:57:28.448132Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000025232",
+  "name": "Cousins Properties",
+  "description": "American real estate company",
+  "website": "http://www.cousinsproperties.com/",
+  "isin": "US2227955026",
+  "inception": null,
+  "employees": null,
+  "industry": null,
+  "headquarters": "Atlanta",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Tom Cousins"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

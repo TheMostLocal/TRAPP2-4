@@ -1,0 +1,26 @@
+{
+  "ticker": "ASH",
+  "qid": "Q725634",
+  "fetchedAt": "2026-12-30T22:46:42.982238Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001674862",
+  "name": "Ashland Inc.",
+  "description": "company",
+  "website": "http://www.ashland.com/",
+  "isin": "US0442091049",
+  "inception": "1924-01-01",
+  "employees": null,
+  "industry": "industrial manufacturing",
+  "headquarters": "Covington",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "model car"
+    }
+  ],
+  "countries": []
+}

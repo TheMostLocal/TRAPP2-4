@@ -1,0 +1,26 @@
+{
+  "ticker": "DKS",
+  "qid": "Q5272601",
+  "fetchedAt": "2026-12-30T22:59:12.275160Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001089063",
+  "name": "Dick's Sporting Goods",
+  "description": "American sporting goods retailing corporation",
+  "website": "https://www.dickssportinggoods.com/",
+  "isin": "US2533931026",
+  "inception": "1948-01-01",
+  "employees": 37600,
+  "industry": "retail",
+  "headquarters": "Coraopolis",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

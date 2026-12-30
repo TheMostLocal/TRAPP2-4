@@ -1,0 +1,35 @@
+{
+  "ticker": "CXW",
+  "qid": "Q1135278",
+  "fetchedAt": "2026-12-30T22:57:59.959588Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001070985",
+  "name": "CoreCivic",
+  "description": "US prison-operating company",
+  "website": "https://www.corecivic.com/",
+  "isin": "US22025Y4070",
+  "inception": "1983-01-01",
+  "employees": null,
+  "industry": "industry",
+  "headquarters": "Nashville",
+  "executives": [
+    {
+      "name": "Damon T. Hininger",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Thomas W. Beasley"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

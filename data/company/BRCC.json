@@ -1,0 +1,26 @@
+{
+  "ticker": "BRCC",
+  "qid": "Q64005031",
+  "fetchedAt": "2026-12-30T22:51:29.736294Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001891101",
+  "name": "Black Rifle Coffee Company",
+  "description": "coffee roaster",
+  "website": "https://www.blackriflecoffee.com/",
+  "isin": null,
+  "inception": "2014-12-01",
+  "employees": null,
+  "industry": "retail",
+  "headquarters": "West Valley City",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "coffee"
+    }
+  ],
+  "countries": []
+}

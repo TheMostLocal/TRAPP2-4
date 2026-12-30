@@ -1,0 +1,30 @@
+{
+  "ticker": "NRGV",
+  "qid": "Q57060073",
+  "fetchedAt": "2026-12-30T23:21:20.122273Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001828536",
+  "name": "Energy Vault",
+  "description": "energy storage technology company",
+  "website": "https://www.energyvault.com/",
+  "isin": "US29280W1099",
+  "inception": "2018-08-18",
+  "employees": null,
+  "industry": "grid energy storage",
+  "headquarters": "Lugano",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Bill Gross"
+    }
+  ],
+  "products": [
+    {
+      "name": "potential energy"
+    }
+  ],
+  "countries": []
+}

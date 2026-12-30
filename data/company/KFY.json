@@ -1,0 +1,29 @@
+{
+  "ticker": "KFY",
+  "qid": "Q1728446",
+  "fetchedAt": "2026-12-30T23:13:09.663057Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000056679",
+  "name": "Korn Ferry",
+  "description": "International management consulting firm",
+  "website": "https://www.kornferry.com/",
+  "isin": "US5006432000",
+  "inception": "1969-11-14",
+  "employees": null,
+  "industry": "employment services industry",
+  "headquarters": "Frankfurt",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Richard Ferry"
+    },
+    {
+      "name": "Lester Korn"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

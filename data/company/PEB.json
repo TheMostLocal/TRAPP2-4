@@ -1,0 +1,13 @@
+{
+  "ticker": "PEB",
+  "fetchedAt": "2026-12-30T23:25:12.381319Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q22032132",
+    "name": "Pacific Edge Limited",
+    "how": "listing",
+    "why": "another name ('Pacific Edge Limited' for 'Pebblebrook Hotel Trust')"
+  }
+}

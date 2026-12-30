@@ -1,0 +1,13 @@
+{
+  "ticker": "ARI",
+  "fetchedAt": "2026-12-30T22:46:07.944453Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q3244314",
+    "name": "Arrium",
+    "how": "listing",
+    "why": "another name ('Arrium' for 'Apollo Commercial Real Estate Finance, Inc.')"
+  }
+}

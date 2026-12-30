@@ -1,0 +1,26 @@
+{
+  "ticker": "BKU",
+  "qid": "Q4855887",
+  "fetchedAt": "2026-12-30T22:50:21.280551Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001504008",
+  "name": "BankUnited",
+  "description": "Florida based regional bank",
+  "website": "http://www.bankunited.com/",
+  "isin": null,
+  "inception": "2006-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Miami Lakes",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "retail banking"
+    }
+  ],
+  "countries": []
+}

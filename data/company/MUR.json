@@ -1,0 +1,26 @@
+{
+  "ticker": "MUR",
+  "qid": "Q951259",
+  "fetchedAt": "2026-12-30T23:19:25.105066Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000717423",
+  "name": "Murphy Oil",
+  "description": "company",
+  "website": "http://www.murphyoilcorp.com/",
+  "isin": "US6267171022",
+  "inception": "1964-01-01",
+  "employees": null,
+  "industry": "extraction of crude petroleum and natural gas",
+  "headquarters": "El Dorado",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "petroleum"
+    }
+  ],
+  "countries": []
+}

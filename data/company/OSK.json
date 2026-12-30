@@ -1,0 +1,29 @@
+{
+  "ticker": "OSK",
+  "qid": "Q1969091",
+  "fetchedAt": "2026-12-30T23:23:51.880620Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000775158",
+  "name": "Oshkosh Corporation",
+  "description": "American industrial company",
+  "website": "https://www.oshkoshcorp.com/",
+  "isin": "US688225AG60",
+  "inception": "1917-01-01",
+  "employees": 12000,
+  "industry": "automotive industry",
+  "headquarters": "Oshkosh",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "military vehicle"
+    },
+    {
+      "name": "truck"
+    }
+  ],
+  "countries": []
+}

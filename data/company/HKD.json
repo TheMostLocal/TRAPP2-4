@@ -1,0 +1,22 @@
+{
+  "ticker": "HKD",
+  "qid": "Q113459125",
+  "fetchedAt": "2026-12-30T23:08:52.255589Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001809691",
+  "name": "AMTD Digital",
+  "description": "Hong Kong based technology company",
+  "website": "http://www.amtdigital.net/",
+  "isin": "US00180N1019",
+  "inception": null,
+  "employees": null,
+  "industry": "fintech",
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

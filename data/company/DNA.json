@@ -1,0 +1,26 @@
+{
+  "ticker": "DNA",
+  "qid": "Q29026065",
+  "fetchedAt": "2026-12-30T22:59:20.877699Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001830214",
+  "name": "Ginkgo Bioworks",
+  "description": "American biotechnology company",
+  "website": "https://www.ginkgo.bio/",
+  "isin": null,
+  "inception": "2008-01-01",
+  "employees": null,
+  "industry": "biotechnology",
+  "headquarters": "Boston",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Jason Kelly"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

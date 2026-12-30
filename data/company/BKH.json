@@ -1,0 +1,26 @@
+{
+  "ticker": "BKH",
+  "qid": "Q880296",
+  "fetchedAt": "2026-12-30T22:50:14.927757Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001130464",
+  "name": "Black Hills Corporation",
+  "description": "energy company in based in Rapid City, South Dakota, United States",
+  "website": "https://ir.blackhillscorp.com/",
+  "isin": "US0921131092",
+  "inception": "1941-01-01",
+  "employees": null,
+  "industry": "energy industry",
+  "headquarters": "Rapid City",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

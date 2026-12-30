@@ -1,0 +1,41 @@
+{
+  "ticker": "PNFP",
+  "qid": "Q7196294",
+  "fetchedAt": "2026-12-30T23:25:58.505862Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0002082866",
+  "name": "Pinnacle Financial Partners",
+  "description": "American bank",
+  "website": "https://www.pnfp.com",
+  "isin": "US72346Q1040",
+  "inception": "2000-01-01",
+  "employees": null,
+  "industry": "finance",
+  "headquarters": "Nashville",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Tennessee"
+    },
+    {
+      "name": "South Carolina"
+    },
+    {
+      "name": "North Carolina"
+    },
+    {
+      "name": "Georgia"
+    },
+    {
+      "name": "West Virginia"
+    },
+    {
+      "name": "Alabama"
+    }
+  ]
+}

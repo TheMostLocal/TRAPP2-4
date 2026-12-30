@@ -1,0 +1,31 @@
+{
+  "ticker": "HLI",
+  "qid": "Q1410137",
+  "fetchedAt": "2026-12-30T23:08:58.078928Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001302215",
+  "name": "Houlihan Lokey",
+  "description": "American multinational investment bank and financial services company",
+  "website": "https://www.hl.com/",
+  "isin": "US4415931009",
+  "inception": "1972-01-01",
+  "employees": 2700,
+  "industry": "valuation",
+  "headquarters": "Los Angeles",
+  "executives": [
+    {
+      "name": "Irwin Gold",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": []
+}

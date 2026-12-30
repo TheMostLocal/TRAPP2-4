@@ -1,0 +1,13 @@
+{
+  "ticker": "IFS",
+  "fetchedAt": "2026-12-30T23:10:37.944998Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139355823",
+    "name": "Ifs Capital (Thailand)",
+    "how": "listing",
+    "why": "another name ('Ifs Capital (Thailand)' for 'Intercorp Financial Services Inc.')"
+  }
+}

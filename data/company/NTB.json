@@ -1,0 +1,13 @@
+{
+  "ticker": "NTB",
+  "fetchedAt": "2026-12-30T23:21:31.449015Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q5002877",
+    "name": "Butterfield Bank",
+    "how": "listing",
+    "why": "another name ('Butterfield Bank' for 'The Bank of N.T. Butterfield & Son Limited')"
+  }
+}

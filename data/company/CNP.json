@@ -1,0 +1,30 @@
+{
+  "ticker": "CNP",
+  "qid": "Q1053560",
+  "fetchedAt": "2026-12-30T22:55:31.228090Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001130310",
+  "name": "CenterPoint Energy",
+  "description": "electric and natural gas utility",
+  "website": "http://www.centerpointenergy.com/",
+  "isin": "US15189T1079",
+  "inception": "1882-01-01",
+  "employees": null,
+  "industry": "electricity generation",
+  "headquarters": "Houston",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "electricity"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

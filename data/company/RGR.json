@@ -1,0 +1,30 @@
+{
+  "ticker": "RGR",
+  "qid": "Q1508526",
+  "fetchedAt": "2026-12-30T23:28:20.477580Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000095029",
+  "name": "Sturm, Ruger & Co.",
+  "description": "American firearm manufacturing company",
+  "website": "https://www.ruger.com/",
+  "isin": "US8641591081",
+  "inception": "1949-01-01",
+  "employees": 1100,
+  "industry": "arms industry",
+  "headquarters": "Southport",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "William B. Ruger"
+    }
+  ],
+  "products": [
+    {
+      "name": "firearm"
+    }
+  ],
+  "countries": []
+}

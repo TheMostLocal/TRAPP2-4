@@ -1,0 +1,31 @@
+{
+  "ticker": "NWG",
+  "qid": "Q13218598",
+  "fetchedAt": "2026-12-30T23:21:57.397289Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000844150",
+  "name": "NatWest Group",
+  "description": "British banking and insurance holding company",
+  "website": "https://www.natwestgroup.com/",
+  "isin": "GB00B7T77214",
+  "inception": "1727-01-01",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "Edinburgh",
+  "executives": [
+    {
+      "name": "Alison Rose",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Sir Howard Davies",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

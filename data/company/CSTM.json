@@ -1,0 +1,26 @@
+{
+  "ticker": "CSTM",
+  "qid": "Q2995071",
+  "fetchedAt": "2026-12-30T22:56:53.683240Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001563411",
+  "name": "Constellium",
+  "description": "French aluminium products manufacturer",
+  "website": "http://www.constellium.com/",
+  "isin": "NL0010489522",
+  "inception": "1967-01-01",
+  "employees": 8219,
+  "industry": "fund management",
+  "headquarters": "Paris",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "aluminium"
+    }
+  ],
+  "countries": []
+}

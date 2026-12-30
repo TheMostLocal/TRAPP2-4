@@ -1,0 +1,41 @@
+{
+  "ticker": "GETY",
+  "qid": "Q1520122",
+  "fetchedAt": "2026-12-30T23:05:53.831135Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "name": "Getty Images",
+  "description": "American visual media company",
+  "website": "https://www.gettyimages.com",
+  "isin": null,
+  "inception": "1995-01-01",
+  "employees": 1600,
+  "industry": "publishing",
+  "headquarters": "Seattle",
+  "executives": [
+    {
+      "name": "Craig Peters",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Jonathan Klein",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Jonathan Klein"
+    },
+    {
+      "name": "Mark Getty"
+    }
+  ],
+  "products": [
+    {
+      "name": "digital image"
+    }
+  ],
+  "countries": []
+}
