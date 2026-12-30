@@ -426,11 +426,18 @@ def prune_orphans():
     live = {f.stem.upper() for f in COMPANY_DIR.glob("*.json") if not f.name.startswith("_")}
     if not live:
         return  # never wipe leadership because company facts are missing
+    try:                                          # z373: set aside in data/archive/, never deleted
+        import archive_gone as ag
+    except ImportError:
+        ag = None
+    if ag is None or not ag.saves():
+        log("Leadership of tickers no longer listed is left where it is: this run doesn't save data/archive/")
+        return
     gone_t = []
     for f in sorted(BY_TICKER_DIR.glob("*.json")):
         if f.stem.upper() not in live:
-            f.unlink()
-            gone_t.append(f.stem)
+            if ag.set_aside(ROOT, "leadership", f, "its company file is gone from data/company/", log=log):
+                gone_t.append(f.stem)
     manifest_path = LEADERSHIP_DIR / "_manifest.json"
     try:
         man = json.loads(manifest_path.read_text())
@@ -451,7 +458,7 @@ def prune_orphans():
             if slug and slug not in keep_slugs:
                 fp = BY_PERSON_DIR / f"{slug}.json"
                 if fp.exists():
-                    fp.unlink()
+                    ag.set_aside(ROOT, "people", fp, "no current ticker", log=log)
         man["index"] = kept
         man["totalPeople"] = len(kept)
         man["totalTickers"] = len({t for e in kept for t in e.get("tickers", [])})
@@ -459,7 +466,7 @@ def prune_orphans():
             man["prunedAt"] = datetime.utcnow().isoformat() + "Z"
         manifest_path.write_text(json.dumps(man, indent=2))
     if gone_t or gone_p:
-        log(f"Pruned orphans: {len(gone_t)} by_ticker file(s), {len(gone_p)} person(s) with no current ticker")
+        log(f"Set aside: {len(gone_t)} by_ticker file(s), {len(gone_p)} person(s) with no current ticker")
 
 
 if __name__ == "__main__":

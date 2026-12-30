@@ -1,20 +1,29 @@
 # ============================================================
 #  >>> DESTINATION: TheMostLocal/TRAPP2-4
 #  >>> FILE PATH:   .github/workflows/cleanup-history-orphans.yml
-#  TRAPP2-4 (z178): the NYSE equities that weren't in the app - ~1,600 tickers. Same pipeline as TRAPP2-3,
-#  scheduled a few minutes after it (Yahoo / Wikidata / FRED aren't hit by two books at once) and given
-#  the time a book five times larger needs.
+#
+#  By hand: sets aside every file of a ticker that is no longer in data/tickers.txt - price history, company profile,
+#  financials and leadership - in data/archive/. Nothing is deleted (z373, pipeline/archive_gone.py): the app still shows
+#  the old chart next to what happened to the company. The first box only lists them (the default).
+#  The nightly and the daily history job do this for histories by themselves, the company-facts and leadership jobs for
+#  theirs; this one does all of it at once and is the only one that covers data/financials.
 # ============================================================
-name: Cleanup History Orphans
+
+name: Set aside files of tickers no longer listed
 
 on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: 'List orphans without deleting (true) or delete them (false)'
+        description: 'Only list them (true) or move them to data/archive/ (false)'
         type: boolean
         required: false
         default: true
+      many:
+        description: 'Also when over a quarter of a folder has no line in tickers.txt (a split, a big clean-up)'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -22,6 +31,9 @@ permissions:
 concurrency:
   group: history-cleanup
   cancel-in-progress: false
+
+env:
+  ARCHIVE_GONE: '1'                 # z373: this job's commit has data/archive/, so it may set files aside
 
 jobs:
   cleanup:
@@ -36,30 +48,36 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Prune orphan history files
+      - name: Self-test (offline)
+        run: python tests/test_archive_gone.py
+
+      - name: Set aside what isn't listed
         env:
           DRY_RUN: ${{ github.event.inputs.dry_run }}
+          PRUNE_MANY: ${{ github.event.inputs.many == 'true' && '1' || '0' }}
         run: python pipeline/cleanup_history_orphans.py
 
-      - name: Commit & push (history scope only)
+      - name: Commit & push (these folders only)
         if: ${{ github.event.inputs.dry_run == 'false' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/history/ data/history_manifest.json
+          OWN="data/archive/ data/history/ data/history_manifest.json data/company/ data/financials/ data/leadership/"
+          for p in $OWN; do git add -A "$p" 2>/dev/null || true; done
           if git diff --staged --quiet; then
-            echo "No orphans to remove"
+            echo "Nothing to set aside"
             exit 0
           fi
-          git commit -m "Cleanup history orphans $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          git commit -m "Set aside files of tickers no longer listed $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
-            if git push; then echo "Pushed on attempt $i"; break; fi
+            if git push; then echo "Pushed on attempt $i"; exit 0; fi
             git fetch origin
-            git merge -X ours origin/${{ github.ref_name }} 2>/dev/null || true
+            git merge -X ours origin/${{ github.ref_name }} --no-edit 2>/dev/null || true
             if [ -f .git/MERGE_HEAD ]; then
-              git checkout --ours -- data/history/ data/history_manifest.json 2>/dev/null || true
-              git add -A data/history/ data/history_manifest.json 2>/dev/null || true
+              for p in $OWN; do git checkout --ours -- "$p" 2>/dev/null || true; git add -A "$p" 2>/dev/null || true; done
               git commit --no-edit 2>/dev/null || true
             fi
             sleep 4
           done
+          echo "::error::not pushed after 5 attempts - nothing changed on GitHub; run it again"
+          exit 1

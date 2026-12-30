@@ -32,6 +32,9 @@ concurrency:
   group: trapp2-equities-nightly
   cancel-in-progress: false
 
+env:
+  ARCHIVE_GONE: '1'                 # z373: this job's commit has data/archive/, so it may set a dropped ticker's files aside there
+
 jobs:
   gate:
     runs-on: ubuntu-latest
@@ -128,7 +131,7 @@ jobs:
           # SCOPED to what this job writes (quotes, profile cache, history top-up).
           # The old blanket `git add -A data/` + `checkout --ours -- data/` could
           # overwrite sibling workflows' files on a push conflict.
-          OWN="data/master.csv data/master.json data/.profile_cache.json data/history/ data/history_manifest.json data/unpriced.json"   # z181: + unpriced.json
+          OWN="data/master.csv data/master.json data/.profile_cache.json data/history/ data/history_manifest.json data/unpriced.json data/archive/"   # z181: + unpriced.json
           for p in $OWN; do git add -A "$p" 2>/dev/null || true; done
           if git diff --staged --quiet; then
             echo "No nightly changes to commit"
