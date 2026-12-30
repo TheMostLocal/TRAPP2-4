@@ -1,0 +1,13 @@
+{
+  "ticker": "ARIS",
+  "fetchedAt": "2026-12-30T22:46:10.863352Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q1059709",
+    "name": "Ariston",
+    "how": "listing",
+    "why": "another name ('Ariston' for 'Aris Mining Corporation')"
+  }
+}

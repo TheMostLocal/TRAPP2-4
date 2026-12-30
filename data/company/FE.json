@@ -1,0 +1,51 @@
+{
+  "ticker": "FE",
+  "qid": "Q1419248",
+  "fetchedAt": "2026-12-30T23:03:40.172497Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001031296",
+  "name": "FirstEnergy",
+  "description": "electric utility headquartered in Akron, Ohio",
+  "website": "https://www.firstenergycorp.com",
+  "isin": "US3379321074",
+  "inception": "1997-01-01",
+  "employees": null,
+  "industry": "electricity supply company",
+  "headquarters": "Akron",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "electricity"
+    }
+  ],
+  "countries": [
+    {
+      "name": "New Jersey"
+    },
+    {
+      "name": "Pennsylvania"
+    },
+    {
+      "name": "Ohio"
+    },
+    {
+      "name": "New York"
+    },
+    {
+      "name": "Maryland"
+    },
+    {
+      "name": "West Virginia"
+    },
+    {
+      "name": "Virginia"
+    },
+    {
+      "name": "United States"
+    }
+  ]
+}

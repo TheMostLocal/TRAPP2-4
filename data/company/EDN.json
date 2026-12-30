@@ -1,0 +1,33 @@
+{
+  "ticker": "EDN",
+  "qid": "Q2843192",
+  "fetchedAt": "2026-12-30T23:00:43.825542Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001395213",
+  "name": "Edenor S.A.",
+  "description": "Argentine electricity distributor",
+  "website": "https://www.edenor.com/",
+  "isin": "US29244A1025",
+  "inception": "1992-01-01",
+  "employees": null,
+  "industry": "public utility",
+  "headquarters": "Buenos Aires",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "electricity"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Buenos Aires Province"
+    },
+    {
+      "name": "Buenos Aires"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "ticker": "HUBB",
+  "qid": "Q21036456",
+  "fetchedAt": "2026-12-30T23:09:51.272670Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000048898",
+  "name": "Hubbell Incorporated",
+  "description": "electric and electronic products manufacturer",
+  "website": "http://www.hubbell.com/",
+  "isin": "US4435106079",
+  "inception": "1888-01-01",
+  "employees": null,
+  "industry": "electronics industry",
+  "headquarters": "Shelton",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Harvey Hubbell"
+    }
+  ],
+  "products": [
+    {
+      "name": "electrical components"
+    }
+  ],
+  "countries": []
+}

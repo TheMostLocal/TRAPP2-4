@@ -1,0 +1,30 @@
+{
+  "ticker": "JMIA",
+  "qid": "Q17061030",
+  "fetchedAt": "2026-12-30T23:12:37.343166Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001756708",
+  "name": "Jumia",
+  "description": "African e-commerce company",
+  "website": "https://group.jumia.com",
+  "isin": "US48138M1053",
+  "inception": "2012-01-01",
+  "employees": 4000,
+  "industry": "online shop",
+  "headquarters": "Ikeja",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "J\u00e9r\u00e9my Hodara"
+    }
+  ],
+  "products": [
+    {
+      "name": "online shop"
+    }
+  ],
+  "countries": []
+}

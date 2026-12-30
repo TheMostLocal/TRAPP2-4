@@ -1,0 +1,35 @@
+{
+  "ticker": "KEY",
+  "qid": "Q1740314",
+  "fetchedAt": "2026-12-30T23:13:03.764738Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000091576",
+  "name": "KeyBank",
+  "description": "American regional bank headquartered in Cleveland, Ohio",
+  "website": "https://www.key.com/",
+  "isin": "US4932671088",
+  "inception": "1825-01-01",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "Cleveland",
+  "executives": [
+    {
+      "name": "Beth E. Mooney",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "bank"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

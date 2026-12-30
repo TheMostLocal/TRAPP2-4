@@ -1,0 +1,26 @@
+{
+  "ticker": "ITGR",
+  "qid": "Q30297996",
+  "fetchedAt": "2026-12-30T23:11:44.512184Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001114483",
+  "name": "Q30297996",
+  "description": "American medical technology company",
+  "website": "https://www.integer.net/",
+  "isin": null,
+  "inception": "1970-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Clarence",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Wilson Greatbatch"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

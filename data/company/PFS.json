@@ -1,0 +1,26 @@
+{
+  "ticker": "PFS",
+  "qid": "Q7252517",
+  "fetchedAt": "2026-12-30T23:25:23.291783Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001178970",
+  "name": "Provident Bank of New Jersey",
+  "description": "American private bank",
+  "website": "https://www.provident.bank/",
+  "isin": null,
+  "inception": "1839-01-01",
+  "employees": null,
+  "industry": "finance",
+  "headquarters": "Jersey City",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

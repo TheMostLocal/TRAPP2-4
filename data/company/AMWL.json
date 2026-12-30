@@ -1,0 +1,13 @@
+{
+  "ticker": "AMWL",
+  "fetchedAt": "2026-12-30T22:45:17.139971Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q16983204",
+    "name": "Amwell",
+    "how": "listing",
+    "why": "another name ('Amwell' for 'American Well Corporation')"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "CMBT",
+  "qid": "Q2188613",
+  "fetchedAt": "2026-12-30T22:54:52.198740Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001604481",
+  "name": "CMB.TECH",
+  "description": "Belgian oil transport company",
+  "website": "https://www.euronav.com/",
+  "isin": null,
+  "inception": "2004-01-01",
+  "employees": null,
+  "industry": "petroleum transport",
+  "headquarters": "Aalst",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "freight transport"
+    }
+  ],
+  "countries": []
+}

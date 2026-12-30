@@ -1,0 +1,13 @@
+{
+  "ticker": "ARX",
+  "fetchedAt": "2026-12-30T22:46:29.080152Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q4688254",
+    "name": "Aeroflex",
+    "how": "listing",
+    "why": "another name ('Aeroflex' for 'Accelerant Holdings')"
+  }
+}

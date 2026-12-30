@@ -1,0 +1,13 @@
+{
+  "ticker": "DHX",
+  "fetchedAt": "2026-12-30T22:59:01.514997Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q5272335",
+    "name": "dice.com",
+    "how": "listing",
+    "why": "another name ('dice.com' for 'DHI Group, Inc.')"
+  }
+}

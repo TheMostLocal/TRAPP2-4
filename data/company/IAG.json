@@ -1,0 +1,26 @@
+{
+  "ticker": "IAG",
+  "qid": "Q1655409",
+  "fetchedAt": "2026-12-30T23:10:20.381569Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001203464",
+  "name": "Iamgold",
+  "description": "mining company from Canada for gold and niobium",
+  "website": "http://www.iamgold.com/",
+  "isin": "CA4509131088",
+  "inception": "1996-01-01",
+  "employees": null,
+  "industry": "mining",
+  "headquarters": "Toronto",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "gold"
+    }
+  ],
+  "countries": []
+}

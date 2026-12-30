@@ -1,0 +1,30 @@
+{
+  "ticker": "CFR",
+  "qid": "Q5506152",
+  "fetchedAt": "2026-12-30T22:53:46.538124Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000039263",
+  "name": "Frost Bank",
+  "description": "Texas-chartered bank based in San Antonio",
+  "website": "https://www.frostbank.com/",
+  "isin": null,
+  "inception": "1868-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "San Antonio",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Thomas Clayborne Frost"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

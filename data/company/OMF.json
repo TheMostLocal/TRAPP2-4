@@ -1,0 +1,26 @@
+{
+  "ticker": "OMF",
+  "qid": "Q28444592",
+  "fetchedAt": "2026-12-30T23:23:05.881283Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001584207",
+  "name": "OneMain Financial",
+  "description": "American financial services company",
+  "website": "https://www.onemainfinancial.com",
+  "isin": "US68268W1036",
+  "inception": "1912-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Evansville",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

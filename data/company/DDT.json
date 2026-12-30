@@ -1,0 +1,35 @@
+{
+  "ticker": "DDT",
+  "qid": "Q844805",
+  "fetchedAt": "2026-12-30T22:58:37.743560Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000028917",
+  "name": "Dillard's",
+  "description": "department store (clothes, shoes, accessories)",
+  "website": "http://www.dillards.com",
+  "isin": "US2540671011",
+  "inception": "1938-01-01",
+  "employees": null,
+  "industry": "retail",
+  "headquarters": "Little Rock",
+  "executives": [
+    {
+      "name": "William T. Dillard II",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "William T. Dillard"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

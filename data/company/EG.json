@@ -1,0 +1,26 @@
+{
+  "ticker": "EG",
+  "qid": "Q1381973",
+  "fetchedAt": "2026-12-30T23:01:05.775382Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001095073",
+  "name": "Everest Re",
+  "description": "reinsurance company based in Hamilton, Bermuda",
+  "website": "https://www.everestre.com/",
+  "isin": "BMG3223R1088",
+  "inception": "1973-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Hamilton",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "reinsurance"
+    }
+  ],
+  "countries": []
+}

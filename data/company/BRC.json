@@ -1,0 +1,22 @@
+{
+  "ticker": "BRC",
+  "qid": "Q897097",
+  "fetchedAt": "2026-12-30T22:51:27.381292Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000746598",
+  "name": "Brady Corporation",
+  "description": "company",
+  "website": "http://www.bradycorp.com/",
+  "isin": "US1046741062",
+  "inception": "1914-01-01",
+  "employees": 6600,
+  "industry": "industrial manufacturing",
+  "headquarters": "Milwaukee",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

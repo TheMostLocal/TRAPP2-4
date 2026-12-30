@@ -1,0 +1,64 @@
+{
+  "ticker": "ARE",
+  "qid": "Q48739877",
+  "fetchedAt": "2026-12-30T22:46:02.691806Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001035443",
+  "name": "Alexandria Real Estate Equities",
+  "description": "American real estate company",
+  "website": "http://www.are.com",
+  "isin": "US0152711091",
+  "inception": "1994-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Pasadena",
+  "executives": [
+    {
+      "name": "Peter M. Moglia",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Maria Freire",
+      "role": "Board Member"
+    },
+    {
+      "name": "Steven R. Hash",
+      "role": "Board Member"
+    },
+    {
+      "name": "Joel S. Marcus",
+      "role": "Board Member"
+    },
+    {
+      "name": "James P. Cain",
+      "role": "Board Member"
+    },
+    {
+      "name": "Sheila K. McGrath",
+      "role": "Board Member"
+    },
+    {
+      "name": "Michael A. Woronoff",
+      "role": "Board Member"
+    },
+    {
+      "name": "Richard H. Klein",
+      "role": "Board Member"
+    },
+    {
+      "name": "Cynthia L. Feldmann",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Joel S. Marcus"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

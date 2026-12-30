@@ -1,0 +1,13 @@
+{
+  "ticker": "AD",
+  "fetchedAt": "2026-12-30T22:43:09.519110Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q795473",
+    "name": "Ahold",
+    "how": "listing",
+    "why": "another name ('Ahold' for 'Array Digital Infrastructure, Inc.')"
+  }
+}

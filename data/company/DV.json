@@ -1,0 +1,13 @@
+{
+  "ticker": "DV",
+  "fetchedAt": "2026-12-30T23:00:03.659669Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q5244154",
+    "name": "Covista",
+    "how": "listing",
+    "why": "another name ('Covista' for 'DoubleVerify Holdings, Inc.')"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "RPT",
+  "fetchedAt": "2026-12-30T23:29:05.035299Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q7289304",
+    "name": "RPT Realty",
+    "how": "listing",
+    "why": "another name ('RPT Realty' for 'Rithm Property Trust Inc.')"
+  }
+}

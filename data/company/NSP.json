@@ -1,0 +1,26 @@
+{
+  "ticker": "NSP",
+  "qid": "Q16980616",
+  "fetchedAt": "2026-12-30T23:21:29.427581Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001000753",
+  "name": "Insperity",
+  "description": "American personnel management company",
+  "website": "http://www.insperity.com",
+  "isin": "US45778Q1076",
+  "inception": null,
+  "employees": null,
+  "industry": "professional service",
+  "headquarters": "Humble",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "software"
+    }
+  ],
+  "countries": []
+}

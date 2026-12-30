@@ -1,0 +1,27 @@
+{
+  "ticker": "AXS",
+  "qid": "Q16836218",
+  "fetchedAt": "2026-12-30T22:47:51.642359Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001214816",
+  "name": "AXIS Capital",
+  "description": "company",
+  "website": "https://www.axiscapital.com/",
+  "isin": "BMG0692U1099",
+  "inception": "2001-01-01",
+  "employees": null,
+  "industry": "general insurance",
+  "headquarters": "Bermuda",
+  "executives": [
+    {
+      "name": "Vincent Tizzio",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

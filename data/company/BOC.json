@@ -1,0 +1,13 @@
+{
+  "ticker": "BOC",
+  "fetchedAt": "2026-12-30T22:51:04.744338Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q806678",
+    "name": "Bank of Cyprus",
+    "how": "listing",
+    "why": "another name ('Bank of Cyprus' for 'Boston Omaha Corporation')"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "ticker": "LZB",
+  "qid": "Q6391583",
+  "fetchedAt": "2026-12-30T23:16:13.814927Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000057131",
+  "name": "La-Z-Boy",
+  "description": "furniture company",
+  "website": "https://www.la-z-boy.com",
+  "isin": "US5053361078",
+  "inception": "1927-01-01",
+  "employees": null,
+  "industry": "industrial manufacturing",
+  "headquarters": "Monroe",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "New Zealand"
+    },
+    {
+      "name": "Australia"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

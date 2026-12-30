@@ -1,0 +1,26 @@
+{
+  "ticker": "JLL",
+  "qid": "Q1703389",
+  "fetchedAt": "2026-12-30T23:12:35.441193Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001037976",
+  "name": "Jones Lang LaSalle",
+  "description": "professional services and investment management company",
+  "website": "http://www.jll.de",
+  "isin": "US48020Q1076",
+  "inception": "1783-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Aon Center",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

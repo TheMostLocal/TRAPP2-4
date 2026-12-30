@@ -1,0 +1,13 @@
+{
+  "ticker": "BY",
+  "fetchedAt": "2026-12-30T22:52:31.386570Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q6824994",
+    "name": "Byline Bank",
+    "how": "listing",
+    "why": "another name ('Byline Bank' for 'Byline Bancorp, Inc.')"
+  }
+}

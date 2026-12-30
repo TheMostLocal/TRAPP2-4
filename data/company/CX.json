@@ -1,0 +1,45 @@
+{
+  "ticker": "CX",
+  "qid": "Q1053348",
+  "fetchedAt": "2026-12-30T22:57:52.763479Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001076378",
+  "name": "Cemex",
+  "description": "Mexican multinational company that manufactures and distributes cement, concrete and aggregates",
+  "website": "http://www.cemex.com/",
+  "isin": "MXP225611567",
+  "inception": "1906-01-01",
+  "employees": null,
+  "industry": "construction materials industry",
+  "headquarters": "San Pedro Garza Garc\u00eda",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "cement"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Colombia"
+    },
+    {
+      "name": "Dominican Republic"
+    },
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "Australia"
+    },
+    {
+      "name": "Europe"
+    },
+    {
+      "name": "United States"
+    }
+  ]
+}

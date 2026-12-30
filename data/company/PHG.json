@@ -1,0 +1,38 @@
+{
+  "ticker": "PHG",
+  "qid": "Q170416",
+  "fetchedAt": "2026-12-30T23:25:27.988284Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000313216",
+  "name": "Koninklijke Philips NV",
+  "description": "Dutch multinational conglomerate corporation",
+  "website": "https://philips.com",
+  "isin": "NL0000009538",
+  "inception": "1891-05-15",
+  "employees": 77400,
+  "industry": "consumer electronics industry",
+  "headquarters": "Amsterdam",
+  "executives": [
+    {
+      "name": "Roy Jakobs",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Frederik Philips"
+    },
+    {
+      "name": "Gerard Philips"
+    }
+  ],
+  "products": [
+    {
+      "name": "software"
+    }
+  ],
+  "countries": []
+}

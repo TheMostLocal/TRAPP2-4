@@ -1,0 +1,41 @@
+{
+  "ticker": "SF",
+  "qid": "Q7616390",
+  "fetchedAt": "2026-12-30T23:30:51.690975Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000720672",
+  "name": "Stifel",
+  "description": "American investment bank",
+  "website": "https://www.stifel.com/",
+  "isin": "US8606301021",
+  "inception": "1890-01-01",
+  "employees": 8300,
+  "industry": "finance",
+  "headquarters": "St. Louis",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "investment banking"
+    },
+    {
+      "name": "broker-dealer"
+    },
+    {
+      "name": "intermediation"
+    },
+    {
+      "name": "financial services"
+    },
+    {
+      "name": "broker"
+    },
+    {
+      "name": "asset management"
+    }
+  ],
+  "countries": []
+}

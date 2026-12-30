@@ -1,0 +1,29 @@
+{
+  "ticker": "ASAN",
+  "qid": "Q111411592",
+  "fetchedAt": "2026-12-30T22:46:36.006693Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001477720",
+  "name": "Asana Inc.",
+  "description": "commercial business enterprise; maker of Asana software",
+  "website": "http://www.asana.com/",
+  "isin": "US04342Y1047",
+  "inception": "2008-12-16",
+  "employees": null,
+  "industry": "software industry",
+  "headquarters": "San Francisco",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Justin Rosenstein"
+    },
+    {
+      "name": "Dustin Moskovitz"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

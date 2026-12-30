@@ -1,0 +1,26 @@
+{
+  "ticker": "DLB",
+  "qid": "Q261288",
+  "fetchedAt": "2026-12-30T22:59:14.328731Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001308547",
+  "name": "Dolby",
+  "description": "American company specializing in audio noise reduction and audio encoding/compression",
+  "website": "https://www.dolby.com/",
+  "isin": "US25659T1079",
+  "inception": "1965-01-01",
+  "employees": 1667,
+  "industry": "audio signal processing",
+  "headquarters": "San Francisco",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Ray Dolby"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

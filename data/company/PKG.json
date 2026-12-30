@@ -1,0 +1,26 @@
+{
+  "ticker": "PKG",
+  "qid": "Q16983334",
+  "fetchedAt": "2026-12-30T23:25:49.898569Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000075677",
+  "name": "Packaging Corporation of America",
+  "description": "packaging and Logistics Firm",
+  "website": "https://www.packagingcorp.com/",
+  "isin": "US6951561090",
+  "inception": "1959-01-01",
+  "employees": null,
+  "industry": "paper mill",
+  "headquarters": "Lake Forest",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "containerboard"
+    }
+  ],
+  "countries": []
+}

@@ -1,19 +1,13 @@
 {
   "ticker": "ABX",
-  "qid": "Q1366724",
-  "fetchedAt": "2026-12-01T23:08:47.271262Z",
+  "fetchedAt": "2026-12-30T22:43:00.632222Z",
   "source": "wikidata",
-  "name": "ABX Air",
-  "description": "cargo airline in the United States",
-  "website": "https://www.abxair.com/",
-  "isin": null,
-  "inception": "2003-08-15",
-  "employees": null,
-  "industry": null,
-  "headquarters": "Wilmington Air Park",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q808908",
+    "name": "Barrick Mining Corporation",
+    "how": "listing",
+    "why": "another name ('Barrick Mining Corporation' for 'Abacus Global Management, Inc.')"
+  }
 }

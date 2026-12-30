@@ -1,0 +1,27 @@
+{
+  "ticker": "CAG",
+  "qid": "Q1123399",
+  "fetchedAt": "2026-12-30T22:52:41.335416Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000023217",
+  "name": "Conagra Brands, Inc.",
+  "description": "company",
+  "website": "https://www.conagrabrands.com/",
+  "isin": "US2058871029",
+  "inception": "1919-01-01",
+  "employees": null,
+  "industry": "food industry",
+  "headquarters": "Chicago",
+  "executives": [
+    {
+      "name": "Sean Connolly",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

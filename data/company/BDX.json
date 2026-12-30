@@ -1,0 +1,29 @@
+{
+  "ticker": "BDX",
+  "qid": "Q813780",
+  "fetchedAt": "2026-12-30T22:49:07.356190Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000010795",
+  "name": "Becton Dickinson",
+  "description": "American multinational medical technology company",
+  "website": "http://www.bd.com/",
+  "isin": "US0758871091",
+  "inception": "1897-01-01",
+  "employees": null,
+  "industry": "biotechnology",
+  "headquarters": "San Jose",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Maxwell Becton"
+    },
+    {
+      "name": "Fairleigh S. Dickinson"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

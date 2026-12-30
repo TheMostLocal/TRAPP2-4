@@ -1,0 +1,26 @@
+{
+  "ticker": "CGAU",
+  "qid": "Q3742240",
+  "fetchedAt": "2026-12-30T22:53:48.574497Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001854640",
+  "name": "Centerra Gold",
+  "description": "Canadian mining company",
+  "website": "http://www.centerragold.com",
+  "isin": "CA1520061021",
+  "inception": "2004-01-01",
+  "employees": null,
+  "industry": "mining",
+  "headquarters": "Toronto",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "gold"
+    }
+  ],
+  "countries": []
+}

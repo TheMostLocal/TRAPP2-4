@@ -1,0 +1,26 @@
+{
+  "ticker": "MTRN",
+  "qid": "Q4979671",
+  "fetchedAt": "2026-12-30T23:19:11.303573Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001104657",
+  "name": "Materion",
+  "description": "engineered materials company in Mayfield Heights, United States",
+  "website": "https://materion.com/",
+  "isin": null,
+  "inception": "1931-01-01",
+  "employees": 3100,
+  "industry": null,
+  "headquarters": "Mayfield Heights",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Charles Baldwin Sawyer"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

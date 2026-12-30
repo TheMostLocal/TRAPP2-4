@@ -1,0 +1,76 @@
+{
+  "ticker": "CNC",
+  "qid": "Q5059102",
+  "fetchedAt": "2026-12-30T22:55:14.209746Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001071739",
+  "name": "Centene Corporation",
+  "description": "American multinational healthcare company",
+  "website": "https://www.centene.com/",
+  "isin": "US15135B1017",
+  "inception": "1984-01-01",
+  "employees": null,
+  "industry": "health care",
+  "headquarters": "St. Louis",
+  "executives": [
+    {
+      "name": "Sarah London",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Ken Burdick",
+      "role": "Board Member"
+    },
+    {
+      "name": "Wayne DeVeydt",
+      "role": "Board Member"
+    },
+    {
+      "name": "Orlando Ayala",
+      "role": "Board Member"
+    },
+    {
+      "name": "Bill Trubeck",
+      "role": "Board Member"
+    },
+    {
+      "name": "Frederick Eppinger",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ted Samuels",
+      "role": "Board Member"
+    },
+    {
+      "name": "Chris Coughlin",
+      "role": "Board Member"
+    },
+    {
+      "name": "Lori Robinson",
+      "role": "Board Member"
+    },
+    {
+      "name": "Dick Gephardt",
+      "role": "Board Member"
+    },
+    {
+      "name": "James Dallas",
+      "role": "Board Member"
+    },
+    {
+      "name": "Sarah London",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jessica Blume",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

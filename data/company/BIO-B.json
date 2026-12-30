@@ -1,0 +1,30 @@
+{
+  "ticker": "BIO-B",
+  "qid": "Q2904022",
+  "fetchedAt": "2026-12-30T22:50:02.131485Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000012208",
+  "name": "Bio-Rad Laboratories",
+  "description": "American life science research firm",
+  "website": "http://www.bio-rad.com/",
+  "isin": null,
+  "inception": "1952-01-01",
+  "employees": 8300,
+  "industry": "biotechnology",
+  "headquarters": "Hercules",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Alice Schwartz"
+    }
+  ],
+  "products": [
+    {
+      "name": "multi-well plate"
+    }
+  ],
+  "countries": []
+}

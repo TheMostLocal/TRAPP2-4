@@ -1,0 +1,26 @@
+{
+  "ticker": "FLO",
+  "qid": "Q5462295",
+  "fetchedAt": "2026-12-30T23:04:16.013246Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001128928",
+  "name": "Flowers Foods",
+  "description": "bakeries of the United States",
+  "website": "https://www.flowersfoods.com/",
+  "isin": "US3434981011",
+  "inception": "1919-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Thomasville",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "Wonder Bread"
+    }
+  ],
+  "countries": []
+}

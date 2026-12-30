@@ -1,0 +1,30 @@
+{
+  "ticker": "FBP",
+  "qid": "Q5452333",
+  "fetchedAt": "2026-12-30T23:03:21.796378Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001057706",
+  "name": "First BanCorp",
+  "description": "bank based in Puerto Rico",
+  "website": "https://www.1firstbank.com/",
+  "isin": null,
+  "inception": null,
+  "employees": null,
+  "industry": "bank",
+  "headquarters": "San Juan",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "transactional account"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Puerto Rico"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ticker": "DXC",
+  "qid": "Q28782856",
+  "fetchedAt": "2026-12-30T23:00:08.307911Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001688568",
+  "name": "DXC Technology",
+  "description": "company",
+  "website": "https://dxc.com/us/en",
+  "isin": "US23355L1061",
+  "inception": "2017-04-03",
+  "employees": 170500,
+  "industry": "quaternary sector of the economy",
+  "headquarters": "Tysons",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

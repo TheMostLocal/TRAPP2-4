@@ -1,0 +1,26 @@
+{
+  "ticker": "DTE",
+  "qid": "Q5206232",
+  "fetchedAt": "2026-12-30T22:59:53.850647Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000936340",
+  "name": "DTE Energy",
+  "description": "energy company based in Detroit",
+  "website": "http://www.dteenergy.com",
+  "isin": null,
+  "inception": "1995-01-01",
+  "employees": null,
+  "industry": "energy industry",
+  "headquarters": "Detroit",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Michigan"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "MEI",
+  "qid": "Q18151484",
+  "fetchedAt": "2026-12-30T23:17:12.474360Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000065270",
+  "name": "Methode Electronics",
+  "description": "business enterprise",
+  "website": "https://methode.com/",
+  "isin": "US5915202007",
+  "inception": "1946-01-01",
+  "employees": null,
+  "industry": "electronics",
+  "headquarters": "Chicago",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "electronic component"
+    }
+  ],
+  "countries": []
+}

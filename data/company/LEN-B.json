@@ -1,0 +1,22 @@
+{
+  "ticker": "LEN-B",
+  "qid": "Q16981175",
+  "fetchedAt": "2026-12-30T23:14:55.027722Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000920760",
+  "name": "Lennar Corporation",
+  "description": "American home construction and real estate company",
+  "website": "http://www.lennar.com/",
+  "isin": "US5260571048",
+  "inception": "1954-01-01",
+  "employees": null,
+  "industry": "construction",
+  "headquarters": "Miami-Dade County",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

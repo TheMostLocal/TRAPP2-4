@@ -1,0 +1,36 @@
+{
+  "ticker": "MAN",
+  "qid": "Q1472539",
+  "fetchedAt": "2026-12-30T23:16:28.113726Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000871763",
+  "name": "ManpowerGroup",
+  "description": "Career services agency",
+  "website": "https://www.manpowergroup.com/",
+  "isin": "US56418H1005",
+  "inception": "1948-01-01",
+  "employees": null,
+  "industry": "staffing industry",
+  "headquarters": "Milwaukee",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Aaron Scheinfeld"
+    },
+    {
+      "name": "Elmer Winter"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "Germany"
+    },
+    {
+      "name": "worldwide"
+    }
+  ]
+}

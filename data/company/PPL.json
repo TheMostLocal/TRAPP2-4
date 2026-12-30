@@ -1,0 +1,29 @@
+{
+  "ticker": "PPL",
+  "qid": "Q2044512",
+  "fetchedAt": "2026-12-30T23:26:08.558103Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000922224",
+  "name": "PPL",
+  "description": "American energy company",
+  "website": "http://www.pplweb.com/",
+  "isin": "US69351T1060",
+  "inception": "1920-01-01",
+  "employees": null,
+  "industry": "electricity supply company",
+  "headquarters": "Allentown",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "New Jersey"
+    },
+    {
+      "name": "Pennsylvania"
+    }
+  ]
+}

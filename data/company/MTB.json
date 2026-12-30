@@ -1,0 +1,35 @@
+{
+  "ticker": "MTB",
+  "qid": "Q3272257",
+  "fetchedAt": "2026-12-30T23:18:57.926542Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000036270",
+  "name": "M&T Bank",
+  "description": "American bank holding company",
+  "website": "https://www3.mtb.com/",
+  "isin": "US55261F1049",
+  "inception": "1856-01-01",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "Buffalo",
+  "executives": [
+    {
+      "name": "Ren\u00e9 F. Jones",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "retail banking"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

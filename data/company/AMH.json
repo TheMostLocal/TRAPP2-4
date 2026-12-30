@@ -1,0 +1,30 @@
+{
+  "ticker": "AMH",
+  "qid": "Q20979194",
+  "fetchedAt": "2026-12-30T22:44:50.488041Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001562401",
+  "name": "American Homes 4 Rent",
+  "description": "American real estate investment firm",
+  "website": "https://www.americanhomes4rent.com/",
+  "isin": null,
+  "inception": "2012-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Agoura Hills",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "B. Wayne Hughes"
+    }
+  ],
+  "products": [
+    {
+      "name": "leasehold estate"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,31 @@
+{
+  "ticker": "IT",
+  "qid": "Q174198",
+  "fetchedAt": "2026-12-30T23:11:42.478125Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000749251",
+  "name": "Gartner",
+  "description": "company",
+  "website": "https://www.gartner.com/",
+  "isin": "US3666511072",
+  "inception": "1979-01-01",
+  "employees": null,
+  "industry": "market research",
+  "headquarters": "Stamford",
+  "executives": [
+    {
+      "name": "Eugene Hall",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Gideon Gartner"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

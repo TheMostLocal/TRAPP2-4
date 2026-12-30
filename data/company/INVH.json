@@ -1,0 +1,26 @@
+{
+  "ticker": "INVH",
+  "qid": "Q85769855",
+  "fetchedAt": "2026-12-30T23:11:17.850575Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001687229",
+  "name": "Invitation Homes",
+  "description": "American home rental company",
+  "website": "http://www.invitationhomes.com/",
+  "isin": "US46187W1071",
+  "inception": null,
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "leasehold estate"
+    }
+  ],
+  "countries": []
+}

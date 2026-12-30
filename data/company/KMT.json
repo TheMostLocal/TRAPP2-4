@@ -1,0 +1,22 @@
+{
+  "ticker": "KMT",
+  "qid": "Q6389509",
+  "fetchedAt": "2026-12-30T23:13:25.462709Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000055242",
+  "name": "Kennametal",
+  "description": "American supplier of tooling and industrial materials",
+  "website": "http://www.kennametal.com",
+  "isin": "US4891701009",
+  "inception": "1938-01-01",
+  "employees": 13500,
+  "industry": null,
+  "headquarters": "Latrobe",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

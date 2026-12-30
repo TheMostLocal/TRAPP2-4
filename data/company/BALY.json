@@ -1,0 +1,22 @@
+{
+  "ticker": "BALY",
+  "qid": "Q65062134",
+  "fetchedAt": "2026-12-30T22:48:08.921691Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001747079",
+  "name": "Bally's Corporation",
+  "description": "American gaming, betting, and entertainment company",
+  "website": "https://www.ballys.com",
+  "isin": null,
+  "inception": "2004-01-01",
+  "employees": 10500,
+  "industry": "gambling industry",
+  "headquarters": "Providence",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

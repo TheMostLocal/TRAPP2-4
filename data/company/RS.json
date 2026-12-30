@@ -1,0 +1,26 @@
+{
+  "ticker": "RS",
+  "qid": "Q7311031",
+  "fetchedAt": "2026-12-30T23:29:09.064008Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000861884",
+  "name": "Reliance, Inc.",
+  "description": "steel manufacturer",
+  "website": "http://www.rsac.com/",
+  "isin": "US7595091023",
+  "inception": "1939-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Phoenix",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "aluminium"
+    }
+  ],
+  "countries": []
+}

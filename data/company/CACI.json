@@ -1,0 +1,29 @@
+{
+  "ticker": "CACI",
+  "qid": "Q1022711",
+  "fetchedAt": "2026-12-30T22:52:37.347895Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000016058",
+  "name": "CACI",
+  "description": "American professional services and information technology company",
+  "website": "http://www.caci.com/",
+  "isin": "US1271903049",
+  "inception": "1962-07-17",
+  "employees": 20000,
+  "industry": "information technology industry",
+  "headquarters": "Arlington County",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Herbert W. Karr"
+    },
+    {
+      "name": "Harry Markowitz"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,60 @@
+{
+  "ticker": "ALLE",
+  "qid": "Q16738121",
+  "fetchedAt": "2026-12-30T22:44:25.991073Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001579241",
+  "name": "Allegion",
+  "description": "Irish-American security company",
+  "website": "http://www.allegion.com//",
+  "isin": "IE00BFRT3W74",
+  "inception": "2013-12-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Dublin",
+  "executives": [
+    {
+      "name": "John H. Stone",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "John H. Stone",
+      "role": "Board Member"
+    },
+    {
+      "name": "Dev Vardhan",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kirk S. Hachigian",
+      "role": "Board Member"
+    },
+    {
+      "name": "Susan L. Main",
+      "role": "Board Member"
+    },
+    {
+      "name": "Steven C. Mizell",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ellen Rubin",
+      "role": "Board Member"
+    },
+    {
+      "name": "Lauren B. Peters",
+      "role": "Board Member"
+    },
+    {
+      "name": "Nicole Parent Haughey",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [],
+  "products": [],
+  "countries": []
+}
