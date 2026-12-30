@@ -193,6 +193,16 @@ class TheCleanUp(Book):
         self.assertIn("GONE", self.names("history"))
         self.assertFalse((self.data / "archive").exists())
 
+    def test_an_older_hand_made_copy_keeps_its_content(self):
+        """z195's habit: a retired ticker's data copied by hand to data/archive/<T>.json. The card takes that name; the copy stays."""
+        put(self.data / "archive" / "GONE.json", {"note": "kept by hand", "marks": [83]})
+        os.environ["ARCHIVE_GONE"] = "1"
+        ag = self.load("archive_gone")
+        self.assertTrue(ag.set_aside(self.root, "history", self.data / "history" / "GONE.json", "a test", log=lambda m: None))
+        self.assertTrue(ag.set_aside(self.root, "company", self.data / "company" / "GONE.json", "a test", log=lambda m: None))
+        self.assertEqual(json.loads((self.data / "archive" / "GONE.kept.json").read_text())["marks"], [83])
+        self.assertEqual(sorted(json.loads((self.data / "archive" / "GONE.json").read_text())["files"]), ["company", "history"])
+
 
 class TheWorkflows(unittest.TestCase):
     """A job may only set files aside when its commit step saves data/archive/."""

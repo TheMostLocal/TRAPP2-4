@@ -138,6 +138,12 @@ def set_aside(root, kind, path, why, now=None, log=_say):
     card = data / "archive" / f"{path.stem}.json"
     c = _read(card)
     if not isinstance(c, dict) or c.get("schema") != SCHEMA:
+        if card.exists():                                              # z195's hand-made copy of a retired ticker: it keeps its content, under another name
+            keep, n = card.with_name(f"{path.stem}.kept.json"), 1
+            while keep.exists():
+                n += 1
+                keep = card.with_name(f"{path.stem}.kept{n}.json")
+            os.replace(card, keep)
         c = {"schema": SCHEMA, "ticker": tic, "setAsideAt": now, "files": {}}
     try:
         doc = json.loads(body)
