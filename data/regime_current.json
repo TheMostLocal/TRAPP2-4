@@ -6,11 +6,11 @@
     "macro": 0.202,
     "liquidity": -0.03,
     "volatility": 0.786,
-    "valuation": -0.151,
+    "valuation": -0.149,
     "trend": -0.015,
     "breadth": -0.091,
     "commodity": -0.433,
-    "crypto": -0.519
+    "crypto": -0.518
   },
   "signal_confidences": {
     "macro": 1.0,
@@ -27,8 +27,8 @@
     "risk_on_melt_up": 0.0066,
     "inflation_shock": 0.0216,
     "recession_fear": 0.0142,
-    "risk_off": 0.1038,
-    "neutral": 0.7542
+    "risk_off": 0.1037,
+    "neutral": 0.7543
   },
   "drivers": [
     {
@@ -40,9 +40,9 @@
     },
     {
       "signal": "crypto",
-      "score": -0.519,
+      "score": -0.518,
       "confidence": 1.0,
-      "weight": 0.519,
+      "weight": 0.518,
       "direction": "bearish"
     },
     {
@@ -70,7 +70,7 @@
       "vix9d_over_vix": 0.8477
     },
     "valuation": {
-      "spy_pe": 22.39,
+      "spy_pe": 22.36,
       "earnings_yield": 0.0447,
       "real_10y": 0.0131,
       "fed_model_spread": 0.0316
@@ -94,12 +94,12 @@
       "n_components": 3
     },
     "crypto": {
-      "btc_30d_return": -0.1991,
-      "btc_pct_from_50dma": -0.1186,
-      "eth_30d_return": -0.0719,
+      "btc_30d_return": -0.1989,
+      "btc_pct_from_50dma": -0.1185,
+      "eth_30d_return": -0.0716,
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-30T15:52:10+00:00",
+  "computed_at": "2026-12-30T16:07:11+00:00",
   "inputs_complete": true
 }
