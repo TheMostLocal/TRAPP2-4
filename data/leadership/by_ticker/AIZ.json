@@ -1,6 +1,6 @@
 {
   "ticker": "AIZ",
-  "fetchedAt": "2026-12-28T20:13:42.042614Z",
+  "fetchedAt": "2026-12-30T23:29:08.865768Z",
   "people": [
     {
       "qid": "Q7287915",
@@ -99,8 +99,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Luxon%202025%20%28mid%20cropped%29.jpg",
         "occupations": [
           "political candidate",
-          "politician",
-          "chief executive officer"
+          "chief executive officer",
+          "politician"
         ],
         "education": [
           "Howick College",
