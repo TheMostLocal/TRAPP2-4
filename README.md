@@ -1,11 +1,18 @@
-# TRAPP2-4 — NYSE equities that weren't in the app
+# TRAPP2-4 - financials, real estate, and NYSE names without a sector
 
-Book repo #5 of Valuatio (TRAPP2). Same pipeline as TRAPP2-3; holds the **NYSE-listed equities that weren't in the
-app** on 2026-11-07 — common stock, ADRs, REITs, MLP / LP units, royalty trusts, BDCs and SPAC class A shares:
-**1,622 tickers** (`data/tickers.txt`). Since z230 (2026-12-18) it also holds **12 Korean small caps** (`.KS` KOSPI / `.KQ` KOSDAQ, priced and
-reported in KRW, Yahoo only) picked by Collin from the governance screen in TRAPP2-FIRM STATUS §1p. Preferreds, notes / debentures, closed-end funds, ETFs / ETNs, structured
-trusts and SPAC units / warrants / rights were split off for a TRAPP2-1-style repo (they need a different kind of
-research than a company); tickers already in another book were left where they are.
+Book repo #5 of Valuatio (TRAPP2), the same pipeline as TRAPP2-3. It started (z178, 2026-11-07) with the NYSE-listed equities
+that weren't in the app: 1,622 tickers. On 2026-12-30 it was split, so that no book holds more than 800 (z377 to z379, z409):
+**497 tickers** (`data/tickers.txt`) stay here.
+
+| Book | Sectors |
+|---|---|
+| TRAPP2-4 | Financial Services, Real Estate, listed names without a sector, 12 Korean small caps (`.KS` KOSPI / `.KQ` KOSDAQ, z230) |
+| TRAPP2-5 | Industrials, Energy, Basic Materials, Utilities |
+| TRAPP2-6 | Technology, Healthcare, Consumer Cyclical, Consumer Defensive, Communication Services |
+
+A ticker is in **one** book only. The scripts in `pipeline/` and `tests/` are the same files in all three: change them together.
+Preferreds, notes / debentures, closed-end funds, ETFs / ETNs, structured trusts and SPAC units / warrants / rights are not here
+(they need a different kind of research than a company).
 
 Symbols may be written as the exchange lists them — `BF.A`, `ABR$D` — the pipeline reads them as Yahoo's `BF-A`,
 `ABR-PD`, and each row keeps `symbolListed`.
