@@ -123,6 +123,7 @@ jobs:
 
       - name: Commit & push (nightly scope only)
         run: |
+          git config pack.usePathWalk true    # z379: a changed file is stored as its change, not whole
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # SCOPED to what this job writes (quotes, profile cache, history top-up).

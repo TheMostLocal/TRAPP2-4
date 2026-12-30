@@ -72,6 +72,7 @@ jobs:
 
       - name: Commit & push (history scope only, retry)
         run: |
+          git config pack.usePathWalk true    # z379: a changed file is stored as its change, not whole
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Stage history files + the manifest INCLUDING deletions (orphan prune).

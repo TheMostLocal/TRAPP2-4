@@ -66,6 +66,7 @@ jobs:
         # (git can't auto-merge it). Strategy: commit, then on push failure pull
         # with "ours" winning conflicts, and retry.
         run: |
+          git config pack.usePathWalk true    # z379: a changed file is stored as its change, not whole
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data/leadership/
