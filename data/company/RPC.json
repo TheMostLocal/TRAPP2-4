@@ -1,0 +1,13 @@
+{
+  "ticker": "RPC",
+  "fetchedAt": "2026-12-30T23:29:00.931005Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139354450",
+    "name": "Rpcg",
+    "how": "listing",
+    "why": "another name ('Rpcg' for 'Ridgepost Capital, Inc')"
+  }
+}

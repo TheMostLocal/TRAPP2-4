@@ -1,0 +1,22 @@
+{
+  "ticker": "HOMB",
+  "qid": "Q28402394",
+  "fetchedAt": "2026-12-30T23:09:19.029927Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001331520",
+  "name": "Home BancShares",
+  "description": "bank holding company",
+  "website": "https://www.homebancshares.com/",
+  "isin": "US4368932004",
+  "inception": "1999-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Conway",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

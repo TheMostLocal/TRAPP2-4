@@ -1,0 +1,13 @@
+{
+  "ticker": "JAN",
+  "fetchedAt": "2026-12-30T23:12:03.636402Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q109627026",
+    "name": "JANISON EDUCATION GROUP LIMITED",
+    "how": "listing",
+    "why": "a company of australia; the listing's is united states"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "CIA",
+  "fetchedAt": "2026-12-30T22:54:05.384924Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q109625715",
+    "name": "CHAMPION IRON LIMITED",
+    "how": "listing",
+    "why": "a company of australia; the listing's is united states"
+  }
+}

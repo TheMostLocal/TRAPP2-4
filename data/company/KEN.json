@@ -1,0 +1,26 @@
+{
+  "ticker": "KEN",
+  "qid": "Q19605389",
+  "fetchedAt": "2026-12-30T23:12:57.526614Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001611005",
+  "name": "Kenon Holdings Ltd",
+  "description": "Public corporation owned by Idan Ofer",
+  "website": "http://www.kenon-holdings.com/",
+  "isin": "SG9999012629",
+  "inception": "2015-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Singapore",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Idan Ofer"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

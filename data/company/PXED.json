@@ -1,0 +1,13 @@
+{
+  "ticker": "PXED",
+  "fetchedAt": "2026-12-30T23:27:07.194434Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q1889100",
+    "name": "University of Phoenix",
+    "how": "listing",
+    "why": "another name ('University of Phoenix' for 'Phoenix Education Partners, Inc.')"
+  }
+}

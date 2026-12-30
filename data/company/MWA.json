@@ -1,0 +1,22 @@
+{
+  "ticker": "MWA",
+  "qid": "Q16982326",
+  "fetchedAt": "2026-12-30T23:19:31.139356Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001350593",
+  "name": "Mueller Water Products",
+  "description": "American water product manufacturer",
+  "website": "http://www.muellerwaterproducts.com",
+  "isin": "US6247581084",
+  "inception": "2005-01-01",
+  "employees": 4200,
+  "industry": null,
+  "headquarters": "Atlanta",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

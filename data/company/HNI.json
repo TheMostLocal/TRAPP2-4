@@ -1,0 +1,29 @@
+{
+  "ticker": "HNI",
+  "qid": "Q5635303",
+  "fetchedAt": "2026-12-30T23:09:14.935361Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000048287",
+  "name": "HNI Corporation",
+  "description": "American office furniture manufacturer",
+  "website": "http://www.hnicorp.com/",
+  "isin": null,
+  "inception": "1944-01-01",
+  "employees": null,
+  "industry": "furniture industry",
+  "headquarters": "Muscatine",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "office furniture"
+    },
+    {
+      "name": "hearth"
+    }
+  ],
+  "countries": []
+}

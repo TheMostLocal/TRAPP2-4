@@ -1,0 +1,26 @@
+{
+  "ticker": "BAK",
+  "qid": "Q899395",
+  "fetchedAt": "2026-12-30T22:48:04.695913Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001071438",
+  "name": "Braskem",
+  "description": "company",
+  "website": "http://www.braskem.com.br/",
+  "isin": "BRBRKMACNPA4",
+  "inception": "2002-01-01",
+  "employees": 8126,
+  "industry": "petroleum industry",
+  "headquarters": "Cama\u00e7ari",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "polyethylene"
+    }
+  ],
+  "countries": []
+}

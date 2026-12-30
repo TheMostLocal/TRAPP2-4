@@ -1,0 +1,26 @@
+{
+  "ticker": "QSR",
+  "qid": "Q18619470",
+  "fetchedAt": "2026-12-30T23:27:18.154972Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001618756",
+  "name": "Restaurant Brands International",
+  "description": "Canadian\u2013American multinational fast food holding corporation",
+  "website": "http://www.rbi.com",
+  "isin": "CA76131D1033",
+  "inception": "2014-12-15",
+  "employees": null,
+  "industry": "food service",
+  "headquarters": "Oakville",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "fast food"
+    }
+  ],
+  "countries": []
+}

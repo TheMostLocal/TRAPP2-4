@@ -1,0 +1,13 @@
+{
+  "ticker": "LION",
+  "fetchedAt": "2026-12-30T23:15:08.781202Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q16250432",
+    "name": "Fidelity Southern Corporation",
+    "how": "listing",
+    "why": "another name ('Fidelity Southern Corporation' for 'Lionsgate Studios Corp.')"
+  }
+}

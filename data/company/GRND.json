@@ -1,0 +1,26 @@
+{
+  "ticker": "GRND",
+  "qid": "Q142174187",
+  "fetchedAt": "2026-12-30T23:07:27.120262Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001820144",
+  "name": "Grindr Inc.",
+  "description": "American publicly traded company",
+  "website": "https://www.grindr.com",
+  "isin": "US39854F1012",
+  "inception": "2009-01-01",
+  "employees": null,
+  "industry": "Internet dating industry",
+  "headquarters": "West Hollywood",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "Grindr"
+    }
+  ],
+  "countries": []
+}

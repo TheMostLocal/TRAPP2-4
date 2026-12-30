@@ -1,0 +1,26 @@
+{
+  "ticker": "RCL",
+  "qid": "Q427881",
+  "fetchedAt": "2026-12-30T23:27:46.149192Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000884887",
+  "name": "Royal Caribbean Group",
+  "description": "cruise holding company",
+  "website": "https://www.royalcaribbeangroup.com/",
+  "isin": "LR0008862868",
+  "inception": "1997-01-01",
+  "employees": 107,
+  "industry": "cruise line",
+  "headquarters": "Miami",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Arne Wilhelmsen"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

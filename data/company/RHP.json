@@ -1,0 +1,26 @@
+{
+  "ticker": "RHP",
+  "qid": "Q7385192",
+  "fetchedAt": "2026-12-30T23:28:26.592780Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001040829",
+  "name": "Ryman Hospitality Properties",
+  "description": "American hotel, resort, entertainment, and media company",
+  "website": "https://www.rymanhp.com",
+  "isin": "US78377T1079",
+  "inception": "1925-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Nashville",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Edward Gaylord"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

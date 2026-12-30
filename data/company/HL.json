@@ -1,0 +1,26 @@
+{
+  "ticker": "HL",
+  "qid": "Q5696498",
+  "fetchedAt": "2026-12-30T23:08:54.167160Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000719413",
+  "name": "Hecla Mining",
+  "description": "Idaho based mining company",
+  "website": "https://www.hecla.com/",
+  "isin": "US4227041062",
+  "inception": null,
+  "employees": null,
+  "industry": "mining",
+  "headquarters": "Coeur d'Alene",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "silver"
+    }
+  ],
+  "countries": []
+}

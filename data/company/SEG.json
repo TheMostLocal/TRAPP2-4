@@ -1,0 +1,13 @@
+{
+  "ticker": "SEG",
+  "fetchedAt": "2026-12-30T23:30:44.224018Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q10874830",
+    "name": "Concord New Energy",
+    "how": "listing",
+    "why": "another name ('Concord New Energy' for 'Seaport Entertainment Group Inc.')"
+  }
+}

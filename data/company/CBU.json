@@ -1,0 +1,13 @@
+{
+  "ticker": "CBU",
+  "fetchedAt": "2026-12-30T22:53:13.526858Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q5154635",
+    "name": "Community Bank, N.A.",
+    "how": "listing",
+    "why": "another name ('Community Bank, N.A.' for 'Community Financial System, Inc.')"
+  }
+}

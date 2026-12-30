@@ -1,0 +1,26 @@
+{
+  "ticker": "OGS",
+  "qid": "Q16983192",
+  "fetchedAt": "2026-12-30T23:22:48.383540Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001587732",
+  "name": "ONE Gas",
+  "description": "American publicly traded natural gas utility",
+  "website": "http://www.onegas.com/",
+  "isin": null,
+  "inception": "2014-01-01",
+  "employees": null,
+  "industry": "public utility",
+  "headquarters": "Tulsa",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "natural gas"
+    }
+  ],
+  "countries": []
+}

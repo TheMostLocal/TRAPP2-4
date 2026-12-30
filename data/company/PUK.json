@@ -1,0 +1,35 @@
+{
+  "ticker": "PUK",
+  "qid": "Q1374135",
+  "fetchedAt": "2026-12-30T23:26:57.676208Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001116578",
+  "name": "Prudential plc",
+  "description": "British multinational life insurance and financial services company",
+  "website": "https://www.prudentialplc.com/en",
+  "isin": "GB0007099541",
+  "inception": "1848-05-30",
+  "employees": 22308,
+  "industry": "insurance",
+  "headquarters": "London",
+  "executives": [
+    {
+      "name": "Mike Wells",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Shriti Vadera, Baroness Vadera",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "life insurance"
+    }
+  ],
+  "countries": []
+}

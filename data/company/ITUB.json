@@ -1,0 +1,39 @@
+{
+  "ticker": "ITUB",
+  "qid": "Q1424293",
+  "fetchedAt": "2026-12-30T23:11:48.569002Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001132597",
+  "name": "Ita\u00fa Unibanco",
+  "description": "Brazilian banking institution",
+  "website": "https://www.itau.com.br",
+  "isin": "BRITUBACNPR1",
+  "inception": "2008-01-01",
+  "employees": 96219,
+  "industry": "financial services",
+  "headquarters": "S\u00e3o Paulo",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "investment bank"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Paraguay"
+    },
+    {
+      "name": "Argentina"
+    },
+    {
+      "name": "Brazil"
+    },
+    {
+      "name": "Uruguay"
+    }
+  ]
+}

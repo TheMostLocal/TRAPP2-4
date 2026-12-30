@@ -1,0 +1,26 @@
+{
+  "ticker": "AVY",
+  "qid": "Q790650",
+  "fetchedAt": "2026-12-30T22:47:41.350132Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000008818",
+  "name": "Avery Dennison",
+  "description": "global manufacturer and distributor of pressure-sensitive adhesive materials",
+  "website": "http://www.avery.com/",
+  "isin": "US0536111091",
+  "inception": "1935-01-01",
+  "employees": 36000,
+  "industry": "product packaging industry",
+  "headquarters": "Glendale",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "R. Stanton Avery"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

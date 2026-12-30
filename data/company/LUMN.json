@@ -1,0 +1,35 @@
+{
+  "ticker": "LUMN",
+  "qid": "Q5063092",
+  "fetchedAt": "2026-12-30T23:15:51.308105Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000018926",
+  "name": "Lumen Technologies",
+  "description": "technology company",
+  "website": "https://www.lumen.com",
+  "isin": "US1567001060",
+  "inception": "1930-01-01",
+  "employees": null,
+  "industry": "technology company",
+  "headquarters": "Monroe",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "worldwide"
+    },
+    {
+      "name": "metropolitan France"
+    },
+    {
+      "name": "Switzerland"
+    },
+    {
+      "name": "Spain"
+    }
+  ]
+}

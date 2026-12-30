@@ -1,0 +1,30 @@
+{
+  "ticker": "OOMA",
+  "qid": "Q7095328",
+  "fetchedAt": "2026-12-30T23:23:19.960064Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001327688",
+  "name": "Ooma",
+  "description": "consumer telecommunications company",
+  "website": "http://www.ooma.com/",
+  "isin": null,
+  "inception": "2004-01-01",
+  "employees": null,
+  "industry": "telecommunications",
+  "headquarters": "Palo Alto",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Andrew Frame"
+    }
+  ],
+  "products": [
+    {
+      "name": "Voice over IP"
+    }
+  ],
+  "countries": []
+}

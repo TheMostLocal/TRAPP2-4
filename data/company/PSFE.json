@@ -1,0 +1,26 @@
+{
+  "ticker": "PSFE",
+  "qid": "Q1977666",
+  "fetchedAt": "2026-12-30T23:26:43.886718Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001833835",
+  "name": "Paysafe Group",
+  "description": "online payments company",
+  "website": "https://www.paysafe.com",
+  "isin": "GB0034264548",
+  "inception": "1996-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "United Kingdom",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "Paysafecard"
+    }
+  ],
+  "countries": []
+}

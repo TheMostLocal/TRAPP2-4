@@ -1,0 +1,37 @@
+{
+  "ticker": "BOH",
+  "qid": "Q4856124",
+  "fetchedAt": "2026-12-30T22:51:06.693098Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000046195",
+  "name": "Bank of Hawaii",
+  "description": "regional commercial bank headquartered in Honolulu, Hawaii",
+  "website": "https://www.boh.com/",
+  "isin": null,
+  "inception": "1897-12-17",
+  "employees": null,
+  "industry": "finance",
+  "headquarters": "Honolulu",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Peter Cushman Jones"
+    },
+    {
+      "name": "Charles Montague Cooke"
+    }
+  ],
+  "products": [
+    {
+      "name": "bank"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

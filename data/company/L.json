@@ -1,0 +1,26 @@
+{
+  "ticker": "L",
+  "qid": "Q826526",
+  "fetchedAt": "2026-12-30T23:14:25.699828Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000060086",
+  "name": "Loews Corporation",
+  "description": "American conglomerate",
+  "website": "http://www.loews.com",
+  "isin": "US5404241086",
+  "inception": "1946-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "insurance"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "CWH",
+  "qid": "Q5028383",
+  "fetchedAt": "2026-12-30T22:57:45.966623Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001669779",
+  "name": "Camping World",
+  "description": "RV dealership, RV service, & RV parts & camping supplies",
+  "website": "http://www.campingworld.com/",
+  "isin": "US13462K1097",
+  "inception": "1966-01-01",
+  "employees": 7221,
+  "industry": "retail",
+  "headquarters": "Lincolnshire",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

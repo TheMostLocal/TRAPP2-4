@@ -1,0 +1,35 @@
+{
+  "ticker": "OPTU",
+  "qid": "Q644289",
+  "fetchedAt": "2026-12-30T23:23:29.256312Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001702780",
+  "name": "Optimum Communications",
+  "description": "American telecommunications and media company; spin-off of Altice Europe",
+  "website": "https://www.alticeusa.com/",
+  "isin": "US02156K1034",
+  "inception": "1973-01-01",
+  "employees": 13656,
+  "industry": "telecommunications industry",
+  "headquarters": "Bethpage",
+  "executives": [
+    {
+      "name": "Dexter Goei",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Charles Dolan"
+    }
+  ],
+  "products": [
+    {
+      "name": "cable television"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,34 @@
+{
+  "ticker": "BBD",
+  "qid": "Q806181",
+  "fetchedAt": "2026-12-30T22:48:31.079899Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001160330",
+  "name": "Bradesco",
+  "description": "Brazilian banking institution",
+  "website": "https://banco.bradesco/",
+  "isin": "BRBBDCACNPR8",
+  "inception": "1943-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Amador Aguiar"
+    }
+  ],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Brazil"
+    }
+  ]
+}

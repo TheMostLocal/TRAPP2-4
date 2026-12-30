@@ -1,0 +1,26 @@
+{
+  "ticker": "BXP",
+  "qid": "Q4844439",
+  "fetchedAt": "2026-12-30T22:52:29.278496Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001037540",
+  "name": "Boston Properties",
+  "description": "real estate company",
+  "website": "https://www.bxp.com/",
+  "isin": "US1011211018",
+  "inception": "1970-01-01",
+  "employees": null,
+  "industry": "real estate industry",
+  "headquarters": "Boston",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Mortimer Zuckerman"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

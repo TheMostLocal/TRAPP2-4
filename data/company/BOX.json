@@ -1,0 +1,26 @@
+{
+  "ticker": "BOX",
+  "qid": "Q4951483",
+  "fetchedAt": "2026-12-30T22:51:20.694250Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001372612",
+  "name": "Box",
+  "description": "American public company",
+  "website": "http://www.box.com",
+  "isin": "US10316T1043",
+  "inception": "2009-05-01",
+  "employees": null,
+  "industry": "file-hosting service",
+  "headquarters": "Redwood City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Aaron Levie"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

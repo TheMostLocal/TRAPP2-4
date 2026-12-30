@@ -1,0 +1,13 @@
+{
+  "ticker": "AMTD",
+  "fetchedAt": "2026-12-30T22:45:12.117374Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q7669886",
+    "name": "TD Ameritrade",
+    "how": "listing",
+    "why": "a company of united states; the listing's is france"
+  }
+}

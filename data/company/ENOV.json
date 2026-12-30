@@ -1,0 +1,13 @@
+{
+  "ticker": "ENOV",
+  "fetchedAt": "2026-12-30T23:02:04.712761Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q2579502",
+    "name": "Colfax Corporation",
+    "how": "listing",
+    "why": "another name ('Colfax Corporation' for 'Enovis Corporation')"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "ticker": "HOG",
+  "qid": "Q192814",
+  "fetchedAt": "2026-12-30T23:09:17.083238Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000793952",
+  "name": "Harley-Davidson",
+  "description": "American motorcycle manufacturer",
+  "website": "https://www.harley-davidson.com/",
+  "isin": "US4128221086",
+  "inception": "1903-01-01",
+  "employees": null,
+  "industry": "automotive industry",
+  "headquarters": "Milwaukee",
+  "executives": [
+    {
+      "name": "Jochen Zeitz",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Arthur Davidson"
+    },
+    {
+      "name": "William S. Harley"
+    }
+  ],
+  "products": [
+    {
+      "name": "motorcycle"
+    },
+    {
+      "name": "clothing"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ticker": "MTD",
+  "qid": "Q680186",
+  "fetchedAt": "2026-12-30T23:18:59.847136Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001037646",
+  "name": "Mettler Toledo",
+  "description": "public company",
+  "website": "http://www.mt.com",
+  "isin": "US5926881054",
+  "inception": "1991-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Tiel",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "weighing scale"
+    },
+    {
+      "name": "scientific instrument"
+    }
+  ],
+  "countries": []
+}

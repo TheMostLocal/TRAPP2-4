@@ -1,0 +1,47 @@
+{
+  "ticker": "FNB",
+  "qid": "Q5426765",
+  "fetchedAt": "2026-12-30T23:04:35.811975Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000037808",
+  "name": "FNB Corporation",
+  "description": "financial services corporation serving the US states of Ohio, Pennsylvania, Maryland, West Virginia, North Carolina, South Carolina and Virginia",
+  "website": "https://www.fnb-online.com/",
+  "isin": null,
+  "inception": "1864-02-04",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Alamogordo",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "District of Columbia"
+    },
+    {
+      "name": "South Carolina"
+    },
+    {
+      "name": "North Carolina"
+    },
+    {
+      "name": "Pennsylvania"
+    },
+    {
+      "name": "Ohio"
+    },
+    {
+      "name": "Maryland"
+    },
+    {
+      "name": "West Virginia"
+    },
+    {
+      "name": "Virginia"
+    }
+  ]
+}

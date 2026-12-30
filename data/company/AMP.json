@@ -1,0 +1,35 @@
+{
+  "ticker": "AMP",
+  "qid": "Q2843129",
+  "fetchedAt": "2026-12-30T22:44:55.278351Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000820027",
+  "name": "Ameriprise Financial",
+  "description": "financial services company",
+  "website": "http://www.ameriprise.com",
+  "isin": "US03076C1062",
+  "inception": "1894-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Minneapolis",
+  "executives": [
+    {
+      "name": "James Cracchiolo",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "investment"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

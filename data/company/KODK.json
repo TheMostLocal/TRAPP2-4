@@ -1,0 +1,41 @@
+{
+  "ticker": "KODK",
+  "qid": "Q486269",
+  "fetchedAt": "2026-12-30T23:13:42.226929Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000031235",
+  "name": "Kodak",
+  "description": "American company",
+  "website": "https://www.kodak.com/",
+  "isin": "US2774614067",
+  "inception": "1880-01-01",
+  "employees": 97222,
+  "industry": "photo industry",
+  "headquarters": "Rochester",
+  "executives": [
+    {
+      "name": "Jeff Clarke",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Henry A. Clark"
+    },
+    {
+      "name": "George Eastman"
+    },
+    {
+      "name": "Henry A. Strong"
+    }
+  ],
+  "products": [
+    {
+      "name": "products manufactured by Kodak"
+    }
+  ],
+  "countries": []
+}

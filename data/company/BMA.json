@@ -1,0 +1,30 @@
+{
+  "ticker": "BMA",
+  "qid": "Q2335199",
+  "fetchedAt": "2026-12-30T22:50:39.289404Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001347426",
+  "name": "Macro Bank",
+  "description": "Argentine private banking company",
+  "website": "https://www.macro.com.ar/home-page",
+  "isin": "US05961W1053",
+  "inception": "1978-01-01",
+  "employees": 7268,
+  "industry": "financial services",
+  "headquarters": "Buenos Aires",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "retail banking"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Argentina"
+    }
+  ]
+}

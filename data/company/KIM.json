@@ -1,0 +1,30 @@
+{
+  "ticker": "KIM",
+  "qid": "Q6410043",
+  "fetchedAt": "2026-12-30T23:13:14.437878Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000879101",
+  "name": "Kimco Realty",
+  "description": "American real estate investment trust",
+  "website": "https://www.kimcorealty.com/",
+  "isin": "US49446R1095",
+  "inception": "1958-01-01",
+  "employees": 545,
+  "industry": "real estate investment trust",
+  "headquarters": "New Hyde Park",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Martin Kimmel"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "MFG",
+  "qid": "Q166621",
+  "fetchedAt": "2026-12-30T23:17:19.787690Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001335730",
+  "name": "Mizuho Financial Group",
+  "description": "Japanese holding company",
+  "website": "http://www.mizuho-fg.co.jp/",
+  "isin": "JP3885780001",
+  "inception": "1999-01-01",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "Otemachi Tower",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "credit card"
+    }
+  ],
+  "countries": []
+}

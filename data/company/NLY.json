@@ -1,0 +1,22 @@
+{
+  "ticker": "NLY",
+  "qid": "Q16828730",
+  "fetchedAt": "2026-12-30T23:20:35.134912Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001043219",
+  "name": "Annaly Capital Management",
+  "description": "American real estate investment firm",
+  "website": "https://www.annaly.com/",
+  "isin": "US0357108390",
+  "inception": "1997-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

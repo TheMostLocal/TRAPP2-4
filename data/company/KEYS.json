@@ -1,0 +1,26 @@
+{
+  "ticker": "KEYS",
+  "qid": "Q17551096",
+  "fetchedAt": "2026-12-30T23:13:05.681172Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001601046",
+  "name": "Keysight Technologies",
+  "description": "Test equipment manufacturer",
+  "website": "http://www.keysight.com/",
+  "isin": "US49338L1035",
+  "inception": "2014-01-01",
+  "employees": 9500,
+  "industry": null,
+  "headquarters": "Santa Rosa",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Bill Hewlett"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

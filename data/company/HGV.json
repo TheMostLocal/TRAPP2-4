@@ -1,0 +1,30 @@
+{
+  "ticker": "HGV",
+  "qid": "Q13636126",
+  "fetchedAt": "2026-12-30T23:08:40.607424Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001674168",
+  "name": "Hilton Grand Vacations",
+  "description": "American vacation ownership company",
+  "website": "https://www.hiltongrandvacations.com/",
+  "isin": "US43283X1054",
+  "inception": null,
+  "employees": null,
+  "industry": "timeshare",
+  "headquarters": "Orlando",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Hilton Worldwide"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

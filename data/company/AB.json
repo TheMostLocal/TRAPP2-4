@@ -1,23 +1,30 @@
 {
   "ticker": "AB",
-  "qid": "Q169889",
-  "fetchedAt": "2026-12-01T23:06:07.088676Z",
+  "qid": "Q4732268",
+  "fetchedAt": "2026-12-30T22:42:52.071767Z",
   "source": "wikidata",
-  "name": "American Broadcasting Company",
-  "description": "American broadcast television network owned by The Walt Disney Company",
-  "website": "https://abc.com",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000825313",
+  "name": "AllianceBernstein",
+  "description": "American asset management firm",
+  "website": "https://www.alliancebernstein.com/",
   "isin": null,
-  "inception": "1943-05-15",
+  "inception": "1967-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "New York City",
+  "industry": "asset management",
+  "headquarters": "Nashville",
   "executives": [],
   "board": [],
   "founders": [
     {
-      "name": "Edward John Noble"
+      "name": "Zalman Bernstein"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "name": "asset management"
+    }
+  ],
   "countries": []
 }

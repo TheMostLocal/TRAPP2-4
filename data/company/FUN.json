@@ -1,0 +1,35 @@
+{
+  "ticker": "FUN",
+  "qid": "Q127324768",
+  "fetchedAt": "2026-12-30T23:05:16.094329Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001999001",
+  "name": "Six Flags",
+  "description": "American amusement park company, formed by the merger of Cedar Fair and Six Flags",
+  "website": "https://www.sixflags.com/",
+  "isin": "US83001C1080",
+  "inception": "2024-07-01",
+  "employees": 95255,
+  "industry": "entertainment industry",
+  "headquarters": "Charlotte",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Saudi Arabia"
+    },
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

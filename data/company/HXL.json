@@ -1,0 +1,26 @@
+{
+  "ticker": "HXL",
+  "qid": "Q5748967",
+  "fetchedAt": "2026-12-30T23:10:12.759812Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000717605",
+  "name": "Hexcel",
+  "description": "American materials company",
+  "website": null,
+  "isin": "US4282911084",
+  "inception": null,
+  "employees": null,
+  "industry": null,
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "composite material"
+    }
+  ],
+  "countries": []
+}

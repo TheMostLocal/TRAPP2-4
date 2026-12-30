@@ -1,0 +1,30 @@
+{
+  "ticker": "RF",
+  "qid": "Q917131",
+  "fetchedAt": "2026-12-30T23:28:13.895535Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001281761",
+  "name": "Regions Financial Corporation",
+  "description": "American bank holding company",
+  "website": "https://www.regions.com/",
+  "isin": "US7591EP1005",
+  "inception": "1971-07-13",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Birmingham",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "finance"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

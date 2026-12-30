@@ -1,0 +1,13 @@
+{
+  "ticker": "BN",
+  "fetchedAt": "2026-12-30T22:50:48.842255Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q329426",
+    "name": "Danone",
+    "how": "listing",
+    "why": "a company of france; the listing's is canada"
+  }
+}

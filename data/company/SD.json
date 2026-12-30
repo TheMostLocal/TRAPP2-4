@@ -1,0 +1,35 @@
+{
+  "ticker": "SD",
+  "qid": "Q7415751",
+  "fetchedAt": "2026-12-30T23:30:36.907473Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001349436",
+  "name": "SandRidge Energy",
+  "description": "oil and natural gas exploration company headquartered in Oklahoma City, Oklahoma",
+  "website": "http://www.sandridgeenergy.com/",
+  "isin": "US80007P8692",
+  "inception": "2006-01-01",
+  "employees": null,
+  "industry": "petroleum industry",
+  "headquarters": "Oklahoma City",
+  "executives": [
+    {
+      "name": "Tom L. Ward",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Tom L. Ward"
+    }
+  ],
+  "products": [
+    {
+      "name": "petroleum"
+    }
+  ],
+  "countries": []
+}

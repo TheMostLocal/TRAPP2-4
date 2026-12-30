@@ -1,0 +1,33 @@
+{
+  "ticker": "CWK",
+  "qid": "Q1146061",
+  "fetchedAt": "2026-12-30T22:57:47.977222Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001628369",
+  "name": "Cushman & Wakefield",
+  "description": "American commercial real estate and property management services firm",
+  "website": "https://www.cushmanwakefield.com/",
+  "isin": "GB00BFZ4N465",
+  "inception": "1917-01-01",
+  "employees": 15000,
+  "industry": "real estate industry",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Bernard Wakefield"
+    },
+    {
+      "name": "J. Clydesdale Cushman"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

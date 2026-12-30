@@ -1,0 +1,22 @@
+{
+  "ticker": "BRO",
+  "qid": "Q4976010",
+  "fetchedAt": "2026-12-30T22:51:31.671870Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000079282",
+  "name": "Brown & Brown",
+  "description": "American insurance company",
+  "website": "https://www.bbinsurance.com/",
+  "isin": "US1152361010",
+  "inception": "1939-01-01",
+  "employees": null,
+  "industry": "general insurance",
+  "headquarters": "Daytona Beach",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

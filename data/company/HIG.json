@@ -1,0 +1,31 @@
+{
+  "ticker": "HIG",
+  "qid": "Q444110",
+  "fetchedAt": "2026-12-30T23:08:44.789560Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000874766",
+  "name": "Q444110",
+  "description": "investment and insurance company",
+  "website": "https://www.thehartford.com/",
+  "isin": "US4165151048",
+  "inception": "1810-01-01",
+  "employees": 19200,
+  "industry": "insurance",
+  "headquarters": "Hartford",
+  "executives": [
+    {
+      "name": "Christopher Swift",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

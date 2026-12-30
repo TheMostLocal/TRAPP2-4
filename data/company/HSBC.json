@@ -1,0 +1,39 @@
+{
+  "ticker": "HSBC",
+  "qid": "Q190464",
+  "fetchedAt": "2026-12-30T23:09:34.570410Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001089113",
+  "name": "HSBC",
+  "description": "British multinational bank",
+  "website": "https://hsbc.com/",
+  "isin": "GB0005405286",
+  "inception": "1865-01-01",
+  "employees": 219697,
+  "industry": "financial services",
+  "headquarters": "8 Canada Square",
+  "executives": [
+    {
+      "name": "Georges Elhedery",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Mark Tucker",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Thomas Sutherland"
+    }
+  ],
+  "products": [
+    {
+      "name": "commercial bank"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "SBSW",
+  "qid": "Q21639712",
+  "fetchedAt": "2026-12-30T23:30:25.891353Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001786909",
+  "name": "Sibanye-Stillwater",
+  "description": "the largest individual producer of gold from South Africa",
+  "website": "https://www.sibanyestillwater.com",
+  "isin": "ZAE000173951",
+  "inception": "2012-01-01",
+  "employees": null,
+  "industry": "mining",
+  "headquarters": "Johannesburg",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "Platinum sponge"
+    }
+  ],
+  "countries": []
+}

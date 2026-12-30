@@ -1,0 +1,30 @@
+{
+  "ticker": "ATO",
+  "qid": "Q4817084",
+  "fetchedAt": "2026-12-30T22:47:06.407618Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000731802",
+  "name": "Atmos Energy",
+  "description": "American energy company",
+  "website": "http://www.atmosenergy.com",
+  "isin": "US0495601058",
+  "inception": "1983-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Dallas",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "natural gas"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

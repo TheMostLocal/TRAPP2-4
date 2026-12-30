@@ -1,0 +1,30 @@
+{
+  "ticker": "ASB",
+  "qid": "Q4809155",
+  "fetchedAt": "2026-12-30T22:46:37.897505Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000007789",
+  "name": "Associated Banc-Corp",
+  "description": "American regional banker",
+  "website": "https://www.associatedbank.com/",
+  "isin": null,
+  "inception": "1861-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Green Bay",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "retail banking"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

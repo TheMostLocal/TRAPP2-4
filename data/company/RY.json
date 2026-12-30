@@ -1,0 +1,31 @@
+{
+  "ticker": "RY",
+  "qid": "Q735261",
+  "fetchedAt": "2026-12-30T23:29:29.334697Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001000275",
+  "name": "Royal Bank of Canada",
+  "description": "financial institution in Canada",
+  "website": "https://rbc.com",
+  "isin": "CA7800871021",
+  "inception": "1864-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Toronto",
+  "executives": [
+    {
+      "name": "Gordon Nixon",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Canada"
+    }
+  ]
+}

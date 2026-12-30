@@ -1,0 +1,39 @@
+{
+  "ticker": "CBRE",
+  "qid": "Q1023013",
+  "fetchedAt": "2026-12-30T22:53:09.586055Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001138118",
+  "name": "CBRE Group",
+  "description": "company",
+  "website": "https://www.cbre.com",
+  "isin": "US12504L1098",
+  "inception": "1906-01-01",
+  "employees": null,
+  "industry": "real estate industry",
+  "headquarters": "Dallas",
+  "executives": [
+    {
+      "name": "Robert E. Sulentic",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Darcy Stacom",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "commercial property"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

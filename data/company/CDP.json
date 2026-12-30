@@ -1,0 +1,26 @@
+{
+  "ticker": "CDP",
+  "qid": "Q5172422",
+  "fetchedAt": "2026-12-30T22:53:33.559961Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000860546",
+  "name": "Corporate Office Properties Trust",
+  "description": "organization",
+  "website": "http://copt.com",
+  "isin": null,
+  "inception": null,
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Columbia",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "office"
+    }
+  ],
+  "countries": []
+}

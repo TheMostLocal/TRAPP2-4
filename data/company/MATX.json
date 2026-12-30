@@ -1,0 +1,22 @@
+{
+  "ticker": "MATX",
+  "qid": "Q6787989",
+  "fetchedAt": "2026-12-30T23:16:39.771017Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000003453",
+  "name": "Matson, Inc.",
+  "description": "shipping company",
+  "website": "http://www.matson.com",
+  "isin": "US57686G1058",
+  "inception": "1882-01-01",
+  "employees": null,
+  "industry": "shipping line",
+  "headquarters": "Honolulu",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

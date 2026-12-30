@@ -1,0 +1,22 @@
+{
+  "ticker": "FBIN",
+  "qid": "Q5472859",
+  "fetchedAt": "2026-12-30T23:03:17.047970Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001519751",
+  "name": "Fortune Brands Home & Security",
+  "description": "American industrial company",
+  "website": "http://www.fbhs.com/",
+  "isin": "US34964C1062",
+  "inception": "2011-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Deerfield",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

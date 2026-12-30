@@ -1,0 +1,31 @@
+{
+  "ticker": "OPFI",
+  "qid": "Q130281150",
+  "fetchedAt": "2026-12-30T23:23:24.555725Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001818502",
+  "name": "OppFi Inc.",
+  "description": "fintech Company",
+  "website": "https://www.oppfi.com/",
+  "isin": null,
+  "inception": "2012-01-01",
+  "employees": null,
+  "industry": "fintech",
+  "headquarters": "Chicago",
+  "executives": [
+    {
+      "name": "Todd Schwartz",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Todd Schwartz"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

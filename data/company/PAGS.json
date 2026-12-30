@@ -1,0 +1,13 @@
+{
+  "ticker": "PAGS",
+  "fetchedAt": "2026-12-30T23:24:22.475470Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q7124128",
+    "name": "PagBank",
+    "how": "listing",
+    "why": "another name ('PagBank' for 'PagSeguro Digital Ltd.')"
+  }
+}
