@@ -1,0 +1,29 @@
+{
+  "ticker": "IOT",
+  "qid": "Q79543668",
+  "fetchedAt": "2026-12-30T23:11:24.375474Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001642896",
+  "name": "Samsara",
+  "description": "IT company",
+  "website": "http://samsara.com/",
+  "isin": "US79589L1061",
+  "inception": "2015-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "London",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "John Bicket"
+    },
+    {
+      "name": "Sanjit Biswas"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

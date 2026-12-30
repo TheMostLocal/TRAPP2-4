@@ -1,0 +1,13 @@
+{
+  "ticker": "INN",
+  "fetchedAt": "2026-12-30T23:11:08.425085Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q141253105",
+    "name": "Agriculture Printing and Packaging Joint Stock Company",
+    "how": "listing",
+    "why": "a company of vietnam; the listing's is united states"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "EE",
+  "fetchedAt": "2026-12-30T23:00:47.873740Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q5351770",
+    "name": "El Paso Electric",
+    "how": "listing",
+    "why": "another name ('El Paso Electric' for 'Excelerate Energy, Inc.')"
+  }
+}

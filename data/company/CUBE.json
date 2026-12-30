@@ -1,0 +1,30 @@
+{
+  "ticker": "CUBE",
+  "qid": "Q5192200",
+  "fetchedAt": "2026-12-30T22:57:19.094665Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001298675",
+  "name": "CubeSmart",
+  "description": "American storage rental company",
+  "website": "https://www.cubesmart.com/",
+  "isin": "US2296631094",
+  "inception": "2004-07-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Malvern",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "self storage"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

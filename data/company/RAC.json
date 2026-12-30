@@ -1,0 +1,13 @@
+{
+  "ticker": "RAC",
+  "fetchedAt": "2026-12-30T23:27:31.654122Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q109627104",
+    "name": "RACE ONCOLOGY LTD",
+    "how": "listing",
+    "why": "a company of australia; the listing's is united states"
+  }
+}

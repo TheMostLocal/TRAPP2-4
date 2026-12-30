@@ -1,0 +1,13 @@
+{
+  "ticker": "PBT",
+  "fetchedAt": "2026-12-30T23:24:55.076160Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q7169321",
+    "name": "Permian Basin Royalty Trust",
+    "how": "listing",
+    "why": "another name ('Permian Basin Royalty Trust' for 'PBT Land and Minerals, Inc.')"
+  }
+}

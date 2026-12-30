@@ -1,0 +1,26 @@
+{
+  "ticker": "HMY",
+  "qid": "Q1507228",
+  "fetchedAt": "2026-12-30T23:09:10.174927Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001023514",
+  "name": "Harmony Gold",
+  "description": "gold mining company in South Africa",
+  "website": "http://www.harmony.co.za/",
+  "isin": "US4132163001",
+  "inception": "1950-01-01",
+  "employees": null,
+  "industry": "gold mining",
+  "headquarters": "Randfontein",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "gold ore"
+    }
+  ],
+  "countries": []
+}

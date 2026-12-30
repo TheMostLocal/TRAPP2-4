@@ -1,0 +1,13 @@
+{
+  "ticker": "FTK",
+  "fetchedAt": "2026-12-30T23:05:03.739867Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q1427303",
+    "name": "Flatexdegiro",
+    "how": "listing",
+    "why": "a company of germany; the listing's is united states"
+  }
+}

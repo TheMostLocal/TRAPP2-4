@@ -1,0 +1,26 @@
+{
+  "ticker": "BKV",
+  "qid": "Q745664",
+  "fetchedAt": "2026-12-30T22:50:26.059768Z",
+  "source": "wikidata",
+  "matchedBy": "search",
+  "officers": "current",
+  "cik": "0001838406",
+  "name": "BKV",
+  "description": "public transport company of Budapest, Hungary",
+  "website": "https://www.bkv.hu/",
+  "isin": null,
+  "inception": "1968-01-01",
+  "employees": null,
+  "industry": "public transport",
+  "headquarters": "Budapest",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Hungary"
+    }
+  ]
+}

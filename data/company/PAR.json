@@ -1,0 +1,13 @@
+{
+  "ticker": "PAR",
+  "fetchedAt": "2026-12-30T23:24:31.646608Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q109627079",
+    "name": "PARADIGM BIOPHARMACEUTICALS LIMITED..",
+    "how": "listing",
+    "why": "a company of australia; the listing's is united states"
+  }
+}

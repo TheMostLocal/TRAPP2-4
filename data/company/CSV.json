@@ -1,0 +1,13 @@
+{
+  "ticker": "CSV",
+  "fetchedAt": "2026-12-30T22:56:56.299830Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q5014097",
+    "name": "CSG Limited",
+    "how": "listing",
+    "why": "a company of australia; the listing's is united states"
+  }
+}

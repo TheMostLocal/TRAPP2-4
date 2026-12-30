@@ -1,0 +1,27 @@
+{
+  "ticker": "LYV",
+  "qid": "Q1061903",
+  "fetchedAt": "2026-12-30T23:16:11.856847Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001335258",
+  "name": "Live Nation Entertainment",
+  "description": "American entertainment company",
+  "website": "https://www.livenationentertainment.com/",
+  "isin": "US5380341090",
+  "inception": "2005-01-01",
+  "employees": null,
+  "industry": "show business",
+  "headquarters": "Beverly Hills",
+  "executives": [
+    {
+      "name": "Michael Rapino",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

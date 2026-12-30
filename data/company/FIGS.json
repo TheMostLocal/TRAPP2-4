@@ -1,0 +1,33 @@
+{
+  "ticker": "FIGS",
+  "qid": "Q55611365",
+  "fetchedAt": "2026-12-30T23:04:04.793927Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001846576",
+  "name": "FIGS",
+  "description": "Medical apparel company",
+  "website": "https://www.wearfigs.com/",
+  "isin": null,
+  "inception": "2013-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Santa Monica",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Heather Hasson"
+    },
+    {
+      "name": "Trina Spear"
+    }
+  ],
+  "products": [
+    {
+      "name": "scrubs"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,81 @@
+{
+  "ticker": "ING",
+  "qid": "Q645708",
+  "fetchedAt": "2026-12-30T23:11:01.358437Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001039765",
+  "name": "ING Group",
+  "description": "Dutch multinational banking and financial services corporation",
+  "website": "https://ing.com",
+  "isin": "NL0011821202",
+  "inception": "1991-03-04",
+  "employees": 64298,
+  "industry": "economics of banking",
+  "headquarters": "Amsterdam",
+  "executives": [
+    {
+      "name": "Steven van Rijswijk",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Karl Guha",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [
+    {
+      "name": "Wilfred Nagel",
+      "role": "Board Member"
+    },
+    {
+      "name": "Tanate Phutrakul",
+      "role": "Board Member"
+    },
+    {
+      "name": "Patrick G. Flynn",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [],
+  "products": [
+    {
+      "name": "financial services"
+    },
+    {
+      "name": "retail banking"
+    },
+    {
+      "name": "mortgage loan"
+    },
+    {
+      "name": "wealth management"
+    },
+    {
+      "name": "wholesale banking"
+    },
+    {
+      "name": "trade finance"
+    },
+    {
+      "name": "payment"
+    },
+    {
+      "name": "corporate finance"
+    },
+    {
+      "name": "cash management"
+    },
+    {
+      "name": "private banking"
+    },
+    {
+      "name": "loan"
+    },
+    {
+      "name": "savings account"
+    }
+  ],
+  "countries": []
+}

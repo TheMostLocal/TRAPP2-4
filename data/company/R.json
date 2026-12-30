@@ -1,0 +1,40 @@
+{
+  "ticker": "R",
+  "qid": "Q2178198",
+  "fetchedAt": "2026-12-30T23:27:28.719548Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000085961",
+  "name": "Ryder",
+  "description": "American transportation and logistics company",
+  "website": "https://ryder.com/",
+  "isin": "US7835491082",
+  "inception": "1933-01-01",
+  "employees": null,
+  "industry": "vehicle leasing",
+  "headquarters": "Coral Gables",
+  "executives": [
+    {
+      "name": "Robert E. Sanchez",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

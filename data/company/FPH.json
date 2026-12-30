@@ -1,0 +1,13 @@
+{
+  "ticker": "FPH",
+  "fetchedAt": "2026-12-30T23:04:43.572101Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q5454753",
+    "name": "Fisher & Paykel Healthcare",
+    "how": "ticker",
+    "why": "a company of new zealand; the listing's is united states"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "OEC",
+  "fetchedAt": "2026-12-30T23:22:34.031673Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q7100058",
+    "name": "Orbital Corporation",
+    "how": "ticker",
+    "why": "a company of australia; the listing's is luxembourg"
+  }
+}

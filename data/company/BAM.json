@@ -1,0 +1,38 @@
+{
+  "ticker": "BAM",
+  "qid": "Q908324",
+  "fetchedAt": "2026-12-30T22:48:11.002831Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001937926",
+  "name": "Brookfield Corporation",
+  "description": "asset management company based in Canada",
+  "website": "https://www.brookfield.com/",
+  "isin": "CA1125851040",
+  "inception": "1899-04-07",
+  "employees": null,
+  "industry": "investment management",
+  "headquarters": "Toronto",
+  "executives": [
+    {
+      "name": "Bruce Flatt",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "William Mackenzie"
+    },
+    {
+      "name": "Frederick Stark Pearson"
+    }
+  ],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "DFH",
+  "fetchedAt": "2026-12-30T22:58:50.907230Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q137368646",
+    "name": "Defence.Hub SA",
+    "how": "listing",
+    "why": "a company of poland; the listing's is united states"
+  }
+}

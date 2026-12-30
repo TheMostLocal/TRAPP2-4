@@ -1,0 +1,41 @@
+{
+  "ticker": "NGG",
+  "qid": "Q1465461",
+  "fetchedAt": "2026-12-30T23:20:04.597909Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001004315",
+  "name": "National Grid plc",
+  "description": "British multinational electricity and gas utility company",
+  "website": "https://nationalgrid.com",
+  "isin": "GB00B08SNH34",
+  "inception": "1990-01-01",
+  "employees": null,
+  "industry": "electric power industry",
+  "headquarters": "London",
+  "executives": [
+    {
+      "name": "John Pettigrew",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Sir Peter Gershon",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "England"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Australia"
+    }
+  ]
+}

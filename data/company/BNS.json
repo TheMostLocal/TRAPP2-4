@@ -1,0 +1,26 @@
+{
+  "ticker": "BNS",
+  "qid": "Q451476",
+  "fetchedAt": "2026-12-30T22:50:56.251343Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000009631",
+  "name": "Scotiabank",
+  "description": "Canadian bank based in Toronto",
+  "website": "https://www.scotiabank.com/",
+  "isin": "CA0641491075",
+  "inception": "1832-03-30",
+  "employees": 89000,
+  "industry": "financial services",
+  "headquarters": "Toronto",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Canada"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "DRI",
+  "qid": "Q742196",
+  "fetchedAt": "2026-12-30T22:59:45.552194Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000940944",
+  "name": "Darden Restaurants",
+  "description": "American multi-brand restaurant operator",
+  "website": "http://www.darden.com/",
+  "isin": "US2371941053",
+  "inception": "1968-01-01",
+  "employees": null,
+  "industry": "system catering",
+  "headquarters": "Orange County",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "William Darden"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

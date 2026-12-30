@@ -1,0 +1,22 @@
+{
+  "ticker": "BAX",
+  "qid": "Q761965",
+  "fetchedAt": "2026-12-30T22:48:24.150642Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000010456",
+  "name": "Baxter International",
+  "description": "American manufacturer of healthcare goods",
+  "website": "http://www.baxter.com/",
+  "isin": "US0718131099",
+  "inception": "1931-01-01",
+  "employees": 61500,
+  "industry": "medical equipment",
+  "headquarters": "Deerfield",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

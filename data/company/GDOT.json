@@ -1,0 +1,26 @@
+{
+  "ticker": "GDOT",
+  "qid": "Q16975278",
+  "fetchedAt": "2026-12-30T23:05:40.395751Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001386278",
+  "name": "Green Dot Corporation",
+  "description": "issuer of prepaid MasterCard and Visa cards in the United States",
+  "website": "https://www.greendot.com/",
+  "isin": "US39304D1028",
+  "inception": "1999-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Pasadena",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Steve Streit"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

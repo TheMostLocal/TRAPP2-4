@@ -1,0 +1,26 @@
+{
+  "ticker": "MKC",
+  "qid": "Q1915049",
+  "fetchedAt": "2026-12-30T23:17:46.102547Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000063754",
+  "name": "McCormick & Company",
+  "description": "spice, herb, and flavoring manufacturing company headquartered in Sparks, Maryland",
+  "website": "http://www.mccormickcorporation.com",
+  "isin": "US5797802064",
+  "inception": "1669-01-01",
+  "employees": null,
+  "industry": "food industry",
+  "headquarters": "Hunt Valley",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "spice"
+    }
+  ],
+  "countries": []
+}

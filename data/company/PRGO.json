@@ -1,0 +1,26 @@
+{
+  "ticker": "PRGO",
+  "qid": "Q2916497",
+  "fetchedAt": "2026-12-30T23:26:15.086501Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001585364",
+  "name": "Perrigo Company Plc",
+  "description": "pharmaceutical company",
+  "website": "http://www.perrigo.com/",
+  "isin": "IE00BGH1M568",
+  "inception": "1887-01-01",
+  "employees": null,
+  "industry": "pharmaceutical industry",
+  "headquarters": "Republic of Ireland",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "over-the-counter drug"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,22 @@
+{
+  "ticker": "ABG",
+  "qid": "Q4803735",
+  "fetchedAt": "2026-12-30T22:42:56.046004Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001144980",
+  "name": "Asbury Automotive Group",
+  "description": "car dealership corporation",
+  "website": "http://www.asburyauto.com",
+  "isin": "US0434361046",
+  "inception": "1995-01-01",
+  "employees": null,
+  "industry": "car dealership",
+  "headquarters": "Duluth",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

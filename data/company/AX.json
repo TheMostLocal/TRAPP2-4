@@ -1,0 +1,26 @@
+{
+  "ticker": "AX",
+  "qid": "Q4937270",
+  "fetchedAt": "2026-12-30T22:47:47.426526Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001299709",
+  "name": "Axos Financial",
+  "description": "bank holding company",
+  "website": "http://www.bofiholding.com/",
+  "isin": "US05465C1009",
+  "inception": "1999-01-01",
+  "employees": null,
+  "industry": "bank",
+  "headquarters": "San Diego",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "online banking"
+    }
+  ],
+  "countries": []
+}

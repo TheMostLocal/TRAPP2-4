@@ -1,0 +1,41 @@
+{
+  "ticker": "IBN",
+  "qid": "Q1653258",
+  "fetchedAt": "2026-12-30T23:10:22.516282Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001103838",
+  "name": "ICICI Bank",
+  "description": "Indian multinational Bank",
+  "website": "https://www.icici.bank.in/",
+  "isin": "INE090A01021",
+  "inception": "1994-01-01",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "Mumbai City district",
+  "executives": [
+    {
+      "name": "Sandeep Bakhshi",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "retail banking"
+    }
+  ],
+  "countries": [
+    {
+      "name": "India"
+    },
+    {
+      "name": "Canada"
+    },
+    {
+      "name": "United Kingdom"
+    }
+  ]
+}

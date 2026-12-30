@@ -1,0 +1,79 @@
+{
+  "ticker": "CCZ",
+  "qid": "Q1113804",
+  "fetchedAt": "2026-12-30T22:53:27.111302Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001166691",
+  "name": "Comcast",
+  "description": "American multinational telecommunications conglomerate",
+  "website": "http://corporate.comcast.com",
+  "isin": "US20030N2001",
+  "inception": "1963-06-28",
+  "employees": null,
+  "industry": "telecommunications industry",
+  "headquarters": "Philadelphia",
+  "executives": [
+    {
+      "name": "Brian L. Roberts",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Jeff Honickman",
+      "role": "Board Member"
+    },
+    {
+      "name": "Gerald Hassell",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kenneth J. Bacon",
+      "role": "Board Member"
+    },
+    {
+      "name": "Madeline Bell",
+      "role": "Board Member"
+    },
+    {
+      "name": "Brian L. Roberts",
+      "role": "Board Member"
+    },
+    {
+      "name": "Edward D. Breen",
+      "role": "Board Member"
+    },
+    {
+      "name": "Asuka Nakahara",
+      "role": "Board Member"
+    },
+    {
+      "name": "David C. Novak",
+      "role": "Board Member"
+    },
+    {
+      "name": "Maritza Montiel",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Julian A. Brodsky"
+    },
+    {
+      "name": "Ralph J. Roberts"
+    }
+  ],
+  "products": [
+    {
+      "name": "cable television"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

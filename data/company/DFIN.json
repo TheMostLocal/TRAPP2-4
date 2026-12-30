@@ -1,0 +1,22 @@
+{
+  "ticker": "DFIN",
+  "qid": "Q65086808",
+  "fetchedAt": "2026-12-30T22:58:52.823612Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001669811",
+  "name": "Donnelley Financial Solutions",
+  "description": "American financial company",
+  "website": "https://www.dfinsolutions.com/",
+  "isin": "US25787G1004",
+  "inception": null,
+  "employees": null,
+  "industry": null,
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

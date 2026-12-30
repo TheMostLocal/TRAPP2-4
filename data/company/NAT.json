@@ -1,0 +1,13 @@
+{
+  "ticker": "NAT",
+  "fetchedAt": "2026-12-30T23:19:46.252664Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139354214",
+    "name": "Nat Absolute Technologies",
+    "how": "listing",
+    "why": "another name ('Nat Absolute Technologies' for 'Nordic American Tankers Limited')"
+  }
+}

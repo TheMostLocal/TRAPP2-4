@@ -1,0 +1,42 @@
+{
+  "ticker": "RNST",
+  "qid": "Q28446528",
+  "fetchedAt": "2026-12-30T23:28:54.227155Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000715072",
+  "name": "Renasant Bank",
+  "description": "regional bank based in Tupelo, Mississippi",
+  "website": "https://www.renasantbank.com/",
+  "isin": null,
+  "inception": "1904-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Tupelo",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Tennessee"
+    },
+    {
+      "name": "Mississippi"
+    },
+    {
+      "name": "Georgia"
+    },
+    {
+      "name": "Florida"
+    },
+    {
+      "name": "Alabama"
+    }
+  ]
+}

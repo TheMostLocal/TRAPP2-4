@@ -1,0 +1,22 @@
+{
+  "ticker": "MRSH",
+  "qid": "Q1786345",
+  "fetchedAt": "2026-12-30T23:18:33.390953Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000062709",
+  "name": "Marsh & McLennan Companies",
+  "description": "Global professional services firm",
+  "website": "http://www.mmc.com/",
+  "isin": "US5717481023",
+  "inception": "1905-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

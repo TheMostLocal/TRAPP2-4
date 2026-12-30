@@ -1,0 +1,22 @@
+{
+  "ticker": "FSS",
+  "qid": "Q1400073",
+  "fetchedAt": "2026-12-30T23:04:58.849821Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000277509",
+  "name": "Federal Signal Corporation",
+  "description": "U.S. company specializing in emergency lighting, sirens, industrial equipment, and public safety equipment",
+  "website": "http://www.federalsignal.com/",
+  "isin": "US3138551086",
+  "inception": "1901-01-01",
+  "employees": null,
+  "industry": "automotive supplier",
+  "headquarters": "Oak Brook",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "SCI",
+  "qid": "Q11306218",
+  "fetchedAt": "2026-12-30T23:30:30.465887Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000089089",
+  "name": "Service Corporation International",
+  "description": "American funeral home operator",
+  "website": "https://www.sci-corp.com/",
+  "isin": "US8175651046",
+  "inception": "1962-07-05",
+  "employees": null,
+  "industry": "funeral services industry",
+  "headquarters": "Houston",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "funeral"
+    }
+  ],
+  "countries": []
+}

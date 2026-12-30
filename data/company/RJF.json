@@ -1,0 +1,33 @@
+{
+  "ticker": "RJF",
+  "qid": "Q7298901",
+  "fetchedAt": "2026-12-30T23:28:32.578784Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000720005",
+  "name": "Raymond James Financial",
+  "description": "American Investment Bank and Financial Services Firm",
+  "website": "https://www.raymondjames.com/",
+  "isin": "US7547301090",
+  "inception": "1962-01-01",
+  "employees": null,
+  "industry": "investment",
+  "headquarters": "St. Petersburg",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Robert James"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

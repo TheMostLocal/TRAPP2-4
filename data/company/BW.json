@@ -1,0 +1,29 @@
+{
+  "ticker": "BW",
+  "qid": "Q797609",
+  "fetchedAt": "2026-12-30T22:52:15.186642Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001630805",
+  "name": "Babcock & Wilcox",
+  "description": "American energy technology company",
+  "website": "http://www.babcock.com/",
+  "isin": "US05614L1008",
+  "inception": "1867-01-01",
+  "employees": null,
+  "industry": "industrial manufacturing",
+  "headquarters": "Charlotte",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "George Herman Babcock"
+    },
+    {
+      "name": "Stephen Wilcox"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,31 @@
+{
+  "ticker": "LYG",
+  "qid": "Q1152764",
+  "fetchedAt": "2026-12-30T23:16:09.887297Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001160106",
+  "name": "Lloyds Banking Group",
+  "description": "British financial institution",
+  "website": "https://lloydsbankinggroup.com/",
+  "isin": "GB0008706128",
+  "inception": "2009-01-01",
+  "employees": 75306,
+  "industry": "financial services",
+  "headquarters": "London",
+  "executives": [
+    {
+      "name": "Charlie Nunn",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Robin Budenberg",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

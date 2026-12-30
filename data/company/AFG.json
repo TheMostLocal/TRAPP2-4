@@ -1,26 +1,31 @@
 {
   "ticker": "AFG",
-  "qid": "Q654953",
-  "fetchedAt": "2026-12-01T23:22:58.641530Z",
+  "qid": "Q4743779",
+  "fetchedAt": "2026-12-30T22:43:35.133727Z",
   "source": "wikidata",
-  "name": "Ariana Afghan Airlines",
-  "description": "flag carrier airline of Afghanistan",
-  "website": "http://www.flyariana.com",
-  "isin": null,
-  "inception": "1955-01-27",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001042046",
+  "name": "American Financial Group",
+  "description": "American insurance and investments company",
+  "website": "https://www.afginc.com/",
+  "isin": "US0259321042",
+  "inception": "1872-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "Shahr-e Naw",
-  "executives": [],
-  "board": [],
-  "founders": [
+  "industry": "financial services",
+  "headquarters": "Cincinnati",
+  "executives": [
     {
-      "name": "Indamer"
-    },
-    {
-      "name": "Government of Islamic Emirate of Afghanistan"
+      "name": "Carl Lindner III",
+      "role": "Chief Executive Officer"
     }
   ],
-  "products": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "insurance"
+    }
+  ],
   "countries": []
 }

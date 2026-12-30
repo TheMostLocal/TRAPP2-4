@@ -1,0 +1,26 @@
+{
+  "ticker": "BCH",
+  "qid": "Q2882085",
+  "fetchedAt": "2026-12-30T22:48:52.245481Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001161125",
+  "name": "Banco de Chile",
+  "description": "Chilean bank and financial services company",
+  "website": "http://www.bancochile.cl/",
+  "isin": null,
+  "inception": "1893-10-01",
+  "employees": 8372,
+  "industry": "financial services",
+  "headquarters": "Santiago",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Chile"
+    }
+  ]
+}

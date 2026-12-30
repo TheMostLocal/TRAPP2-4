@@ -1,0 +1,32 @@
+{
+  "ticker": "ARES",
+  "qid": "Q4789079",
+  "fetchedAt": "2026-12-30T22:46:04.817075Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001176948",
+  "name": "Ares Management",
+  "description": "asset management company",
+  "website": "http://www.aresmgmt.com/",
+  "isin": "US03990B1017",
+  "inception": "1997-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Los Angeles",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "David Kaplan"
+    },
+    {
+      "name": "Bennett Rosenthal"
+    },
+    {
+      "name": "Antony Ressler"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

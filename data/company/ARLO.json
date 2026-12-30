@@ -1,0 +1,26 @@
+{
+  "ticker": "ARLO",
+  "qid": "Q60740820",
+  "fetchedAt": "2026-12-30T22:46:15.843588Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001736946",
+  "name": "Arlo Technologies, Inc.",
+  "description": "American home automation company",
+  "website": "http://www.arlo.com/",
+  "isin": "US04206A1016",
+  "inception": "2018-01-01",
+  "employees": null,
+  "industry": "home automation",
+  "headquarters": "San Jose",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "security camera"
+    }
+  ],
+  "countries": []
+}

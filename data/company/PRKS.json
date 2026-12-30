@@ -1,0 +1,34 @@
+{
+  "ticker": "PRKS",
+  "qid": "Q828545",
+  "fetchedAt": "2026-12-30T23:26:22.742202Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001564902",
+  "name": "United Parks & Resorts",
+  "description": "family entertainment, amusement park and attraction company headquartered in Orlando, Florida",
+  "website": "http://www.SeaWorldEntertainment.com/",
+  "isin": "US81282V1008",
+  "inception": "1960-03-15",
+  "employees": 22100,
+  "industry": "leisure park industry",
+  "headquarters": "Orlando",
+  "executives": [
+    {
+      "name": "Joel Manby",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "San Diego"
+    },
+    {
+      "name": "Orlando"
+    }
+  ]
+}

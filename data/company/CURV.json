@@ -1,0 +1,30 @@
+{
+  "ticker": "CURV",
+  "qid": "Q7827120",
+  "fetchedAt": "2026-12-30T22:57:26.511220Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001792781",
+  "name": "Torrid",
+  "description": "American retail chain",
+  "website": "https://www.torrid.com/",
+  "isin": null,
+  "inception": "2001-01-01",
+  "employees": null,
+  "industry": "clothing industry",
+  "headquarters": "City of Industry",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "plus-size clothing"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

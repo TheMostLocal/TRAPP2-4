@@ -1,0 +1,83 @@
+{
+  "ticker": "HPE",
+  "qid": "Q19923099",
+  "fetchedAt": "2026-12-30T23:09:23.277322Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001645590",
+  "name": "Hewlett Packard Enterprise",
+  "description": "American information technology company",
+  "website": "https://www.hpe.com/",
+  "isin": "US42824C1099",
+  "inception": "2015-11-01",
+  "employees": 60000,
+  "industry": "computer hardware industry",
+  "headquarters": "Spring",
+  "executives": [
+    {
+      "name": "Antonio Neri",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Ray Ozzie",
+      "role": "Board Member"
+    },
+    {
+      "name": "Pamela Carter",
+      "role": "Board Member"
+    },
+    {
+      "name": "Patricia Russo",
+      "role": "Board Member"
+    },
+    {
+      "name": "Gary Reiner",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ann Livermore",
+      "role": "Board Member"
+    },
+    {
+      "name": "Antonio Neri",
+      "role": "Board Member"
+    },
+    {
+      "name": "Lip-Bu Tan",
+      "role": "Board Member"
+    },
+    {
+      "name": "Raymond J. Lane",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Hewlett-Packard"
+    }
+  ],
+  "products": [
+    {
+      "name": "network-attached storage"
+    },
+    {
+      "name": "server computer"
+    },
+    {
+      "name": "networking hardware"
+    },
+    {
+      "name": "cloud computing"
+    },
+    {
+      "name": "storage area network"
+    },
+    {
+      "name": "supercomputer"
+    }
+  ],
+  "countries": []
+}

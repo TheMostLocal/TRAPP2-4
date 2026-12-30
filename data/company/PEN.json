@@ -1,0 +1,22 @@
+{
+  "ticker": "PEN",
+  "qid": "Q104822216",
+  "fetchedAt": "2026-12-30T23:25:14.412549Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001321732",
+  "name": "Penumbra",
+  "description": "medical device company in Alameda, California",
+  "website": "http://www.penumbrainc.com",
+  "isin": "US70975L1070",
+  "inception": "2004-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Alameda",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

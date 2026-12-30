@@ -1,0 +1,13 @@
+{
+  "ticker": "DX",
+  "fetchedAt": "2026-12-30T23:00:06.405622Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q5206771",
+    "name": "Q5206771",
+    "how": "listing",
+    "why": "a company of united kingdom; the listing's is united states"
+  }
+}

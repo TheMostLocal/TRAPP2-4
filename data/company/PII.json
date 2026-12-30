@@ -1,0 +1,39 @@
+{
+  "ticker": "PII",
+  "qid": "Q1850587",
+  "fetchedAt": "2026-12-30T23:25:36.992494Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000931015",
+  "name": "Polaris",
+  "description": "American vehicle manufacturer",
+  "website": "https://www.polaris.com/",
+  "isin": "US7310681025",
+  "inception": "1954-01-01",
+  "employees": null,
+  "industry": "automotive industry",
+  "headquarters": "Medina",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "motorcycle"
+    },
+    {
+      "name": "snowmobile"
+    },
+    {
+      "name": "van"
+    },
+    {
+      "name": "all-terrain vehicle"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "ticker": "BCS",
+  "qid": "Q245343",
+  "fetchedAt": "2026-12-30T22:48:56.233731Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000312069",
+  "name": "Barclays",
+  "description": "British bank",
+  "website": "https://home.barclays/",
+  "isin": "GB0031348658",
+  "inception": "1690-01-01",
+  "employees": 79900,
+  "industry": "financial sector",
+  "headquarters": "One Churchill Place",
+  "executives": [
+    {
+      "name": "C. S. Venkatakrishnan",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "commercial bank"
+    }
+  ],
+  "countries": []
+}

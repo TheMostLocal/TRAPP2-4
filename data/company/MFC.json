@@ -1,0 +1,26 @@
+{
+  "ticker": "MFC",
+  "qid": "Q1652574",
+  "fetchedAt": "2026-12-30T23:17:17.712905Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001086888",
+  "name": "Manulife Financial",
+  "description": "Canadian multinational insurance company and financial services provider",
+  "website": "https://www.manulife.ca/",
+  "isin": "CA56501R1064",
+  "inception": "1887-01-01",
+  "employees": null,
+  "industry": "insurance industry",
+  "headquarters": "Toronto",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "insurance"
+    }
+  ],
+  "countries": []
+}

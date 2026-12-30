@@ -1,0 +1,22 @@
+{
+  "ticker": "APAM",
+  "qid": "Q41590812",
+  "fetchedAt": "2026-12-30T22:45:45.903193Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001517302",
+  "name": "Artisan Partners",
+  "description": "American asset management company",
+  "website": "https://www.artisanpartners.com/",
+  "isin": null,
+  "inception": "1994-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Milwaukee",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,22 @@
+{
+  "ticker": "PIPR",
+  "qid": "Q3389022",
+  "fetchedAt": "2026-12-30T23:25:41.765740Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001230245",
+  "name": "Piper Sandler Companies",
+  "description": "American financial services company",
+  "website": "https://www.pipersandler.com/",
+  "isin": null,
+  "inception": "1895-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Minneapolis",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

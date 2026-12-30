@@ -1,8 +1,11 @@
 {
   "ticker": "AJG",
   "qid": "Q4799191",
-  "fetchedAt": "2026-12-01T23:44:14.114414Z",
+  "fetchedAt": "2026-12-30T22:44:18.028206Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000354190",
   "name": "Arthur J. Gallagher & Co.",
   "description": "insurance brokerage and risk management services company",
   "website": "http://www.ajg.com",

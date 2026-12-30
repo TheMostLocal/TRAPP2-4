@@ -1,0 +1,26 @@
+{
+  "ticker": "CPNG",
+  "qid": "Q12620655",
+  "fetchedAt": "2026-12-30T22:56:17.698632Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001834584",
+  "name": "Coupang",
+  "description": "eCommerce website and enterprise in Seoul, South Korea",
+  "website": "https://www.coupang.com/",
+  "isin": "US22266T1097",
+  "inception": "2010-08-10",
+  "employees": null,
+  "industry": "e-commerce",
+  "headquarters": "Seoul",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Bom Kim"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

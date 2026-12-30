@@ -1,0 +1,26 @@
+{
+  "ticker": "BFH",
+  "qid": "Q2837996",
+  "fetchedAt": "2026-12-30T22:49:29.953242Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001101215",
+  "name": "Alliance Data",
+  "description": "American technology company",
+  "website": "http://www.alliancedata.com",
+  "isin": "US0185811082",
+  "inception": "1996-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Columbus",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "Air Miles"
+    }
+  ],
+  "countries": []
+}

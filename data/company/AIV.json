@@ -1,8 +1,11 @@
 {
   "ticker": "AIV",
   "qid": "Q293796",
-  "fetchedAt": "2026-12-01T23:42:28.165840Z",
+  "fetchedAt": "2026-12-30T22:44:15.931433Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000922864",
   "name": "Aimco",
   "description": "company",
   "website": "http://www.aimco.com/",

@@ -1,0 +1,27 @@
+{
+  "ticker": "MSCI",
+  "qid": "Q768773",
+  "fetchedAt": "2026-12-30T23:18:43.784520Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001408198",
+  "name": "MSCI",
+  "description": "American financial service provider",
+  "website": "https://www.msci.com",
+  "isin": "US55354G1004",
+  "inception": "1969-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "New York City",
+  "executives": [
+    {
+      "name": "Henry Fernandez",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

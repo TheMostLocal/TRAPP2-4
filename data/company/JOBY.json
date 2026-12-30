@@ -1,0 +1,30 @@
+{
+  "ticker": "JOBY",
+  "qid": "Q54933259",
+  "fetchedAt": "2026-12-30T23:12:39.398342Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001819848",
+  "name": "Joby Aviation",
+  "description": "American aerospace company",
+  "website": "http://www.jobyaviation.com",
+  "isin": "KYG651631007",
+  "inception": "2021-01-01",
+  "employees": null,
+  "industry": "aerospace industry",
+  "headquarters": "Santa Cruz",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "JoeBen Bevirt"
+    }
+  ],
+  "products": [
+    {
+      "name": "electric aircraft"
+    }
+  ],
+  "countries": []
+}

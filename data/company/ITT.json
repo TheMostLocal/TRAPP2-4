@@ -1,0 +1,38 @@
+{
+  "ticker": "ITT",
+  "qid": "Q582418",
+  "fetchedAt": "2026-12-30T23:11:46.554249Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000216228",
+  "name": "ITT Corporation",
+  "description": "American worldwide manufacturing company",
+  "website": "https://itt.com",
+  "isin": "US45073V1089",
+  "inception": "1920-01-01",
+  "employees": 10000,
+  "industry": "industrial manufacturing",
+  "headquarters": "Stamford",
+  "executives": [
+    {
+      "name": "Luca Savi",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Hernan Behn"
+    },
+    {
+      "name": "Sosthenes Behn"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

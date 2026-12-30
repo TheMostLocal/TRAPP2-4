@@ -1,0 +1,13 @@
+{
+  "ticker": "KB",
+  "fetchedAt": "2026-12-30T23:12:48.277799Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q496606",
+    "name": "KB Kookmin Bank",
+    "how": "listing",
+    "why": "another name ('KB Kookmin Bank' for 'KB Financial Group Inc.')"
+  }
+}

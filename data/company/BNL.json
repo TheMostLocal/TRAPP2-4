@@ -1,0 +1,13 @@
+{
+  "ticker": "BNL",
+  "fetchedAt": "2026-12-30T22:50:54.051671Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q96112658",
+    "name": "Bottlers Nepal (Balaju) Limited",
+    "how": "listing",
+    "why": "another name ('Bottlers Nepal (Balaju) Limited' for 'Broadstone Net Lease, Inc.')"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "BSAC",
+  "qid": "Q1094313",
+  "fetchedAt": "2026-12-30T22:51:45.239252Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001027552",
+  "name": "Banco Santander-Chile",
+  "description": "banking company",
+  "website": "http://www.santander.cl",
+  "isin": null,
+  "inception": "1937-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Santiago",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": []
+}

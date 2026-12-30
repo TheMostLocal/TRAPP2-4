@@ -1,0 +1,30 @@
+{
+  "ticker": "ESS",
+  "qid": "Q27964091",
+  "fetchedAt": "2026-12-30T23:02:49.554312Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000920522",
+  "name": "Essex Property Trust, Inc.",
+  "description": "American Real Estate Investment Trusts",
+  "website": "https://www.essexapartmenthomes.com/",
+  "isin": "US2971781057",
+  "inception": "1971-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "San Mateo",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "George M. Marcus"
+    }
+  ],
+  "products": [
+    {
+      "name": "apartment"
+    }
+  ],
+  "countries": []
+}

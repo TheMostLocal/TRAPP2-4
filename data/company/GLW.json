@@ -1,0 +1,26 @@
+{
+  "ticker": "GLW",
+  "qid": "Q5842736",
+  "fetchedAt": "2026-12-30T23:06:39.256207Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000024741",
+  "name": "Corning Inc.",
+  "description": "American manufacturer of glass & ceramics",
+  "website": "http://www.corning.com/",
+  "isin": "US2193501051",
+  "inception": "1851-01-01",
+  "employees": 46200,
+  "industry": "biotechnology",
+  "headquarters": "Corning",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Amory Houghton Sr."
+    }
+  ],
+  "products": [],
+  "countries": []
+}

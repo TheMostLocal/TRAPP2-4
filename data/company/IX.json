@@ -1,0 +1,31 @@
+{
+  "ticker": "IX",
+  "qid": "Q906055",
+  "fetchedAt": "2026-12-30T23:11:55.847691Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001070304",
+  "name": "Orix",
+  "description": "company",
+  "website": "http://www.orix.co.jp/",
+  "isin": "JP3200450009",
+  "inception": "1964-04-17",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Tokyo",
+  "executives": [
+    {
+      "name": "Yoshihiko Miyauchi",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "investment bank"
+    }
+  ],
+  "countries": []
+}

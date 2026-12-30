@@ -1,0 +1,34 @@
+{
+  "ticker": "IRM",
+  "qid": "Q1673079",
+  "fetchedAt": "2026-12-30T23:11:35.239514Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001020569",
+  "name": "Iron Mountain Incorporated",
+  "description": "American information management company",
+  "website": "http://www.ironmountain.com/",
+  "isin": "US46284V1017",
+  "inception": "1951-01-01",
+  "employees": null,
+  "industry": "computer storage media",
+  "headquarters": "Boston",
+  "executives": [
+    {
+      "name": "William L. Meaney",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "worldwide"
+    },
+    {
+      "name": "United States"
+    }
+  ]
+}

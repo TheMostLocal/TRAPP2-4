@@ -1,0 +1,30 @@
+{
+  "ticker": "DBD",
+  "qid": "Q1220078",
+  "fetchedAt": "2026-12-30T22:58:15.202566Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000028823",
+  "name": "Diebold Nixdorf",
+  "description": "American multinational financial and retail technology company",
+  "website": "https://www.dieboldnixdorf.com/en-us/",
+  "isin": "US2536511031",
+  "inception": "1859-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "North Canton",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Charles Diebold"
+    }
+  ],
+  "products": [
+    {
+      "name": "automated teller machine"
+    }
+  ],
+  "countries": []
+}

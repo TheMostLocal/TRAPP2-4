@@ -1,0 +1,27 @@
+{
+  "ticker": "MUFG",
+  "qid": "Q1542175",
+  "fetchedAt": "2026-12-30T23:19:23.015873Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000067088",
+  "name": "Mitsubishi UFJ Financial Group",
+  "description": "Japanese bank holding and financial services company",
+  "website": "http://www.mufg.jp/",
+  "isin": "JP3902900004",
+  "inception": "2005-10-01",
+  "employees": 104900,
+  "industry": "financial sector",
+  "headquarters": null,
+  "executives": [
+    {
+      "name": "Jun'ichi Hanzawa",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

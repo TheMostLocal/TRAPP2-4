@@ -1,0 +1,30 @@
+{
+  "ticker": "CBL",
+  "qid": "Q5009135",
+  "fetchedAt": "2026-12-30T22:53:04.872918Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000910612",
+  "name": "CBL Properties",
+  "description": "American real estate investment trust",
+  "website": "https://www.cblproperties.com",
+  "isin": "US1248308785",
+  "inception": "1979-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Chattanooga",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "shopping center"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

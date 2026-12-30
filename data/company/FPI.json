@@ -1,0 +1,13 @@
+{
+  "ticker": "FPI",
+  "fetchedAt": "2026-12-30T23:04:46.304335Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139355953",
+    "name": "Fortune Parts Industry",
+    "how": "listing",
+    "why": "another name ('Fortune Parts Industry' for 'Farmland Partners Inc.')"
+  }
+}

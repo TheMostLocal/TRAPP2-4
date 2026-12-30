@@ -1,0 +1,29 @@
+{
+  "ticker": "ETD",
+  "qid": "Q5402870",
+  "fetchedAt": "2026-12-30T23:02:51.582340Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000896156",
+  "name": "Ethan Allen",
+  "description": "American furniture chain",
+  "website": "https://www.ethanallen.com",
+  "isin": null,
+  "inception": "1932-01-01",
+  "employees": null,
+  "industry": "interior design",
+  "headquarters": "Danbury",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

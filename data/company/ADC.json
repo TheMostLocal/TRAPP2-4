@@ -1,19 +1,13 @@
 {
   "ticker": "ADC",
-  "qid": "Q141252977",
-  "fetchedAt": "2026-12-01T23:15:06.887940Z",
+  "fetchedAt": "2026-12-30T22:43:12.140899Z",
   "source": "wikidata",
-  "name": "Art Design and Communication Joint Stock Company",
-  "description": "Vietnamese joint-stock company",
-  "website": null,
-  "isin": "VN000000ADC4",
-  "inception": null,
-  "employees": null,
-  "industry": "information and communication",
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q141252977",
+    "name": "Art Design and Communication Joint Stock Company",
+    "how": "listing",
+    "why": "a company of vietnam; the listing's is united states"
+  }
 }

@@ -1,0 +1,26 @@
+{
+  "ticker": "ESAB",
+  "qid": "Q2494842",
+  "fetchedAt": "2026-12-30T23:02:38.080797Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001877322",
+  "name": "ESAB",
+  "description": "American-Swedish industrial company",
+  "website": "http://www.esab.com",
+  "isin": null,
+  "inception": "1904-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Gothenburg",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Oscar Kjellberg"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

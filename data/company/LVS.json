@@ -1,0 +1,35 @@
+{
+  "ticker": "LVS",
+  "qid": "Q1506045",
+  "fetchedAt": "2026-12-30T23:15:55.401011Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001300514",
+  "name": "Las Vegas Sands",
+  "description": "American casino and resort operating company based in Paradise, Nevada",
+  "website": "http://www.lasvegassands.com/",
+  "isin": "US5178341070",
+  "inception": "1937-01-01",
+  "employees": null,
+  "industry": "tourism",
+  "headquarters": "Las Vegas",
+  "executives": [
+    {
+      "name": "Sheldon Adelson",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Sheldon Adelson"
+    }
+  ],
+  "products": [
+    {
+      "name": "resort"
+    }
+  ],
+  "countries": []
+}

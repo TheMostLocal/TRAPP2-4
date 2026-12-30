@@ -1,0 +1,30 @@
+{
+  "ticker": "EQH",
+  "qid": "Q4655171",
+  "fetchedAt": "2026-12-30T23:02:29.262630Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001333986",
+  "name": "Equitable Holdings",
+  "description": "U.S. financial services company",
+  "website": "https://www.equitable.com/",
+  "isin": null,
+  "inception": "1859-01-01",
+  "employees": null,
+  "industry": "life insurance",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Henry Baldwin Hyde"
+    }
+  ],
+  "products": [
+    {
+      "name": "insurance"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,27 @@
+{
+  "ticker": "HAE",
+  "qid": "Q16980281",
+  "fetchedAt": "2026-12-30T23:08:00.486559Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000313143",
+  "name": "Haemonetics",
+  "description": "company based in Braintree, Massachusetts, USA",
+  "website": "http://www.haemonetics.com/",
+  "isin": "US4050241003",
+  "inception": "1971-01-01",
+  "employees": 3300,
+  "industry": "biomedical engineering",
+  "headquarters": "Boston",
+  "executives": [
+    {
+      "name": "Christopher Simon",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

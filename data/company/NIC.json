@@ -1,0 +1,26 @@
+{
+  "ticker": "NIC",
+  "qid": "Q24960003",
+  "fetchedAt": "2026-12-30T23:20:21.170156Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001174850",
+  "name": "Nicolet Bankshares",
+  "description": "U.S. regional bank holding company",
+  "website": "https://investors.nicoletbank.com/",
+  "isin": null,
+  "inception": "2000-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Green Bay",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "retail banking"
+    }
+  ],
+  "countries": []
+}

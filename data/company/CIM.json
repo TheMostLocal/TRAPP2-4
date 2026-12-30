@@ -1,0 +1,13 @@
+{
+  "ticker": "CIM",
+  "fetchedAt": "2026-12-30T22:54:20.527299Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q1815063",
+    "name": "CIMIC Group",
+    "how": "listing",
+    "why": "a company of australia; the listing's is united states"
+  }
+}

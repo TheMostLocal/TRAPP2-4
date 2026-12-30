@@ -1,0 +1,29 @@
+{
+  "ticker": "OUT",
+  "qid": "Q23090931",
+  "fetchedAt": "2026-12-30T23:23:58.632551Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001579877",
+  "name": "Outfront Media",
+  "description": "outdoor advertising company",
+  "website": "https://www.outfrontmedia.com/",
+  "isin": null,
+  "inception": "1938-01-01",
+  "employees": null,
+  "industry": "out-of-home advertising",
+  "headquarters": "Chrysler Building",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Canada"
+    },
+    {
+      "name": "United States"
+    }
+  ]
+}
