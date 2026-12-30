@@ -1,0 +1,26 @@
+{
+  "ticker": "FLS",
+  "qid": "Q1430331",
+  "fetchedAt": "2026-12-30T23:04:22.541290Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000030625",
+  "name": "Flowserve",
+  "description": "company",
+  "website": "http://www.flowserve.com/",
+  "isin": "US34354P1057",
+  "inception": "1997-01-01",
+  "employees": 16000,
+  "industry": null,
+  "headquarters": "Irving",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "actuator"
+    }
+  ],
+  "countries": []
+}

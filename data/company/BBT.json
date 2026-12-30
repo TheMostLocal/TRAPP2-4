@@ -1,0 +1,38 @@
+{
+  "ticker": "BBT",
+  "qid": "Q48976878",
+  "fetchedAt": "2026-12-30T22:48:38.263819Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001108134",
+  "name": "Berkshire Bank",
+  "description": "bank in the Northeastern United States",
+  "website": "http://www.berkshirebank.com/",
+  "isin": null,
+  "inception": null,
+  "employees": null,
+  "industry": "bank",
+  "headquarters": "Boston",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Vermont"
+    },
+    {
+      "name": "Rhode Island"
+    },
+    {
+      "name": "New York"
+    },
+    {
+      "name": "Connecticut"
+    },
+    {
+      "name": "Massachusetts"
+    }
+  ]
+}

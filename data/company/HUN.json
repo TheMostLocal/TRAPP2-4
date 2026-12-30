@@ -1,0 +1,26 @@
+{
+  "ticker": "HUN",
+  "qid": "Q851361",
+  "fetchedAt": "2026-12-30T23:09:55.320760Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001307954",
+  "name": "Huntsman Corporation",
+  "description": "American company",
+  "website": "http://www.huntsman.com/",
+  "isin": "US4470111075",
+  "inception": "1982-01-01",
+  "employees": null,
+  "industry": "chemical industry",
+  "headquarters": "Salt Lake City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Jon Meade Huntsman Sr."
+    }
+  ],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "BLDR",
+  "qid": "Q27686100",
+  "fetchedAt": "2026-12-30T22:50:30.061972Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001316835",
+  "name": "Builders FirstSource",
+  "description": "building materials company",
+  "website": "https://www.bldr.com",
+  "isin": "US12008R1077",
+  "inception": null,
+  "employees": null,
+  "industry": "building materials trade",
+  "headquarters": "Dallas",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

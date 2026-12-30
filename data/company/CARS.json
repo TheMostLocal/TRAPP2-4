@@ -1,0 +1,22 @@
+{
+  "ticker": "CARS",
+  "qid": "Q5046846",
+  "fetchedAt": "2026-12-30T22:52:56.205814Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001683606",
+  "name": "cars.com",
+  "description": "automotive classified website focused on the United States",
+  "website": "https://www.cars.com",
+  "isin": "US14575E1055",
+  "inception": "1998-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Chicago",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

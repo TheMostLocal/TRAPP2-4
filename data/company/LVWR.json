@@ -1,0 +1,26 @@
+{
+  "ticker": "LVWR",
+  "qid": "Q107530675",
+  "fetchedAt": "2026-12-30T23:15:57.645080Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001898795",
+  "name": "LiveWire",
+  "description": "company",
+  "website": "https://www.livewire.com/",
+  "isin": "US53838J1051",
+  "inception": "2021-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Mountain View",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "electric motorcycle"
+    }
+  ],
+  "countries": []
+}

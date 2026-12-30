@@ -1,28 +1,31 @@
 {
   "ticker": "AER",
-  "qid": "Q58707",
-  "fetchedAt": "2026-12-01T23:21:27.096416Z",
+  "qid": "Q4687934",
+  "fetchedAt": "2026-12-30T22:43:27.555977Z",
   "source": "wikidata",
-  "name": "Aeroflot",
-  "description": "flag carrier of Russia",
-  "website": "https://aeroflot.com",
-  "isin": "RU0009062285",
-  "inception": "1923-02-03",
-  "employees": 30328,
-  "industry": "air cargo",
-  "headquarters": "Moscow",
-  "executives": [
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001378789",
+  "name": "AerCap",
+  "description": "aircraft leasing company",
+  "website": "http://aercap.com",
+  "isin": "NL0000687663",
+  "inception": "1995-01-01",
+  "employees": 390,
+  "industry": "aerospace industry",
+  "headquarters": "Dublin",
+  "executives": [],
+  "board": [
     {
-      "name": "Mikhail Poluboyarinov",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Sergei Alexandrovsky",
-      "role": "Chief Executive Officer"
+      "name": "Pieter Korteweg",
+      "role": "Board Member"
     }
   ],
-  "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "aircraft lease"
+    }
+  ],
   "countries": []
 }

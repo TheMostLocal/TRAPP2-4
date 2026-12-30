@@ -1,0 +1,30 @@
+{
+  "ticker": "CXM",
+  "qid": "Q18636409",
+  "fetchedAt": "2026-12-30T22:57:54.801200Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001569345",
+  "name": "Sprinklr",
+  "description": "social media marketing software company",
+  "website": "http://www.sprinklr.com",
+  "isin": "US85208T1079",
+  "inception": "2009-01-01",
+  "employees": null,
+  "industry": "marketing software industry",
+  "headquarters": "New York",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Ragy Thomas"
+    }
+  ],
+  "products": [
+    {
+      "name": "software"
+    }
+  ],
+  "countries": []
+}

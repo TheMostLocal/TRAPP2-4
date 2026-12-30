@@ -1,0 +1,38 @@
+{
+  "ticker": "SAN",
+  "qid": "Q806215",
+  "fetchedAt": "2026-12-30T23:29:58.964268Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000891478",
+  "name": "Santander Group",
+  "description": "Spanish multinational company",
+  "website": "https://www.santander.com/en/home",
+  "isin": "ES0113900J37",
+  "inception": "1857-05-15",
+  "employees": 194000,
+  "industry": "financial services",
+  "headquarters": "Santander",
+  "executives": [
+    {
+      "name": "Hector Grisi",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Ana Bot\u00edn",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "retail banking"
+    },
+    {
+      "name": "commercial bank"
+    }
+  ],
+  "countries": []
+}

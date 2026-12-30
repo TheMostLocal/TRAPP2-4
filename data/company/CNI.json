@@ -1,0 +1,36 @@
+{
+  "ticker": "CNI",
+  "qid": "Q624798",
+  "fetchedAt": "2026-12-30T22:55:20.813912Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000016868",
+  "name": "Canadian National Railway",
+  "description": "Canadian Class I freight railway company",
+  "website": "https://www.cn.ca/",
+  "isin": "CA1363751027",
+  "inception": "1919-06-06",
+  "employees": null,
+  "industry": "rail freight transport",
+  "headquarters": "Downtown Montreal",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Government of Canada"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "Southern United States"
+    },
+    {
+      "name": "Midwestern United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

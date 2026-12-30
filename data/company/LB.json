@@ -1,0 +1,13 @@
+{
+  "ticker": "LB",
+  "fetchedAt": "2026-12-30T23:14:43.727465Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q931354",
+    "name": "Bath & Body Works, Inc.",
+    "how": "listing",
+    "why": "another name ('Bath & Body Works, Inc.' for 'LandBridge Corporation')"
+  }
+}

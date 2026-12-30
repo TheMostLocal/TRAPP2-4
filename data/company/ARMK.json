@@ -1,0 +1,31 @@
+{
+  "ticker": "ARMK",
+  "qid": "Q625708",
+  "fetchedAt": "2026-12-30T22:46:17.810486Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001584509",
+  "name": "Aramark",
+  "description": "American service company",
+  "website": "http://www.aramark.com/",
+  "isin": "US03852U1060",
+  "inception": "1959-01-01",
+  "employees": null,
+  "industry": "food service",
+  "headquarters": "Philadelphia",
+  "executives": [
+    {
+      "name": "Eric J. Foss",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "managed services"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,22 @@
+{
+  "ticker": "CMC",
+  "qid": "Q5152510",
+  "fetchedAt": "2026-12-30T22:54:54.324264Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000022444",
+  "name": "Commercial Metals Company",
+  "description": "steel and metal manufacturer",
+  "website": "https://www.cmc.com/",
+  "isin": "US2017231034",
+  "inception": "1915-01-01",
+  "employees": 9000,
+  "industry": "iron and steel industry",
+  "headquarters": "Irving",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

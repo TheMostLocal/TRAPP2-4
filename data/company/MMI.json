@@ -1,0 +1,26 @@
+{
+  "ticker": "MMI",
+  "qid": "Q6757974",
+  "fetchedAt": "2026-12-30T23:17:58.108905Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001578732",
+  "name": "Marcus & Millichap",
+  "description": "American real estate company",
+  "website": "http://www.marcusmillichap.com/",
+  "isin": null,
+  "inception": "1971-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Calabasas",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "George M. Marcus"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

@@ -1,24 +1,13 @@
 {
   "ticker": "AERO",
-  "qid": "Q201821",
-  "fetchedAt": "2026-12-01T23:21:36.934620Z",
+  "fetchedAt": "2026-12-30T22:43:30.411653Z",
   "source": "wikidata",
-  "name": "Finnair",
-  "description": "flag-carrier and largest airline of Finland",
-  "website": "https://www.finnair.com/",
-  "isin": "FI0009003230",
-  "inception": "1923-09-12",
-  "employees": 5918,
-  "industry": "commercial aviation",
-  "headquarters": "Veromies",
-  "executives": [
-    {
-      "name": "Turkka Kuusisto",
-      "role": "Chief Executive Officer"
-    }
-  ],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q127955",
+    "name": "Belgrade Nikola Tesla Airport",
+    "how": "listing",
+    "why": "another name ('Belgrade Nikola Tesla Airport' for 'Grupo Aeromexico, S.A.B. de C.V')"
+  }
 }

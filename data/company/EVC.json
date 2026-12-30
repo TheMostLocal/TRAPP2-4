@@ -1,0 +1,30 @@
+{
+  "ticker": "EVC",
+  "qid": "Q5380687",
+  "fetchedAt": "2026-12-30T23:02:58.221358Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001109116",
+  "name": "Entravision Communications",
+  "description": "American media company",
+  "website": "https://entravision.com/",
+  "isin": null,
+  "inception": "1986-01-01",
+  "employees": null,
+  "industry": "mass media",
+  "headquarters": "Santa Monica",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Univisi\u00f3n Communications"
+    }
+  ],
+  "products": [
+    {
+      "name": "television"
+    }
+  ],
+  "countries": []
+}

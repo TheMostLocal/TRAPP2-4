@@ -1,0 +1,26 @@
+{
+  "ticker": "DECK",
+  "qid": "Q1181953",
+  "fetchedAt": "2026-12-30T22:58:45.611300Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000910521",
+  "name": "Deckers Outdoor Corporation",
+  "description": "company",
+  "website": "http://www.deckers.com/",
+  "isin": "US2435371073",
+  "inception": "1973-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Goleta",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Doug Otto"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

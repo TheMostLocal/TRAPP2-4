@@ -1,0 +1,26 @@
+{
+  "ticker": "DCOM",
+  "qid": "Q5277215",
+  "fetchedAt": "2026-12-30T22:58:29.330311Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000846617",
+  "name": "Dime Community Bank",
+  "description": "American FDIC Bank",
+  "website": "http://www.dime.com/",
+  "isin": null,
+  "inception": "1864-01-01",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "Brooklyn",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "New York"
+    }
+  ]
+}

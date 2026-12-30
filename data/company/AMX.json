@@ -1,0 +1,35 @@
+{
+  "ticker": "AMX",
+  "qid": "Q482267",
+  "fetchedAt": "2026-12-30T22:45:19.213033Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001129137",
+  "name": "Am\u00e9rica M\u00f3vil",
+  "description": "Mexican multinational telecommunications company",
+  "website": "http://www.americamovil.com/amx/en/",
+  "isin": "MXP001691213",
+  "inception": "2000-09-01",
+  "employees": 176083,
+  "industry": "mobile phone industry",
+  "headquarters": "Mexico City",
+  "executives": [
+    {
+      "name": "Daniel Hajj Aboumrad",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Carlos Slim"
+    }
+  ],
+  "products": [
+    {
+      "name": "landline telephone"
+    }
+  ],
+  "countries": []
+}

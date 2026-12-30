@@ -1,0 +1,31 @@
+{
+  "ticker": "DIN",
+  "qid": "Q5278020",
+  "fetchedAt": "2026-12-30T22:59:03.591239Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000049754",
+  "name": "Dine Brands Global",
+  "description": "American company",
+  "website": "https://www.dinebrands.com/",
+  "isin": "US2544231069",
+  "inception": "1958-07-07",
+  "employees": null,
+  "industry": "restaurant industry",
+  "headquarters": "Glendale",
+  "executives": [
+    {
+      "name": "Julia Stewart",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Richard Dahl",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

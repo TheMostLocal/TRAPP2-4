@@ -1,0 +1,36 @@
+{
+  "ticker": "BFAM",
+  "qid": "Q4967421",
+  "fetchedAt": "2026-12-30T22:49:28.003460Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001437578",
+  "name": "Bright Horizons",
+  "description": "child care provider",
+  "website": "https://www.brighthorizons.com/",
+  "isin": null,
+  "inception": null,
+  "employees": null,
+  "industry": "child care",
+  "headquarters": "Watertown",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Roger H. Brown"
+    },
+    {
+      "name": "Linda A. Mason"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "United States"
+    }
+  ]
+}

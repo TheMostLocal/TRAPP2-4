@@ -1,19 +1,30 @@
 {
   "ticker": "ABEV",
-  "qid": "Q11906843",
-  "fetchedAt": "2026-12-01T23:07:08.466410Z",
+  "qid": "Q2142669",
+  "fetchedAt": "2026-12-30T22:42:54.106980Z",
   "source": "wikidata",
-  "name": "Episcopal archive and library of Vic",
-  "description": "library in Spain",
-  "website": "https://www.abev.net/",
-  "isin": null,
-  "inception": null,
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001565025",
+  "name": "AmBev",
+  "description": "Brazilian brewing company",
+  "website": "http://www.ambev.com.br",
+  "isin": "US02319V1035",
+  "inception": "1999-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "Vic",
+  "industry": "beverage industry",
+  "headquarters": "S\u00e3o Paulo",
   "executives": [],
   "board": [],
-  "founders": [],
-  "products": [],
+  "founders": [
+    {
+      "name": "Beto Sicupira"
+    }
+  ],
+  "products": [
+    {
+      "name": "beer"
+    }
+  ],
   "countries": []
 }

@@ -1,0 +1,92 @@
+{
+  "ticker": "PRH",
+  "qid": "Q2114414",
+  "fetchedAt": "2026-12-30T23:26:16.867707Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001137774",
+  "name": "Prudential Financial",
+  "description": "American life insurance company",
+  "website": "http://prudential.com",
+  "isin": "US7443201023",
+  "inception": "1875-01-01",
+  "employees": 41671,
+  "industry": "financial sector",
+  "headquarters": "Prudential Headquarters",
+  "executives": [
+    {
+      "name": "John Strangfeld",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Gilbert F. Casellas",
+      "role": "Board Member"
+    },
+    {
+      "name": "George Paz",
+      "role": "Board Member"
+    },
+    {
+      "name": "Martina Hund-Mejean",
+      "role": "Board Member"
+    },
+    {
+      "name": "Rob Falzon",
+      "role": "Board Member"
+    },
+    {
+      "name": "Douglas Scovanner",
+      "role": "Board Member"
+    },
+    {
+      "name": "Sandra Pianalto",
+      "role": "Board Member"
+    },
+    {
+      "name": "Karl J. Krapek",
+      "role": "Board Member"
+    },
+    {
+      "name": "Charles Lowrey",
+      "role": "Board Member"
+    },
+    {
+      "name": "Wendy Jones",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mike Todman",
+      "role": "Board Member"
+    },
+    {
+      "name": "Christine Poon",
+      "role": "Board Member"
+    },
+    {
+      "name": "Thomas Baltimore",
+      "role": "Board Member"
+    },
+    {
+      "name": "Peter Lighte",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "John F. Dryden"
+    }
+  ],
+  "products": [
+    {
+      "name": "life insurance"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "SCM",
+  "fetchedAt": "2026-12-30T23:30:34.944495Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139354355",
+    "name": "Successmore Being",
+    "how": "listing",
+    "why": "another name ('Successmore Being' for 'Stellus Capital Investment Corporation')"
+  }
+}

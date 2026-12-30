@@ -1,0 +1,29 @@
+{
+  "ticker": "ARCO",
+  "qid": "Q15727302",
+  "fetchedAt": "2026-12-30T22:45:58.746526Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001508478",
+  "name": "Arcos Dorados Holdings",
+  "description": "McDonald\u2019s largest franchise in the world in terms of systemwide sales and number of restaurants",
+  "website": "https://www.arcosdorados.com/",
+  "isin": "VGG0457F1071",
+  "inception": "2007-08-03",
+  "employees": null,
+  "industry": "beverage industry",
+  "headquarters": "Montevideo",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Caribbean"
+    },
+    {
+      "name": "Latin America"
+    }
+  ]
+}

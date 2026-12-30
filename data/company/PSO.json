@@ -1,0 +1,39 @@
+{
+  "ticker": "PSO",
+  "qid": "Q1916402",
+  "fetchedAt": "2026-12-30T23:26:47.717630Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000938323",
+  "name": "Pearson plc",
+  "description": "British publishing company",
+  "website": "https://www.pearson.com/",
+  "isin": "GB0006776081",
+  "inception": "1844-01-01",
+  "employees": null,
+  "industry": "publishing",
+  "headquarters": "London",
+  "executives": [
+    {
+      "name": "Omar Abbosh",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Sidney Taurel",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Samuel Pearson"
+    }
+  ],
+  "products": [
+    {
+      "name": "book"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,56 @@
+{
+  "ticker": "BGS",
+  "qid": "Q54953653",
+  "fetchedAt": "2026-12-30T22:49:37.421178Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001278027",
+  "name": "B&G Foods",
+  "description": "American branded foods holding company",
+  "website": "http://www.bgfoods.com/",
+  "isin": "US05508R1068",
+  "inception": "1996-01-01",
+  "employees": null,
+  "industry": "food industry",
+  "headquarters": "Parsippany-Troy Hills",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "Durkee"
+    },
+    {
+      "name": "Molly McButter"
+    },
+    {
+      "name": "Trappey's Hot Sauce"
+    },
+    {
+      "name": "Cream of Wheat"
+    },
+    {
+      "name": "Spice Islands"
+    },
+    {
+      "name": "SnackWell's"
+    },
+    {
+      "name": "Mrs. Dash"
+    },
+    {
+      "name": "McCann's Steel Cut Irish Oatmeal"
+    },
+    {
+      "name": "Clabber Girl"
+    },
+    {
+      "name": "Green Giant"
+    },
+    {
+      "name": "Crisco"
+    }
+  ],
+  "countries": []
+}

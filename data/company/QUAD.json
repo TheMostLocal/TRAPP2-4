@@ -1,0 +1,36 @@
+{
+  "ticker": "QUAD",
+  "qid": "Q7268255",
+  "fetchedAt": "2026-12-30T23:27:22.819462Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001481792",
+  "name": "Quad",
+  "description": "marketing solutions company",
+  "website": "http://www.qg.com",
+  "isin": "US7473011093",
+  "inception": "1971-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Sussex",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Harry V. Quadracci"
+    }
+  ],
+  "products": [
+    {
+      "name": "advertising mail"
+    },
+    {
+      "name": "product packaging"
+    },
+    {
+      "name": "content production"
+    }
+  ],
+  "countries": []
+}

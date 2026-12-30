@@ -1,23 +1,26 @@
 {
   "ticker": "AGI",
-  "qid": "Q20312276",
-  "fetchedAt": "2026-12-01T23:28:16.080483Z",
+  "qid": "Q105760370",
+  "fetchedAt": "2026-12-30T22:43:37.043189Z",
   "source": "wikidata",
-  "name": "Alliance Global",
-  "description": "Philippine conglomerate",
-  "website": "https://www.allianceglobalinc.com",
-  "isin": null,
-  "inception": "2006-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001178819",
+  "name": "Alamos Gold",
+  "description": "Canadian gold mining company",
+  "website": "https://alamosgold.com/",
+  "isin": "CA0115321089",
+  "inception": null,
   "employees": null,
   "industry": null,
-  "headquarters": "Quezon City",
+  "headquarters": null,
   "executives": [],
   "board": [],
-  "founders": [
+  "founders": [],
+  "products": [
     {
-      "name": "Andrew Tan"
+      "name": "gold"
     }
   ],
-  "products": [],
   "countries": []
 }

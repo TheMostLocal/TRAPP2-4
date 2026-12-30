@@ -1,23 +1,22 @@
 {
   "ticker": "ACH",
-  "qid": "Q447855",
-  "fetchedAt": "2026-12-01T23:11:41.792596Z",
+  "qid": "Q7114733",
+  "fetchedAt": "2026-12-30T22:43:04.768518Z",
   "source": "wikidata",
-  "name": "Aluminum Corporation of China",
-  "description": "State-owned aluminium company headquartered in Beijing, China",
-  "website": "http://www.chalco.com.cn/",
-  "isin": "CN0007659070",
-  "inception": "2001-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000075252",
+  "name": "Owens & Minor",
+  "description": "healthcare logistics company",
+  "website": "https://owens-minor.com",
+  "isin": "US6907321029",
+  "inception": "1882-01-01",
   "employees": null,
-  "industry": "aluminium industry",
-  "headquarters": "Beijing",
+  "industry": "health care",
+  "headquarters": "Mechanicsville",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [
-    {
-      "name": "aluminium"
-    }
-  ],
+  "products": [],
   "countries": []
 }

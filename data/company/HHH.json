@@ -1,0 +1,26 @@
+{
+  "ticker": "HHH",
+  "qid": "Q12521253",
+  "fetchedAt": "2026-12-30T23:08:42.782098Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001981792",
+  "name": "The Howard Hughes Corporation",
+  "description": "real estate development and management company based in Dallas, Texas",
+  "website": "https://www.howardhughes.com/",
+  "isin": "US44267T1025",
+  "inception": "1913-01-01",
+  "employees": null,
+  "industry": "real estate development",
+  "headquarters": "Dallas",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Howard Hughes"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

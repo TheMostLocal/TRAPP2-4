@@ -1,0 +1,77 @@
+{
+  "ticker": "MNSO",
+  "qid": "Q20732498",
+  "fetchedAt": "2026-12-30T23:18:06.835082Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001815846",
+  "name": "Miniso",
+  "description": "Global IP Collection Store",
+  "website": "https://www.miniso.com",
+  "isin": null,
+  "inception": "2013-01-01",
+  "employees": null,
+  "industry": "retail",
+  "headquarters": "Guangzhou",
+  "executives": [
+    {
+      "name": "Ye Guofu",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Ye Guofu"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "Macau"
+    },
+    {
+      "name": "Hong Kong"
+    },
+    {
+      "name": "United Arab Emirates"
+    },
+    {
+      "name": "South Korea"
+    },
+    {
+      "name": "North Korea"
+    },
+    {
+      "name": "Singapore"
+    },
+    {
+      "name": "Russia"
+    },
+    {
+      "name": "People's Republic of China"
+    },
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "Portugal"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Spain"
+    },
+    {
+      "name": "Japan"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

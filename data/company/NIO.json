@@ -1,0 +1,60 @@
+{
+  "ticker": "NIO",
+  "qid": "Q29921278",
+  "fetchedAt": "2026-12-30T23:20:23.602032Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001736541",
+  "name": "Nio Inc.",
+  "description": "Chinese car company",
+  "website": "https://www.nio.com",
+  "isin": "US62914V1061",
+  "inception": "2014-11-01",
+  "employees": null,
+  "industry": "automotive industry",
+  "headquarters": "Hefei",
+  "executives": [
+    {
+      "name": "William Li",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "William Li"
+    }
+  ],
+  "products": [
+    {
+      "name": "electric car"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Israel"
+    },
+    {
+      "name": "United Arab Emirates"
+    },
+    {
+      "name": "People's Republic of China"
+    },
+    {
+      "name": "Germany"
+    },
+    {
+      "name": "Denmark"
+    },
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "Sweden"
+    },
+    {
+      "name": "Norway"
+    }
+  ]
+}

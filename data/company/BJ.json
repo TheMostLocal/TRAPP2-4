@@ -1,0 +1,26 @@
+{
+  "ticker": "BJ",
+  "qid": "Q4835754",
+  "fetchedAt": "2026-12-30T22:50:09.010569Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001531152",
+  "name": "BJ's Wholesale Club",
+  "description": "American membership-only warehouse club chain",
+  "website": "https://www.bjs.com/",
+  "isin": "US05550J1016",
+  "inception": "1984-01-01",
+  "employees": null,
+  "industry": "retail",
+  "headquarters": "Westborough",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

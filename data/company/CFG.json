@@ -1,0 +1,63 @@
+{
+  "ticker": "CFG",
+  "qid": "Q5122694",
+  "fetchedAt": "2026-12-30T22:53:44.508404Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000759944",
+  "name": "Citizens Financial Group",
+  "description": "American bank headquartered in Providence, Rhode Island",
+  "website": "https://www.citizensbank.com/",
+  "isin": "US1746101054",
+  "inception": "1871-01-01",
+  "employees": 17398,
+  "industry": "financial sector",
+  "headquarters": "Providence",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": [
+    {
+      "name": "New Hampshire"
+    },
+    {
+      "name": "New Jersey"
+    },
+    {
+      "name": "Pennsylvania"
+    },
+    {
+      "name": "Vermont"
+    },
+    {
+      "name": "Ohio"
+    },
+    {
+      "name": "Delaware"
+    },
+    {
+      "name": "Virginia"
+    },
+    {
+      "name": "Rhode Island"
+    },
+    {
+      "name": "New York"
+    },
+    {
+      "name": "Connecticut"
+    },
+    {
+      "name": "Michigan"
+    },
+    {
+      "name": "Massachusetts"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "ticker": "FCF",
+  "qid": "Q5452773",
+  "fetchedAt": "2026-12-30T23:03:28.760364Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000712537",
+  "name": "First Commonwealth Bank",
+  "description": "financial services corporation serving Western Pennsylvania and Central Ohio",
+  "website": "http://www.fcbanking.com/",
+  "isin": "US3198291078",
+  "inception": "1857-01-01",
+  "employees": null,
+  "industry": "bank",
+  "headquarters": "Indiana",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Pennsylvania"
+    },
+    {
+      "name": "Ohio"
+    }
+  ]
+}

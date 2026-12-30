@@ -1,19 +1,26 @@
 {
   "ticker": "ABM",
-  "qid": "Q16143264",
-  "fetchedAt": "2026-12-01T23:08:22.416543Z",
+  "qid": "Q4650338",
+  "fetchedAt": "2026-12-30T22:42:58.041128Z",
   "source": "wikidata",
-  "name": "Academia Brasileira de M\u00fasica",
-  "description": "Brazilian musical institution",
-  "website": "http://www.abmusica.org.br",
-  "isin": null,
-  "inception": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000771497",
+  "name": "ABM Industries",
+  "description": "United States facility management provider",
+  "website": "https://www.abm.com/",
+  "isin": "US0009571003",
+  "inception": "1909-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": null,
+  "industry": "facility management",
+  "headquarters": "Fred F. French Building",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "facility management"
+    }
+  ],
   "countries": []
 }

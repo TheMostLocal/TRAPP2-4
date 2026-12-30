@@ -1,8 +1,11 @@
 {
   "ticker": "ACHR",
   "qid": "Q109369035",
-  "fetchedAt": "2026-12-01T23:12:11.976626Z",
+  "fetchedAt": "2026-12-30T22:44:05.927683Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001824502",
   "name": "Archer Aviation",
   "description": "American electric aircraft manufacturer",
   "website": "http://archer.com/",

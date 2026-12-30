@@ -1,0 +1,22 @@
+{
+  "ticker": "CVSA",
+  "qid": "Q5244154",
+  "fetchedAt": "2026-12-30T22:57:39.193211Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000730464",
+  "name": "Covista",
+  "description": "Illinois-based corporation that operates for-profit colleges",
+  "website": "https://www.covista.com/",
+  "isin": null,
+  "inception": null,
+  "employees": 10000,
+  "industry": "education",
+  "headquarters": "Chicago",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

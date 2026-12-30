@@ -1,0 +1,22 @@
+{
+  "ticker": "FDS",
+  "qid": "Q1885491",
+  "fetchedAt": "2026-12-30T23:03:38.231038Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001013237",
+  "name": "FactSet",
+  "description": "American financial data company",
+  "website": "http://www.factset.com/",
+  "isin": "US3030751057",
+  "inception": "1978-01-01",
+  "employees": null,
+  "industry": "software industry",
+  "headquarters": "Norwalk",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

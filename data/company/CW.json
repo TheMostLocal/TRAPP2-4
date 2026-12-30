@@ -1,0 +1,26 @@
+{
+  "ticker": "CW",
+  "qid": "Q1138291",
+  "fetchedAt": "2026-12-30T22:57:41.217818Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000026324",
+  "name": "Curtiss-Wright",
+  "description": "aircraft manufacturer in the United States",
+  "website": "https://www.curtisswright.com/",
+  "isin": "US2315611010",
+  "inception": "1929-01-01",
+  "employees": 10000,
+  "industry": "aerospace industry",
+  "headquarters": "Charlotte",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "valve"
+    }
+  ],
+  "countries": []
+}

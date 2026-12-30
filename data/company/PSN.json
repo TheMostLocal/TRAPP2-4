@@ -1,0 +1,26 @@
+{
+  "ticker": "PSN",
+  "qid": "Q3896512",
+  "fetchedAt": "2026-12-30T23:26:45.804878Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000275880",
+  "name": "Parsons Corporation",
+  "description": "American technology-focused engineering firm",
+  "website": "https://www.parsons.com/",
+  "isin": "US70202L1026",
+  "inception": "1944-01-01",
+  "employees": null,
+  "industry": "software industry",
+  "headquarters": "Chantilly",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Ralph M. Parsons"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

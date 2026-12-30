@@ -1,29 +1,25 @@
 {
   "ticker": "ACCO",
-  "qid": "Q339266",
-  "fetchedAt": "2026-12-01T23:09:40.983554Z",
+  "qid": "Q288129",
+  "fetchedAt": "2026-12-30T22:43:02.670753Z",
   "source": "wikidata",
-  "name": "Accolade",
-  "description": "American video game developer and publisher",
-  "website": null,
-  "isin": null,
-  "inception": "1984-01-01",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000712034",
+  "name": "ACCO Brands",
+  "description": "company",
+  "website": "https://www.accobrands.com/",
+  "isin": "US00081T1088",
+  "inception": "1903-01-01",
   "employees": null,
-  "industry": "video game industry",
-  "headquarters": "San Jose",
+  "industry": "industrial manufacturing",
+  "headquarters": "Lake Zurich",
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Alan Miller"
-    },
-    {
-      "name": "Bob Whitehead"
-    }
-  ],
+  "founders": [],
   "products": [
     {
-      "name": "Star Control"
+      "name": "software"
     }
   ],
   "countries": []

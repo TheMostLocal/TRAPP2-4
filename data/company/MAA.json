@@ -1,0 +1,30 @@
+{
+  "ticker": "MAA",
+  "qid": "Q27988239",
+  "fetchedAt": "2026-12-30T23:16:18.728304Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000912595",
+  "name": "MAA",
+  "description": "real estate investment trust operating throughout the southeastern, southwestern, and mid-Atlantic United States",
+  "website": "http://www.maac.com/",
+  "isin": "US59522J1034",
+  "inception": "1977-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Memphis",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "apartment"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

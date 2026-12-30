@@ -1,0 +1,26 @@
+{
+  "ticker": "GIB",
+  "qid": "Q1798370",
+  "fetchedAt": "2026-12-30T23:06:21.270184Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001061574",
+  "name": "CGI Group",
+  "description": "multinational information technology company",
+  "website": "https://www.cgi.com/",
+  "isin": "CA39945C1095",
+  "inception": "1976-06-01",
+  "employees": 90000,
+  "industry": "information technology consulting",
+  "headquarters": "E-Commerce Place",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Serge Godin"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

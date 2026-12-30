@@ -1,0 +1,26 @@
+{
+  "ticker": "LU",
+  "qid": "Q19840382",
+  "fetchedAt": "2026-12-30T23:15:47.061008Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001816007",
+  "name": "Lufax",
+  "description": "online Internet finance marketplace",
+  "website": "https://www.lu.com/",
+  "isin": null,
+  "inception": "2011-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Shanghai",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": []
+}

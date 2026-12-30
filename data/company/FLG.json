@@ -1,0 +1,26 @@
+{
+  "ticker": "FLG",
+  "qid": "Q6517792",
+  "fetchedAt": "2026-12-30T23:04:11.252469Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000910073",
+  "name": "Flagstar Financial",
+  "description": "American bank holding company",
+  "website": "https://www.flagstar.com/",
+  "isin": null,
+  "inception": "1993-11-23",
+  "employees": null,
+  "industry": "commercial bank",
+  "headquarters": "Hicksville",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "bank"
+    }
+  ],
+  "countries": []
+}

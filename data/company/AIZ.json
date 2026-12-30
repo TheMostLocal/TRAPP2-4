@@ -1,34 +1,20 @@
 {
   "ticker": "AIZ",
-  "qid": "Q204296",
-  "fetchedAt": "2026-12-01T23:42:36.461850Z",
+  "qid": "Q4810399",
+  "fetchedAt": "2026-12-30T22:43:57.440447Z",
   "source": "wikidata",
-  "name": "Air New Zealand",
-  "description": "National airline of New Zealand",
-  "website": "https://www.airnewzealand.com",
-  "isin": "NZAIRE0001S2",
-  "inception": "1940-04-26",
-  "employees": 8863,
-  "industry": "air transport",
-  "headquarters": "Auckland",
-  "executives": [
-    {
-      "name": "Ralph Norris",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Greg Foran",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Rob Fyfe",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Christopher Luxon",
-      "role": "Chief Executive Officer"
-    }
-  ],
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001267238",
+  "name": "Assurant",
+  "description": "Global provider of risk management products and services",
+  "website": "http://www.assurant.com/",
+  "isin": "US04621X1081",
+  "inception": "1977-01-01",
+  "employees": null,
+  "industry": "insurance",
+  "headquarters": "Liberty Street",
+  "executives": [],
   "board": [],
   "founders": [],
   "products": [],

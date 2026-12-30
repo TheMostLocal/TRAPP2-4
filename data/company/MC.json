@@ -1,0 +1,39 @@
+{
+  "ticker": "MC",
+  "qid": "Q16953039",
+  "fetchedAt": "2026-12-30T23:16:49.255633Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001596967",
+  "name": "Moelis & Company",
+  "description": "Global independent investment bank",
+  "website": "http://www.moelis.com",
+  "isin": null,
+  "inception": "2007-01-01",
+  "employees": null,
+  "industry": "investment banking",
+  "headquarters": "New York",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Kate Pilcher Ciafone"
+    },
+    {
+      "name": "Jeffrey Raich"
+    },
+    {
+      "name": "Navid Mahmoodzadegan"
+    },
+    {
+      "name": "Ken Moelis"
+    }
+  ],
+  "products": [
+    {
+      "name": "investment bank"
+    }
+  ],
+  "countries": []
+}

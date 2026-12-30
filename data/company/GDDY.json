@@ -1,0 +1,36 @@
+{
+  "ticker": "GDDY",
+  "qid": "Q1416215",
+  "fetchedAt": "2026-12-30T23:05:38.421299Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001609711",
+  "name": "GoDaddy",
+  "description": "American internet services company",
+  "website": "https://www.godaddy.com/",
+  "isin": "US3802371076",
+  "inception": "1997-01-01",
+  "employees": 5990,
+  "industry": "fintech",
+  "headquarters": "Tempe",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Bob Parsons"
+    }
+  ],
+  "products": [
+    {
+      "name": "GoDaddy Payments"
+    },
+    {
+      "name": "merchant cash advance"
+    },
+    {
+      "name": "payment terminal"
+    }
+  ],
+  "countries": []
+}

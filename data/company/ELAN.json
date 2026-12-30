@@ -1,0 +1,26 @@
+{
+  "ticker": "ELAN",
+  "qid": "Q30280160",
+  "fetchedAt": "2026-12-30T23:01:20.534107Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001739104",
+  "name": "Elanco",
+  "description": "American healthcare company",
+  "website": "https://www.elanco.com/",
+  "isin": "US28414H1032",
+  "inception": "1954-01-01",
+  "employees": null,
+  "industry": "pharmaceutical industry",
+  "headquarters": "Greenfield",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "medication"
+    }
+  ],
+  "countries": []
+}

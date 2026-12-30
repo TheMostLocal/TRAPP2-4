@@ -1,8 +1,11 @@
 {
   "ticker": "AGX",
   "qid": "Q111384689",
-  "fetchedAt": "2026-12-01T23:30:02.959828Z",
+  "fetchedAt": "2026-12-30T22:44:13.974956Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000100591",
   "name": "Argan, Inc.",
   "description": "Construction and engineering holding company",
   "website": "https://arganinc.com/",

@@ -1,19 +1,26 @@
 {
   "ticker": "AEE",
-  "qid": "Q380580",
-  "fetchedAt": "2026-12-01T23:16:09.442497Z",
+  "qid": "Q462984",
+  "fetchedAt": "2026-12-30T22:43:14.089061Z",
   "source": "wikidata",
-  "name": "Aegean Airlines",
-  "description": "Flag carrier airline of Greece",
-  "website": "http://www.aegeanair.com",
-  "isin": "GRS495003006",
-  "inception": "1987-01-01",
-  "employees": 3131,
-  "industry": "air transport",
-  "headquarters": "Greece",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001002910",
+  "name": "Ameren",
+  "description": "electric power and natural gas utility holding company based in St. Louis, Missouri, U.S.",
+  "website": "https://www.ameren.com/",
+  "isin": "US0236081024",
+  "inception": "1997-01-01",
+  "employees": null,
+  "industry": "energy industry",
+  "headquarters": "St. Louis",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "electricity"
+    }
+  ],
   "countries": []
 }

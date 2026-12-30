@@ -1,0 +1,26 @@
+{
+  "ticker": "CNO",
+  "qid": "Q5162777",
+  "fetchedAt": "2026-12-30T22:55:29.296383Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001224608",
+  "name": "CNO Financial Group",
+  "description": "investment firm",
+  "website": "http://cnoinc.com/",
+  "isin": null,
+  "inception": "1979-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Indianapolis",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "insurance"
+    }
+  ],
+  "countries": []
+}

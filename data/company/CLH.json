@@ -1,0 +1,30 @@
+{
+  "ticker": "CLH",
+  "qid": "Q5130494",
+  "fetchedAt": "2026-12-30T22:54:36.587739Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000822818",
+  "name": "Clean Harbors",
+  "description": "Industrial and water waste management business",
+  "website": "https://www.cleanharbors.com/",
+  "isin": "US1844961078",
+  "inception": "1980-01-01",
+  "employees": null,
+  "industry": "waste management",
+  "headquarters": "Norwell",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Alan McKim"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

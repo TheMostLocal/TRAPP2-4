@@ -1,0 +1,31 @@
+{
+  "ticker": "BBVA",
+  "qid": "Q806189",
+  "fetchedAt": "2026-12-30T22:48:42.303630Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000842180",
+  "name": "Banco Bilbao Vizcaya Argentaria",
+  "description": "Spanish banking group",
+  "website": "https://www.bbva.com/",
+  "isin": "ES0113211835",
+  "inception": "1999-01-01",
+  "employees": 127174,
+  "industry": "financial sector",
+  "headquarters": "Edificio del Banco de Bilbao",
+  "executives": [
+    {
+      "name": "Carlos Torres Vila",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,35 @@
+{
+  "ticker": "GPRO",
+  "qid": "Q733482",
+  "fetchedAt": "2026-12-30T23:07:15.423311Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001500435",
+  "name": "GoPro",
+  "description": "American technology company",
+  "website": "http://www.gopro.com/",
+  "isin": "US38268T1034",
+  "inception": "2002-01-01",
+  "employees": 963,
+  "industry": "electrical industry",
+  "headquarters": "San Mateo",
+  "executives": [
+    {
+      "name": "Nick Woodman",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Nick Woodman"
+    }
+  ],
+  "products": [
+    {
+      "name": "digital camera"
+    }
+  ],
+  "countries": []
+}

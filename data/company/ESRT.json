@@ -1,0 +1,27 @@
+{
+  "ticker": "ESRT",
+  "qid": "Q27146006",
+  "fetchedAt": "2026-12-30T23:02:47.604567Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001541401",
+  "name": "Empire State Realty Trust",
+  "description": "real estate company",
+  "website": "http://www.empirestaterealtytrust.com/",
+  "isin": null,
+  "inception": null,
+  "employees": null,
+  "industry": null,
+  "headquarters": "New York City",
+  "executives": [
+    {
+      "name": "Anthony E. Malkin",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

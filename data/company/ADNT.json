@@ -1,8 +1,11 @@
 {
   "ticker": "ADNT",
   "qid": "Q26832896",
-  "fetchedAt": "2026-12-01T23:16:05.908097Z",
+  "fetchedAt": "2026-12-30T22:44:07.882516Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001670541",
   "name": "Adient",
   "description": "American automotive parts manufacturer",
   "website": "http://www.adient.com",

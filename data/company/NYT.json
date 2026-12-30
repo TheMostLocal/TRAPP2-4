@@ -1,0 +1,39 @@
+{
+  "ticker": "NYT",
+  "qid": "Q2529982",
+  "fetchedAt": "2026-12-30T23:22:20.545184Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000071691",
+  "name": "The New York Times Company",
+  "description": "American mass media company",
+  "website": "https://www.nytco.com/",
+  "isin": "US6501111073",
+  "inception": "1851-09-18",
+  "employees": null,
+  "industry": "journalism",
+  "headquarters": "New York Times Building",
+  "executives": [
+    {
+      "name": "Janet L. Robinson",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Mark Thompson",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Henry Jarvis Raymond"
+    }
+  ],
+  "products": [
+    {
+      "name": "The New York Times"
+    }
+  ],
+  "countries": []
+}

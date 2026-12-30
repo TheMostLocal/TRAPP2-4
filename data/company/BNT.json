@@ -1,0 +1,13 @@
+{
+  "ticker": "BNT",
+  "fetchedAt": "2026-12-30T22:50:59.175101Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q96112676",
+    "name": "Bottlers Nepal (Terai) Limited",
+    "how": "listing",
+    "why": "another name ('Bottlers Nepal (Terai) Limited' for 'Brookfield Wealth Solutions Ltd.')"
+  }
+}

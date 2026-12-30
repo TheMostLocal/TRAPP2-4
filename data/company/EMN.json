@@ -1,0 +1,26 @@
+{
+  "ticker": "EMN",
+  "qid": "Q899022",
+  "fetchedAt": "2026-12-30T23:01:46.940620Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000915389",
+  "name": "Eastman Chemical Company",
+  "description": "American company",
+  "website": "http://www.eastman.com/",
+  "isin": "US2774321002",
+  "inception": "1920-01-01",
+  "employees": null,
+  "industry": "industrial manufacturing",
+  "headquarters": "Kingsport",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "George Eastman"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

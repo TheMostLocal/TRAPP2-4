@@ -1,0 +1,26 @@
+{
+  "ticker": "BDN",
+  "qid": "Q4957288",
+  "fetchedAt": "2026-12-30T22:49:05.429652Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000790816",
+  "name": "Brandywine Realty Trust",
+  "description": "real Estate Investment Firm",
+  "website": "http://www.brandywinerealty.com",
+  "isin": "US1053682035",
+  "inception": "1986-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Radnor",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "office"
+    }
+  ],
+  "countries": []
+}

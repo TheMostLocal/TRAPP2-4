@@ -1,0 +1,26 @@
+{
+  "ticker": "AUB",
+  "qid": "Q5453249",
+  "fetchedAt": "2026-12-30T22:47:15.417321Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000883948",
+  "name": "Atlantic Union Bank",
+  "description": "Virginia-based retail bank with branches in Maryland and North Carolina",
+  "website": "https://www.atlanticunionbank.com/",
+  "isin": null,
+  "inception": "1902-01-01",
+  "employees": null,
+  "industry": "economics of banking",
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

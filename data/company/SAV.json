@@ -1,0 +1,13 @@
+{
+  "ticker": "SAV",
+  "fetchedAt": "2026-12-30T23:30:09.219044Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139353829",
+    "name": "Samart Aviation Solutions",
+    "how": "listing",
+    "why": "another name ('Samart Aviation Solutions' for 'Saratoga Investment Corp 7.50% ')"
+  }
+}

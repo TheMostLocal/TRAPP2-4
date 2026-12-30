@@ -1,0 +1,26 @@
+{
+  "ticker": "CCK",
+  "qid": "Q5189378",
+  "fetchedAt": "2026-12-30T22:53:17.562159Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001219601",
+  "name": "Crown Holdings",
+  "description": "American manufacturing company",
+  "website": "http://www.crowncork.com/",
+  "isin": "US2283681060",
+  "inception": "1892-01-01",
+  "employees": null,
+  "industry": "product packaging industry",
+  "headquarters": "Yardley",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "William Painter"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

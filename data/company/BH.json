@@ -1,0 +1,26 @@
+{
+  "ticker": "BH",
+  "qid": "Q4906978",
+  "fetchedAt": "2026-12-30T22:49:45.468649Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001726173",
+  "name": "Biglari Holdings Inc.",
+  "description": "American holding company headquartered in San Antonio, Texas, US",
+  "website": "http://www.biglariholdings.com/",
+  "isin": null,
+  "inception": "2008-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "San Antonio",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Sardar Biglari"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

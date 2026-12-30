@@ -1,0 +1,26 @@
+{
+  "ticker": "CRC",
+  "qid": "Q60742531",
+  "fetchedAt": "2026-12-30T22:56:31.693807Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001609253",
+  "name": "California Resources Corporation",
+  "description": "American oil company",
+  "website": "http://www.crc.com/",
+  "isin": null,
+  "inception": null,
+  "employees": null,
+  "industry": "petroleum industry",
+  "headquarters": "Los Angeles",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "petroleum"
+    }
+  ],
+  "countries": []
+}

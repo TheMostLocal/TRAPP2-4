@@ -1,8 +1,11 @@
 {
   "ticker": "AEO",
   "qid": "Q2842931",
-  "fetchedAt": "2026-12-01T23:18:06.273069Z",
+  "fetchedAt": "2026-12-30T22:44:09.803365Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000919012",
   "name": "American Eagle Outfitters",
   "description": "American clothing, shoes, and accessories retailer",
   "website": "https://www.ae.com/",
@@ -19,5 +22,15 @@
       "name": "clothing"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "Israel"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

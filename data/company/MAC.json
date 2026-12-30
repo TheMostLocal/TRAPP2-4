@@ -1,0 +1,26 @@
+{
+  "ticker": "MAC",
+  "qid": "Q6723256",
+  "fetchedAt": "2026-12-30T23:16:21.035023Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000912242",
+  "name": "Macerich",
+  "description": "American real estate company",
+  "website": "https://www.macerich.com",
+  "isin": "US5543821012",
+  "inception": "1964-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Wilshire Boulevard",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "ticker": "PRI",
+  "qid": "Q7243481",
+  "fetchedAt": "2026-12-30T23:26:18.800137Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001475922",
+  "name": "Primerica",
+  "description": "American financial services provider",
+  "website": "http://primerica.com",
+  "isin": "US74164M1080",
+  "inception": "1977-02-10",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "headquarters",
+  "executives": [
+    {
+      "name": "Glenn J. Williams",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

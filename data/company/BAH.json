@@ -1,0 +1,32 @@
+{
+  "ticker": "BAH",
+  "qid": "Q893221",
+  "fetchedAt": "2026-12-30T22:48:02.423988Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001443646",
+  "name": "Booz Allen Hamilton",
+  "description": "technology consulting firm from the United States",
+  "website": "http://www.boozallen.com",
+  "isin": "US0995021062",
+  "inception": "1914-01-01",
+  "employees": null,
+  "industry": "consulting company",
+  "headquarters": "Tysons",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "James L. Allen"
+    },
+    {
+      "name": "Edwin G. Booz"
+    },
+    {
+      "name": "Carl L. Hamilton"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

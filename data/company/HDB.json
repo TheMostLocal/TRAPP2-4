@@ -1,0 +1,35 @@
+{
+  "ticker": "HDB",
+  "qid": "Q631047",
+  "fetchedAt": "2026-12-30T23:08:25.990478Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001144967",
+  "name": "HDFC Bank",
+  "description": "Indian private sector bank",
+  "website": "https://hdfc.bank.in/",
+  "isin": "US40415F1015",
+  "inception": "1994-01-01",
+  "employees": 177000,
+  "industry": "financial services",
+  "headquarters": "Mumbai",
+  "executives": [
+    {
+      "name": "Sashidhar Jagdishan",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "credit card"
+    }
+  ],
+  "countries": [
+    {
+      "name": "India"
+    }
+  ]
+}

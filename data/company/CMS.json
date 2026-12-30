@@ -1,0 +1,26 @@
+{
+  "ticker": "CMS",
+  "qid": "Q5013012",
+  "fetchedAt": "2026-12-30T22:55:07.637453Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000811156",
+  "name": "CMS Energy",
+  "description": "electric and gas company in Jackson, Michigan, US",
+  "website": "http://www.cmsenergy.com/",
+  "isin": "US1258961002",
+  "inception": "1886-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Jackson",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "electricity"
+    }
+  ],
+  "countries": []
+}

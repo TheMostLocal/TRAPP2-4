@@ -1,8 +1,11 @@
 {
   "ticker": "ALC",
   "qid": "Q684825",
-  "fetchedAt": "2026-12-01T23:49:43.184362Z",
+  "fetchedAt": "2026-12-30T22:44:20.039475Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001167379",
   "name": "Alcon",
   "description": "medical company",
   "website": "http://www.alcon.com/",

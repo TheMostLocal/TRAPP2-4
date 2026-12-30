@@ -1,0 +1,30 @@
+{
+  "ticker": "OLN",
+  "qid": "Q7086908",
+  "fetchedAt": "2026-12-30T23:23:00.883441Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000074303",
+  "name": "Olin Corporation",
+  "description": "American chemical manufacturing company",
+  "website": "http://www.olin.com/",
+  "isin": "US6806652052",
+  "inception": "1892-01-01",
+  "employees": null,
+  "industry": "chemical industry",
+  "headquarters": "Clayton",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Franklin W. Olin"
+    }
+  ],
+  "products": [
+    {
+      "name": "copper-based alloy"
+    }
+  ],
+  "countries": []
+}
