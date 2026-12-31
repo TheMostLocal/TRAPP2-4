@@ -14,23 +14,23 @@
       }
     },
     "liquidity": {
-      "raw": -0.056802119684706526,
+      "raw": -0.07224546875312483,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
         "t10y2y": 0.23,
-        "hy_spread": 3.51,
-        "hy_spread_z": 1.38,
+        "hy_spread": 3.56,
+        "hy_spread_z": 1.53,
         "hyg_minus_lqd_1m": 0.0055
       }
     },
     "volatility": {
-      "raw": 0.5192825562700962,
+      "raw": 0.69875,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "vix_level": 15.55,
-        "vix9d_over_vix": 0.9518
+        "vix_level": 16.82,
+        "vix9d_over_vix": 0.8799
       }
     },
     "valuation": {
