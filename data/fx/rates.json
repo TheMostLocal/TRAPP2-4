@@ -1,6 +1,6 @@
 {
  "by": "TRAPP2-CORE fx_rates.py z408",
- "asOf": "2026-12-31T17:52:02Z",
+ "asOf": "2026-12-31T22:07:01Z",
  "note": "USD per 1 unit of each currency, for this book's Nightly (fetch_data.py). Daily rates, not live quotes.",
  "rates": {
   "ARS": {
@@ -9,23 +9,23 @@
    "src": "Yahoo USDARS=X, daily close"
   },
   "AUD": {
-   "usdPer": 0.6473427,
-   "date": "2026-12-30",
+   "usdPer": 0.64819351,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "BRL": {
-   "usdPer": 0.17631106,
-   "date": "2026-12-30",
+   "usdPer": 0.17489508,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "CAD": {
-   "usdPer": 0.6924786,
-   "date": "2026-12-30",
+   "usdPer": 0.69282629,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "CHF": {
-   "usdPer": 1.150597,
-   "date": "2026-12-30",
+   "usdPer": 1.149419,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "CLP": {
@@ -34,73 +34,73 @@
    "src": "Yahoo USDCLP=X, daily close"
   },
   "CNY": {
-   "usdPer": 0.1501034,
-   "date": "2026-12-30",
+   "usdPer": 0.15000354,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "COP": {
-   "usdPer": 0.000288316556,
+   "usdPer": 0.000287908139,
    "date": "2026-12-31",
    "src": "Yahoo USDCOP=X, daily close"
   },
   "CZK": {
-   "usdPer": 0.04327249,
-   "date": "2026-12-30",
+   "usdPer": 0.04319703,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "DKK": {
-   "usdPer": 0.14175072,
-   "date": "2026-12-30",
+   "usdPer": 0.14159209,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "EUR": {
-   "usdPer": 1.0597,
-   "date": "2026-12-30",
+   "usdPer": 1.0585,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "GBP": {
-   "usdPer": 1.269893,
-   "date": "2026-12-30",
+   "usdPer": 1.270708,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "HKD": {
-   "usdPer": 0.12752566,
-   "date": "2026-12-30",
+   "usdPer": 0.1274994,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "HUF": {
-   "usdPer": 0.00291543,
-   "date": "2026-12-30",
+   "usdPer": 0.00290438,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "IDR": {
-   "usdPer": 5.4053e-05,
-   "date": "2026-12-30",
+   "usdPer": 5.39898e-05,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "ILS": {
-   "usdPer": 0.30095709,
-   "date": "2026-12-30",
+   "usdPer": 0.29603423,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "INR": {
-   "usdPer": 0.01067466,
-   "date": "2026-12-30",
+   "usdPer": 0.01069145,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "ISK": {
-   "usdPer": 0.00783802,
-   "date": "2026-12-30",
+   "usdPer": 0.00784074,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "JPY": {
-   "usdPer": 0.00615282,
-   "date": "2026-12-30",
+   "usdPer": 0.00615014,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "KRW": {
-   "usdPer": 0.0007499646,
-   "date": "2026-12-30",
+   "usdPer": 0.0007528128,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "LKR": {
@@ -109,68 +109,68 @@
    "src": "Federal Reserve H.10 noon rate (FRED DEXSLUS)"
   },
   "MXN": {
-   "usdPer": 0.05017899,
-   "date": "2026-12-30",
+   "usdPer": 0.04992477,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "MYR": {
-   "usdPer": 0.239952,
-   "date": "2026-12-30",
+   "usdPer": 0.23923607,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "NOK": {
-   "usdPer": 0.09975994,
-   "date": "2026-12-30",
+   "usdPer": 0.09992448,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "NZD": {
-   "usdPer": 0.53495886,
-   "date": "2026-12-30",
+   "usdPer": 0.53394875,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "PEN": {
-   "usdPer": 0.287125300915,
+   "usdPer": 0.285738771941,
    "date": "2026-12-31",
    "src": "Yahoo USDPEN=X, daily close"
   },
   "PHP": {
-   "usdPer": 0.01554382,
-   "date": "2026-12-30",
+   "usdPer": 0.01555817,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "PLN": {
-   "usdPer": 0.23869805,
-   "date": "2026-12-30",
+   "usdPer": 0.23806311,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "RON": {
-   "usdPer": 0.19808587,
-   "date": "2026-12-30",
+   "usdPer": 0.19788746,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "SAR": {
    "usdPer": 0.26666667,
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "src": "IMF representative rate, reported by the Saudi Central Bank"
   },
   "SEK": {
-   "usdPer": 0.09434231,
-   "date": "2026-12-30",
+   "usdPer": 0.09427744,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "SGD": {
-   "usdPer": 0.76789855,
-   "date": "2026-12-30",
+   "usdPer": 0.76736262,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "THB": {
-   "usdPer": 0.02940752,
-   "date": "2026-12-30",
+   "usdPer": 0.02933433,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "TRY": {
-   "usdPer": 0.01934151,
-   "date": "2026-12-30",
+   "usdPer": 0.01929102,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "TWD": {
@@ -179,8 +179,8 @@
    "src": "Federal Reserve H.10 noon rate (FRED DEXTAUS)"
   },
   "ZAR": {
-   "usdPer": 0.05574171,
-   "date": "2026-12-30",
+   "usdPer": 0.05532153,
+   "date": "2026-12-31",
    "src": "ECB euro reference rate (via USD per euro)"
   }
  }
