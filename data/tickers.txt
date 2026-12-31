@@ -571,3 +571,21 @@ YRD
 101160.KQ
 244920.KS
 005680.KS
+FITB  # accepted in Review 2026-12-31 (z405)
+ACGL  # accepted in Review 2026-12-31 (z405)
+HBAN  # accepted in Review 2026-12-31 (z405)
+AFRM  # accepted in Review 2026-12-31 (z405)
+PFG  # accepted in Review 2026-12-31 (z405)
+HST  # accepted in Review 2026-12-31 (z405)
+ERIE  # accepted in Review 2026-12-31 (z405)
+ARCC  # accepted in Review 2026-12-31 (z405)
+AGNC  # accepted in Review 2026-12-31 (z405)
+FRT  # accepted in Review 2026-12-31 (z405)
+SBRA  # accepted in Review 2026-12-31 (z405)
+ACT  # accepted in Review 2026-12-31 (z405)
+WULF  # accepted in Review 2026-12-31 (z405)
+SEZL  # accepted in Review 2026-12-31 (z405)
+GLXY  # accepted in Review 2026-12-31 (z405)
+GBDC  # accepted in Review 2026-12-31 (z405)
+MARA  # accepted in Review 2026-12-31 (z405)
+LX  # accepted in Review 2026-12-31 (z405)
