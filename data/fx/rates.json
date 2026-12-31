@@ -1,6 +1,6 @@
 {
  "by": "TRAPP2-CORE fx_rates.py z408",
- "asOf": "2026-12-31T09:22:01Z",
+ "asOf": "2026-12-31T13:37:01Z",
  "note": "USD per 1 unit of each currency, for this book's Nightly (fetch_data.py). Daily rates, not live quotes.",
  "rates": {
   "ARS": {
@@ -29,8 +29,8 @@
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "CLP": {
-   "usdPer": 0.000975343293,
-   "date": "2026-12-30",
+   "usdPer": 0.0009779473,
+   "date": "2026-12-31",
    "src": "Yahoo USDCLP=X, daily close"
   },
   "CNY": {
@@ -39,7 +39,7 @@
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "COP": {
-   "usdPer": 0.000288576967,
+   "usdPer": 0.000288625282,
    "date": "2026-12-31",
    "src": "Yahoo USDCOP=X, daily close"
   },
@@ -129,7 +129,7 @@
    "src": "ECB euro reference rate (via USD per euro)"
   },
   "PEN": {
-   "usdPer": 0.285951207334,
+   "usdPer": 0.285575583736,
    "date": "2026-12-31",
    "src": "Yahoo USDPEN=X, daily close"
   },
