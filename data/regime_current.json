@@ -100,7 +100,7 @@
       "n_components": 3
     }
   },
-  "computed_at": "2027-01-01T20:52:14+00:00",
+  "computed_at": "2027-01-01T22:27:17+00:00",
   "inputs_complete": true,
   "transitions": {
     "1_step": {
@@ -189,5 +189,5 @@
   ],
   "transition_observation_count": 47,
   "transition_warning": "Only 47 transitions observed \u2014 need \u226560 for high confidence",
-  "transitions_computed_at": "2027-01-01T20:52:14+00:00"
+  "transitions_computed_at": "2027-01-01T22:27:17+00:00"
 }
