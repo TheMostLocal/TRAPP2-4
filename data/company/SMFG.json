@@ -1,0 +1,22 @@
+{
+  "ticker": "SMFG",
+  "qid": "Q2094989",
+  "fetchedAt": "2027-01-01T13:08:48.875879Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001022837",
+  "name": "Sumitomo Mitsui Financial Group",
+  "description": "Japanese bank",
+  "website": "http://www.smfg.co.jp/",
+  "isin": "JP3890350006",
+  "inception": "2002-12-02",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "Sumitomo Mitsui Banking Corporation Head Office Building",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

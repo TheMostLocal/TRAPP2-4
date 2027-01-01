@@ -1,0 +1,30 @@
+{
+  "ticker": "UDR",
+  "qid": "Q27988153",
+  "fetchedAt": "2027-01-01T13:10:26.038879Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000074208",
+  "name": "UDR",
+  "description": "real estate investment firm",
+  "website": "http://www.udr.com/",
+  "isin": "US9026531049",
+  "inception": "1972-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Highlands Ranch",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "apartment"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

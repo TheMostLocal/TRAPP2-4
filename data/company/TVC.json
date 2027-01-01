@@ -1,0 +1,13 @@
+{
+  "ticker": "TVC",
+  "fetchedAt": "2027-01-01T13:10:12.140860Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q141253278",
+    "name": "Tri Viet Asset Management Corporation Joint Stock Company",
+    "how": "listing",
+    "why": "a company of vietnam; the listing's is united states"
+  }
+}

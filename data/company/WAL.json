@@ -1,0 +1,22 @@
+{
+  "ticker": "WAL",
+  "qid": "Q106238038",
+  "fetchedAt": "2027-01-01T13:11:05.663507Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001212545",
+  "name": "Western Alliance Bancorporation",
+  "description": "banking products provider",
+  "website": "https://www.westernalliancebancorporation.com/",
+  "isin": "US9576381092",
+  "inception": null,
+  "employees": null,
+  "industry": "bank",
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

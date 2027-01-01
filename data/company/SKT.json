@@ -1,0 +1,33 @@
+{
+  "ticker": "SKT",
+  "qid": "Q7682888",
+  "fetchedAt": "2027-01-01T13:08:29.536454Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000899715",
+  "name": "Tanger Inc.",
+  "description": "American real estate investment trust",
+  "website": "https://www.tanger.com/",
+  "isin": "US8754651060",
+  "inception": "1981-01-01",
+  "employees": 200,
+  "industry": "outlet store",
+  "headquarters": "Greensboro",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "shopping center"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

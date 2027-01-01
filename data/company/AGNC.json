@@ -1,0 +1,22 @@
+{
+  "ticker": "AGNC",
+  "qid": "Q106238899",
+  "fetchedAt": "2027-01-01T13:12:44.617260Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001423689",
+  "name": "AGNC Investment Corp.",
+  "description": "Investment company",
+  "website": "https://agnc.com/",
+  "isin": "US00123Q1040",
+  "inception": null,
+  "employees": null,
+  "industry": null,
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

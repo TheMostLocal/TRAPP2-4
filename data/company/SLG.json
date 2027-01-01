@@ -1,0 +1,26 @@
+{
+  "ticker": "SLG",
+  "qid": "Q7391016",
+  "fetchedAt": "2027-01-01T13:08:37.139400Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001040971",
+  "name": "SL Green Realty",
+  "description": "real estate investment trust that primarily invests in office buildings and shopping centers in New York City",
+  "website": "http://www.slgreen.com/",
+  "isin": null,
+  "inception": "1980-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Stephen L. Green"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

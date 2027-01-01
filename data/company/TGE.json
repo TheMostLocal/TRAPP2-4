@@ -1,0 +1,13 @@
+{
+  "ticker": "TGE",
+  "fetchedAt": "2027-01-01T13:09:49.458075Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q17089427",
+    "name": "Tallgrass Energy Partners",
+    "how": "listing",
+    "why": "another name ('Tallgrass Energy Partners' for 'The Generation Essentials Group')"
+  }
+}

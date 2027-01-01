@@ -1,0 +1,22 @@
+{
+  "ticker": "SHG",
+  "qid": "Q491325",
+  "fetchedAt": "2027-01-01T13:08:16.807040Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001263043",
+  "name": "Shinhan Financial Group",
+  "description": "Financial holding company in Seoul, South Korea",
+  "website": "http://www.shinhangroup.com",
+  "isin": null,
+  "inception": "2001-09-01",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "Seoul",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

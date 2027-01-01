@@ -1,0 +1,96 @@
+{
+  "ticker": "SLF",
+  "qid": "Q835456",
+  "fetchedAt": "2027-01-01T13:08:35.087671Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001097362",
+  "name": "Q835456",
+  "description": "Canadian multinational financial services holding company (legally Sun Life Financial Inc.)",
+  "website": "http://www.sunlife.com",
+  "isin": "CA8667961053",
+  "inception": "1999-08-05",
+  "employees": 15000,
+  "industry": "asset management",
+  "headquarters": "Toronto",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "investment management"
+    },
+    {
+      "name": "dental insurance"
+    },
+    {
+      "name": "accidental death and dismemberment insurance"
+    },
+    {
+      "name": "financial plan"
+    },
+    {
+      "name": "asset management"
+    },
+    {
+      "name": "mutual fund"
+    },
+    {
+      "name": "life insurance"
+    },
+    {
+      "name": "health insurance"
+    },
+    {
+      "name": "pension"
+    }
+  ],
+  "countries": [
+    {
+      "name": "China"
+    },
+    {
+      "name": "Bermuda"
+    },
+    {
+      "name": "Hong Kong"
+    },
+    {
+      "name": "Philippines"
+    },
+    {
+      "name": "Vietnam"
+    },
+    {
+      "name": "Malaysia"
+    },
+    {
+      "name": "India"
+    },
+    {
+      "name": "Australia"
+    },
+    {
+      "name": "Singapore"
+    },
+    {
+      "name": "Indonesia"
+    },
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Republic of Ireland"
+    },
+    {
+      "name": "Japan"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

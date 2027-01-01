@@ -1,0 +1,26 @@
+{
+  "ticker": "WRB",
+  "qid": "Q1369955",
+  "fetchedAt": "2027-01-01T13:11:22.687762Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000011544",
+  "name": "W. R. Berkley",
+  "description": "commercial lines property & casualty insurance holding company organized in Delaware and based in Greenwich, Connecticut",
+  "website": "http://www.wrberkley.com/",
+  "isin": "US0844231029",
+  "inception": "1967-01-01",
+  "employees": null,
+  "industry": "insurance",
+  "headquarters": "Greenwich",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "William Robert Berkley"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

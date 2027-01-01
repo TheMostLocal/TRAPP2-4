@@ -1,0 +1,22 @@
+{
+  "ticker": "SEZL",
+  "qid": "Q85800542",
+  "fetchedAt": "2027-01-01T13:12:57.210105Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001662991",
+  "name": "Sezzle",
+  "description": "financial technology company",
+  "website": "http://www.sezzle.com/",
+  "isin": "US78435P1057",
+  "inception": "2016-01-01",
+  "employees": null,
+  "industry": "fintech",
+  "headquarters": "Minneapolis",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,22 @@
+{
+  "ticker": "TD",
+  "qid": "Q1194832",
+  "fetchedAt": "2027-01-01T13:09:43.319757Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000947263",
+  "name": "Toronto-Dominion Bank",
+  "description": "banking and financial services corporation",
+  "website": "http://www.td.com/",
+  "isin": "CA8911605092",
+  "inception": "1955-01-01",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "Toronto",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,30 @@
+{
+  "ticker": "VIRT",
+  "qid": "Q7934906",
+  "fetchedAt": "2027-01-01T13:10:51.658199Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001592386",
+  "name": "Virtu Financial",
+  "description": "financial services company",
+  "website": "http://www.virtu.com/",
+  "isin": "US9282541013",
+  "inception": "2008-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Vincent Viola"
+    }
+  ],
+  "products": [
+    {
+      "name": "high-frequency trading"
+    }
+  ],
+  "countries": []
+}

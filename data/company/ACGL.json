@@ -1,0 +1,22 @@
+{
+  "ticker": "ACGL",
+  "qid": "Q28155430",
+  "fetchedAt": "2027-01-01T13:12:29.406893Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000947484",
+  "name": "Arch Capital Group",
+  "description": "Bermuda public limited liability company",
+  "website": "https://www.archcapgroup.com",
+  "isin": "BMG0450A1053",
+  "inception": "1995-01-01",
+  "employees": null,
+  "industry": "insurance",
+  "headquarters": "Hamilton",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

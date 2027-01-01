@@ -1,0 +1,26 @@
+{
+  "ticker": "XHR",
+  "qid": "Q21021003",
+  "fetchedAt": "2027-01-01T13:11:35.489191Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001616000",
+  "name": "Xenia Hotels and Resorts",
+  "description": "Orlando-based hotel company",
+  "website": "http://xeniareit.com",
+  "isin": "US9840171030",
+  "inception": "2014-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "hotel"
+    }
+  ],
+  "countries": []
+}

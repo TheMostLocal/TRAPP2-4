@@ -1,0 +1,47 @@
+{
+  "ticker": "SSB",
+  "qid": "Q55633597",
+  "fetchedAt": "2027-01-01T13:09:17.542029Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000764038",
+  "name": "SouthState Bank",
+  "description": "American banking company located in South Carolina",
+  "website": "https://www.southstatebank.com/",
+  "isin": null,
+  "inception": "1934-01-01",
+  "employees": 2602,
+  "industry": "financial services",
+  "headquarters": "Winter Haven",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "South Carolina"
+    },
+    {
+      "name": "North Carolina"
+    },
+    {
+      "name": "Texas"
+    },
+    {
+      "name": "Georgia"
+    },
+    {
+      "name": "Virginia"
+    },
+    {
+      "name": "Florida"
+    },
+    {
+      "name": "Colorado"
+    },
+    {
+      "name": "Alabama"
+    }
+  ]
+}

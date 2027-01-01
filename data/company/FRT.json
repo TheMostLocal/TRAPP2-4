@@ -1,0 +1,26 @@
+{
+  "ticker": "FRT",
+  "qid": "Q27988152",
+  "fetchedAt": "2027-01-01T13:12:46.803812Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000034903",
+  "name": "Federal Realty Investment Trust",
+  "description": "Real Estate Investment Trust in the United States",
+  "website": "http://www.federalrealty.com",
+  "isin": "US3137451015",
+  "inception": "1984-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Rockville",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "shopping center"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "WF",
+  "qid": "Q484117",
+  "fetchedAt": "2027-01-01T13:11:13.346096Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001264136",
+  "name": "Woori Financial Group",
+  "description": "company",
+  "website": "https://www.woorifg.com/eng/main/index.do",
+  "isin": null,
+  "inception": "2001-01-01",
+  "employees": null,
+  "industry": "finance",
+  "headquarters": "Seoul",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,22 @@
+{
+  "ticker": "VOYA",
+  "qid": "Q5972276",
+  "fetchedAt": "2027-01-01T13:10:55.955881Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001535929",
+  "name": "Voya Financial",
+  "description": "American financial, retirement, investment and insurance company",
+  "website": "https://www.voya.com/",
+  "isin": null,
+  "inception": "2013-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Helmsley Building",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

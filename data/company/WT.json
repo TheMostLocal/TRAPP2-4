@@ -1,0 +1,22 @@
+{
+  "ticker": "WT",
+  "qid": "Q8027406",
+  "fetchedAt": "2027-01-01T13:11:27.843300Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000880631",
+  "name": "WisdomTree Investments",
+  "description": "American asset management firm",
+  "website": "http://www.wisdomtree.com",
+  "isin": "US97717P1049",
+  "inception": "2006-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

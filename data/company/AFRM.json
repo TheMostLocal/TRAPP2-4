@@ -1,0 +1,34 @@
+{
+  "ticker": "AFRM",
+  "qid": "Q65085822",
+  "fetchedAt": "2027-01-01T13:12:33.614250Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001820953",
+  "name": "Affirm",
+  "description": "U.S. financial services company",
+  "website": "https://www.affirm.com/",
+  "isin": "US00827B1061",
+  "inception": "2012-01-01",
+  "employees": null,
+  "industry": "fintech",
+  "headquarters": "San Francisco",
+  "executives": [
+    {
+      "name": "Max Levchin",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Nathan Gettings"
+    },
+    {
+      "name": "Max Levchin"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

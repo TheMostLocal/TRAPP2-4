@@ -1,0 +1,26 @@
+{
+  "ticker": "PFG",
+  "qid": "Q3403513",
+  "fetchedAt": "2027-01-01T13:12:35.689536Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001126328",
+  "name": "Principal Financial Group",
+  "description": "financial services company",
+  "website": "https://www.principal.com/",
+  "isin": null,
+  "inception": "1879-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Des Moines",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "retirement planning"
+    }
+  ],
+  "countries": []
+}

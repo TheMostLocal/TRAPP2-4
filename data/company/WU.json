@@ -1,0 +1,65 @@
+{
+  "ticker": "WU",
+  "qid": "Q861042",
+  "fetchedAt": "2027-01-01T13:11:30.178765Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001365135",
+  "name": "Western Union",
+  "description": "American financial services and communications company",
+  "website": "https://www.westernunion.com",
+  "isin": "US9598021098",
+  "inception": "1851-04-08",
+  "employees": 11000,
+  "industry": "financial services",
+  "headquarters": "Denver",
+  "executives": [
+    {
+      "name": "Hikmet Ersek",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Jeffrey A. Joerres",
+      "role": "Board Member"
+    },
+    {
+      "name": "Betsy Holden",
+      "role": "Board Member"
+    },
+    {
+      "name": "Solomon Dennis Trujillo",
+      "role": "Board Member"
+    },
+    {
+      "name": "Timothy P. Murphy",
+      "role": "Board Member"
+    },
+    {
+      "name": "Hikmet Ersek",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Jeptha Wade"
+    },
+    {
+      "name": "Samuel L. Selden"
+    },
+    {
+      "name": "Hiram Sibley"
+    },
+    {
+      "name": "Ezra Cornell"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

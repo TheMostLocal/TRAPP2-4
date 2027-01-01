@@ -1,0 +1,26 @@
+{
+  "ticker": "TRU",
+  "qid": "Q7833641",
+  "fetchedAt": "2027-01-01T13:10:05.834800Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001552033",
+  "name": "TransUnion",
+  "description": "American consumer credit reporting agency",
+  "website": "https://www.transunion.com/",
+  "isin": "US89400J1079",
+  "inception": "1968-01-01",
+  "employees": null,
+  "industry": "information technology industry",
+  "headquarters": "Chicago",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "credit history"
+    }
+  ],
+  "countries": []
+}

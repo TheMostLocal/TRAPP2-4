@@ -1,0 +1,22 @@
+{
+  "ticker": "VNO",
+  "qid": "Q368181",
+  "fetchedAt": "2027-01-01T13:10:53.825958Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000899689",
+  "name": "Vornado Realty Trust",
+  "description": "company",
+  "website": "http://www.vno.com/",
+  "isin": "US9290421091",
+  "inception": "1982-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

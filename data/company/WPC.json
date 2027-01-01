@@ -1,0 +1,26 @@
+{
+  "ticker": "WPC",
+  "qid": "Q7945867",
+  "fetchedAt": "2027-01-01T13:11:20.615512Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001025378",
+  "name": "W. P. Carey & Co.",
+  "description": "real estate investment trust",
+  "website": "https://www.wpcarey.com/",
+  "isin": "US92936U1097",
+  "inception": null,
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "William P. Carey"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

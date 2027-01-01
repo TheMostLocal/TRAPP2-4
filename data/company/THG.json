@@ -1,0 +1,26 @@
+{
+  "ticker": "THG",
+  "qid": "Q5649395",
+  "fetchedAt": "2027-01-01T13:09:51.668340Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000944695",
+  "name": "Hanover Insurance",
+  "description": "insurance company based in Worcester, Massachusetts",
+  "website": "http://www.hanover.com/",
+  "isin": null,
+  "inception": "1852-01-01",
+  "employees": null,
+  "industry": "insurance",
+  "headquarters": "Worcester",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "casualty insurance"
+    }
+  ],
+  "countries": []
+}

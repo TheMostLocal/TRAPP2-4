@@ -1,0 +1,13 @@
+{
+  "ticker": "SI",
+  "fetchedAt": "2027-01-01T13:08:22.037617Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q16984598",
+    "name": "Siemens Mexico",
+    "how": "listing",
+    "why": "another name ('Siemens Mexico' for 'Shoulder Innovations, Inc.')"
+  }
+}

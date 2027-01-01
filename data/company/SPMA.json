@@ -1,0 +1,13 @@
+{
+  "ticker": "SPMA",
+  "fetchedAt": "2027-01-01T13:09:00.552032Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q12518044",
+    "name": "PT Suparma Tbk",
+    "how": "listing",
+    "why": "another name ('PT Suparma Tbk' for 'Sound Point Meridian Capital, Inc.')"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "ACT",
+  "fetchedAt": "2027-01-01T13:12:52.563142Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q343204",
+    "name": "Actavis",
+    "how": "listing",
+    "why": "another name ('Actavis' for 'Enact Holdings, Inc.')"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "ticker": "HBAN",
+  "qid": "Q798819",
+  "fetchedAt": "2027-01-01T13:12:31.524018Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000049196",
+  "name": "Huntington Bancshares",
+  "description": "bank holding company headquartered in Ohio",
+  "website": "https://www.huntington.com/",
+  "isin": null,
+  "inception": "1866-01-01",
+  "employees": 11000,
+  "industry": "financial services",
+  "headquarters": "Columbus",
+  "executives": [],
+  "board": [
+    {
+      "name": "Stephen D. Steinour",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kenneth J. Phelan",
+      "role": "Board Member"
+    },
+    {
+      "name": "Katherine M.A. \"Allie\" Kline",
+      "role": "Board Member"
+    },
+    {
+      "name": "Tanny B. Crane",
+      "role": "Board Member"
+    },
+    {
+      "name": "Alanna Y. Cotton",
+      "role": "Board Member"
+    },
+    {
+      "name": "Gina D. France",
+      "role": "Board Member"
+    },
+    {
+      "name": "Lizabeth Ardisana",
+      "role": "Board Member"
+    },
+    {
+      "name": "Roger J. Sit",
+      "role": "Board Member"
+    },
+    {
+      "name": "Richard W. Neu",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jeffrey L. Tate",
+      "role": "Board Member"
+    },
+    {
+      "name": "J. Michael Hochschwender",
+      "role": "Board Member"
+    },
+    {
+      "name": "Richard H. King",
+      "role": "Board Member"
+    },
+    {
+      "name": "David L. Porteous",
+      "role": "Board Member"
+    },
+    {
+      "name": "Robert S. Cubbin",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Pelatiah Webster Huntington"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

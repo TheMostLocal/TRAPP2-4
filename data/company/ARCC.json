@@ -1,0 +1,13 @@
+{
+  "ticker": "ARCC",
+  "fetchedAt": "2027-01-01T13:12:42.563120Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q4789079",
+    "name": "Ares Management",
+    "how": "listing",
+    "why": "another name ('Ares Management' for 'Ares Capital Corporation')"
+  }
+}

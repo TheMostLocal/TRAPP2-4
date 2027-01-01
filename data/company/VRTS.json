@@ -1,0 +1,22 @@
+{
+  "ticker": "VRTS",
+  "qid": "Q7935247",
+  "fetchedAt": "2027-01-01T13:10:58.126864Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000883237",
+  "name": "Virtus Investment Partners",
+  "description": "asset Management Firm",
+  "website": "http://www.virtus.com/",
+  "isin": "US92828Q1094",
+  "inception": "1995-01-01",
+  "employees": null,
+  "industry": "portfolio management",
+  "headquarters": "Hartford",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

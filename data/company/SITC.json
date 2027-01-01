@@ -1,0 +1,30 @@
+{
+  "ticker": "SITC",
+  "qid": "Q1206686",
+  "fetchedAt": "2027-01-01T13:08:27.437120Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000894315",
+  "name": "DDR Corp.",
+  "description": "American company",
+  "website": "http://www.ddr.com/",
+  "isin": "US82981J8514",
+  "inception": "1965-01-01",
+  "employees": null,
+  "industry": "real estate investment trust",
+  "headquarters": "Beachwood",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Bert Wolstein"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

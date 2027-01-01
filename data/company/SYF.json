@@ -1,0 +1,26 @@
+{
+  "ticker": "SYF",
+  "qid": "Q18387139",
+  "fetchedAt": "2027-01-01T13:09:32.136887Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001601712",
+  "name": "Synchrony Financial",
+  "description": "American financial services company",
+  "website": "https://www.synchronybank.com/",
+  "isin": "US87165B1035",
+  "inception": "2003-09-12",
+  "employees": 15000,
+  "industry": "financial services",
+  "headquarters": "Stamford",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "credit card"
+    }
+  ],
+  "countries": []
+}

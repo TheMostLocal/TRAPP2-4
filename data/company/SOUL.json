@@ -1,0 +1,13 @@
+{
+  "ticker": "SOUL",
+  "fetchedAt": "2027-01-01T13:08:57.471706Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q118574931",
+    "name": "Mitra Tirta Buwana",
+    "how": "listing",
+    "why": "a company of indonesia; the listing's is united states"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ticker": "UBS",
+  "qid": "Q193199",
+  "fetchedAt": "2027-01-01T13:10:20.590365Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001610520",
+  "name": "UBS",
+  "description": "Swiss multinational investment bank and financial services company",
+  "website": "https://www.ubs.com/",
+  "isin": "CH0244767585",
+  "inception": "1854-01-01",
+  "employees": null,
+  "industry": "financial sector",
+  "headquarters": "Zurich",
+  "executives": [
+    {
+      "name": "Sergio Ermotti",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Axel A. Weber",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "universal bank"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    },
+    {
+      "name": "United States"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "STC",
+  "qid": "Q7615829",
+  "fetchedAt": "2027-01-01T13:09:22.767574Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000094344",
+  "name": "Stewart Information Services Corporation",
+  "description": "New York Stock Exchange Ticker symbol STC",
+  "website": "http://www.stewart.com/",
+  "isin": "US8603721015",
+  "inception": "1893-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": "Houston",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "title insurance"
+    }
+  ],
+  "countries": []
+}

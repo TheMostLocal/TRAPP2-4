@@ -1,0 +1,27 @@
+{
+  "ticker": "HST",
+  "qid": "Q1630559",
+  "fetchedAt": "2027-01-01T13:12:37.801053Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001070750",
+  "name": "Host Hotels & Resorts",
+  "description": "international hotel company in Bethesda, Maryland, United States",
+  "website": "http://www.hosthotels.com",
+  "isin": "US44107P1049",
+  "inception": "1993-01-01",
+  "employees": null,
+  "industry": "hotel industry",
+  "headquarters": "Bethesda",
+  "executives": [],
+  "board": [
+    {
+      "name": "Mary Hogan Preusse",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,22 @@
+{
+  "ticker": "WHG",
+  "qid": "Q21010691",
+  "fetchedAt": "2027-01-01T13:11:15.391472Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001165002",
+  "name": "Westwood Holdings Group",
+  "description": "US asset management firm",
+  "website": "http://westwoodgroup.com/",
+  "isin": null,
+  "inception": "1983-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Dallas",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

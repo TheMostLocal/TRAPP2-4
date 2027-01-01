@@ -1,0 +1,13 @@
+{
+  "ticker": "UCB",
+  "fetchedAt": "2027-01-01T13:10:23.824214Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q902046",
+    "name": "UCB",
+    "how": "listing",
+    "why": "another name ('UCB' for 'United Community Banks, Inc.')"
+  }
+}

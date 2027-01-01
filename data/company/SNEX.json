@@ -1,0 +1,59 @@
+{
+  "ticker": "SNEX",
+  "qid": "Q1666331",
+  "fetchedAt": "2027-01-01T13:08:51.248591Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000913760",
+  "name": "StoneX",
+  "description": "Financial services company",
+  "website": "https://www.stonex.com/",
+  "isin": "US8618961085",
+  "inception": "1981-01-01",
+  "employees": null,
+  "industry": "financial services",
+  "headquarters": null,
+  "executives": [],
+  "board": [
+    {
+      "name": "Steve Kass",
+      "role": "Board Member"
+    },
+    {
+      "name": "Scott Branch",
+      "role": "Board Member"
+    },
+    {
+      "name": "Dhamu Thamodaran",
+      "role": "Board Member"
+    },
+    {
+      "name": "Eric Parthemore",
+      "role": "Board Member"
+    },
+    {
+      "name": "Annabelle Bexiga",
+      "role": "Board Member"
+    },
+    {
+      "name": "John Fowler",
+      "role": "Board Member"
+    },
+    {
+      "name": "Diane Cooper",
+      "role": "Board Member"
+    },
+    {
+      "name": "Prince Jan Radziwill",
+      "role": "Board Member"
+    },
+    {
+      "name": "Sean O'Connor",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-30T23:30:53.719074Z",
+  "generatedAt": "2027-01-01T13:13:10.745606Z",
   "source": "wikidata",
   "tickers": {
     "AAMI": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-12-01T23:03:37.960728Z"
+      "fetchedAt": "2027-01-01T13:07:48.054713Z"
     },
     "AAT": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-12-01T23:04:43.121158Z"
+      "fetchedAt": "2027-01-01T13:07:50.997318Z"
     },
     "AAUC": {
       "ok": false,
@@ -70,12 +70,12 @@
     "ACR": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-12-01T23:12:57.429901Z"
+      "fetchedAt": "2027-01-01T13:07:53.987377Z"
     },
     "ACRE": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-12-01T23:13:25.235387Z"
+      "fetchedAt": "2027-01-01T13:07:57.085678Z"
     },
     "AD": {
       "ok": false,
@@ -140,7 +140,7 @@
     "AEXA": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-12-01T23:22:42.578659Z"
+      "fetchedAt": "2027-01-01T13:08:00.327338Z"
     },
     "AFG": {
       "ok": true,
@@ -155,7 +155,7 @@
     "AGBK": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-12-01T23:27:49.108785Z"
+      "fetchedAt": "2027-01-01T13:08:03.409364Z"
     },
     "AGI": {
       "ok": true,
@@ -168,9 +168,9 @@
       "fetchedAt": "2026-12-30T22:43:38.963384Z"
     },
     "AGM-A": {
-      "ok": false,
-      "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-12-01T23:28:27.757740Z"
+      "ok": true,
+      "msg": "QID=Q5439999 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:08:05.451029Z"
     },
     "AGRO": {
       "ok": true,
@@ -185,7 +185,7 @@
     "AHR": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-12-01T23:32:55.808746Z"
+      "fetchedAt": "2027-01-01T13:08:08.406346Z"
     },
     "AHRT": {
       "ok": false,
@@ -195,7 +195,7 @@
     "AHT": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-12-01T23:36:13.168193Z"
+      "fetchedAt": "2027-01-01T13:08:11.477671Z"
     },
     "AII": {
       "ok": false,
@@ -6171,6 +6171,561 @@
       "ok": true,
       "msg": "QID=Q7616390 by cik, 0 execs, 0 board, 6 products",
       "fetchedAt": "2026-12-30T23:30:51.691217Z"
+    },
+    "SFBS": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:08:14.636696Z"
+    },
+    "SHG": {
+      "ok": true,
+      "msg": "QID=Q491325 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:08:16.807304Z"
+    },
+    "SHO": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:08:19.807090Z"
+    },
+    "SI": {
+      "ok": false,
+      "msg": "QID Q16984598 (Siemens Mexico, by listing) is not this company - another name ('Siemens Mexico' for 'Shoulder Innovations, Inc.')",
+      "fetchedAt": "2027-01-01T13:08:22.037873Z"
+    },
+    "SII": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:08:25.014968Z"
+    },
+    "SITC": {
+      "ok": true,
+      "msg": "QID=Q1206686 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:08:27.437389Z"
+    },
+    "SKT": {
+      "ok": true,
+      "msg": "QID=Q7682888 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:08:29.536731Z"
+    },
+    "SKYH": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:08:32.514481Z"
+    },
+    "SLF": {
+      "ok": true,
+      "msg": "QID=Q835456 by cik, 0 execs, 0 board, 9 products",
+      "fetchedAt": "2027-01-01T13:08:35.088000Z"
+    },
+    "SLG": {
+      "ok": true,
+      "msg": "QID=Q7391016 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:08:37.139678Z"
+    },
+    "SLQT": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:08:40.230273Z"
+    },
+    "SMA": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:08:43.351366Z"
+    },
+    "SMBK": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:08:46.468175Z"
+    },
+    "SMFG": {
+      "ok": true,
+      "msg": "QID=Q2094989 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:08:48.876140Z"
+    },
+    "SNEX": {
+      "ok": true,
+      "msg": "QID=Q1666331 by listing, 0 execs, 9 board, 0 products",
+      "fetchedAt": "2027-01-01T13:08:51.248884Z"
+    },
+    "SOR": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:08:54.348983Z"
+    },
+    "SOUL": {
+      "ok": false,
+      "msg": "QID Q118574931 (Mitra Tirta Buwana, by listing) is not this company - a company of indonesia; the listing's is united states",
+      "fetchedAt": "2027-01-01T13:08:57.471963Z"
+    },
+    "SPMA": {
+      "ok": false,
+      "msg": "QID Q12518044 (PT Suparma Tbk, by listing) is not this company - another name ('PT Suparma Tbk' for 'Sound Point Meridian Capital, Inc.')",
+      "fetchedAt": "2027-01-01T13:09:00.552271Z"
+    },
+    "SPMC": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:03.515243Z"
+    },
+    "SPME": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:06.712440Z"
+    },
+    "SPNT": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:10.068791Z"
+    },
+    "SRG": {
+      "ok": true,
+      "msg": "QID=Q105099852 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:09:12.267945Z"
+    },
+    "SRL": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:15.234658Z"
+    },
+    "SSB": {
+      "ok": true,
+      "msg": "QID=Q55633597 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:09:17.542302Z"
+    },
+    "STAG": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:20.673550Z"
+    },
+    "STC": {
+      "ok": true,
+      "msg": "QID=Q7615829 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:09:22.767853Z"
+    },
+    "STWD": {
+      "ok": true,
+      "msg": "QID=Q106241909 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:09:24.794769Z"
+    },
+    "SUI": {
+      "ok": true,
+      "msg": "QID=Q7638250 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:09:26.965724Z"
+    },
+    "SUPV": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:30.002806Z"
+    },
+    "SYF": {
+      "ok": true,
+      "msg": "QID=Q18387139 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:09:32.137131Z"
+    },
+    "TCBX": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:35.099772Z"
+    },
+    "TCI": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:38.129650Z"
+    },
+    "TCPA": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:41.235316Z"
+    },
+    "TD": {
+      "ok": true,
+      "msg": "QID=Q1194832 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:09:43.320048Z"
+    },
+    "TFIN": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:46.403425Z"
+    },
+    "TGE": {
+      "ok": false,
+      "msg": "QID Q17089427 (Tallgrass Energy Partners, by listing) is not this company - another name ('Tallgrass Energy Partners' for 'The Generation Essentials Group')",
+      "fetchedAt": "2027-01-01T13:09:49.458365Z"
+    },
+    "THG": {
+      "ok": true,
+      "msg": "QID=Q5649395 by listing, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:09:51.668614Z"
+    },
+    "TPVG": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:54.808352Z"
+    },
+    "TRAD": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:09:57.820863Z"
+    },
+    "TRNO": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:00.815698Z"
+    },
+    "TRTX": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:03.789416Z"
+    },
+    "TRU": {
+      "ok": true,
+      "msg": "QID=Q7833641 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:10:05.835080Z"
+    },
+    "TSLX": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:08.857905Z"
+    },
+    "TVC": {
+      "ok": false,
+      "msg": "QID Q141253278 (Tri Viet Asset Management Corporation Joint Stock Company, by listing) is not this company - a company of vietnam; the listing's is united states",
+      "fetchedAt": "2027-01-01T13:10:12.141095Z"
+    },
+    "TVE": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:15.148211Z"
+    },
+    "TY": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:18.337004Z"
+    },
+    "UBS": {
+      "ok": true,
+      "msg": "QID=Q193199 by cik, 2 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:10:20.590636Z"
+    },
+    "UCB": {
+      "ok": false,
+      "msg": "QID Q902046 (UCB, by listing) is not this company - another name ('UCB' for 'United Community Banks, Inc.')",
+      "fetchedAt": "2027-01-01T13:10:23.824453Z"
+    },
+    "UDR": {
+      "ok": true,
+      "msg": "QID=Q27988153 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:10:26.039154Z"
+    },
+    "UE": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:29.092585Z"
+    },
+    "UMH": {
+      "ok": true,
+      "msg": "QID=Q25103752 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:10:31.300399Z"
+    },
+    "UNM": {
+      "ok": true,
+      "msg": "QID=Q143435 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:10:33.765276Z"
+    },
+    "UVE": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:37.066200Z"
+    },
+    "UZD": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:40.255989Z"
+    },
+    "UZE": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:43.191152Z"
+    },
+    "UZF": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:46.127503Z"
+    },
+    "VEL": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:10:49.514340Z"
+    },
+    "VIRT": {
+      "ok": true,
+      "msg": "QID=Q7934906 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:10:51.658470Z"
+    },
+    "VNO": {
+      "ok": true,
+      "msg": "QID=Q368181 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:10:53.826218Z"
+    },
+    "VOYA": {
+      "ok": true,
+      "msg": "QID=Q5972276 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:10:55.956143Z"
+    },
+    "VRTS": {
+      "ok": true,
+      "msg": "QID=Q7935247 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:10:58.127123Z"
+    },
+    "VTMX": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:01.483377Z"
+    },
+    "VTR": {
+      "ok": true,
+      "msg": "QID=Q19865761 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:11:03.594443Z"
+    },
+    "WAL": {
+      "ok": true,
+      "msg": "QID=Q106238038 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:11:05.663786Z"
+    },
+    "WD": {
+      "ok": true,
+      "msg": "QID=Q60764327 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:11:07.890786Z"
+    },
+    "WDH": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:10.995858Z"
+    },
+    "WF": {
+      "ok": true,
+      "msg": "QID=Q484117 by listing, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:11:13.346353Z"
+    },
+    "WHG": {
+      "ok": true,
+      "msg": "QID=Q21010691 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:11:15.391727Z"
+    },
+    "WPAC": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:18.358929Z"
+    },
+    "WPC": {
+      "ok": true,
+      "msg": "QID=Q7945867 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:11:20.615769Z"
+    },
+    "WRB": {
+      "ok": true,
+      "msg": "QID=Q1369955 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:11:22.688025Z"
+    },
+    "WSBF": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:25.746057Z"
+    },
+    "WT": {
+      "ok": true,
+      "msg": "QID=Q8027406 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:11:27.843556Z"
+    },
+    "WU": {
+      "ok": true,
+      "msg": "QID=Q861042 by cik, 1 execs, 5 board, 0 products",
+      "fetchedAt": "2027-01-01T13:11:30.179063Z"
+    },
+    "XFLH": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:33.294804Z"
+    },
+    "XHR": {
+      "ok": true,
+      "msg": "QID=Q21021003 by listing, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:11:35.489455Z"
+    },
+    "XRN": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:38.576759Z"
+    },
+    "XYF": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:41.915101Z"
+    },
+    "XZO": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:44.940939Z"
+    },
+    "YCY": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:48.090565Z"
+    },
+    "YRD": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:51.351780Z"
+    },
+    "001720.KS": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:54.072992Z"
+    },
+    "003540.KS": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:56.722395Z"
+    },
+    "095660.KQ": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:11:59.669124Z"
+    },
+    "002960.KS": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:12:02.339096Z"
+    },
+    "017800.KS": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:12:05.060704Z"
+    },
+    "000220.KS": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:12:07.826669Z"
+    },
+    "079960.KQ": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:12:10.805659Z"
+    },
+    "052330.KQ": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:12:13.624963Z"
+    },
+    "024800.KQ": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:12:16.467678Z"
+    },
+    "101160.KQ": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:12:19.472692Z"
+    },
+    "244920.KS": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:12:22.090722Z"
+    },
+    "005680.KS": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:12:25.312271Z"
+    },
+    "FITB": {
+      "ok": true,
+      "msg": "QID=Q130624258 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:12:27.350066Z"
+    },
+    "ACGL": {
+      "ok": true,
+      "msg": "QID=Q28155430 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:12:29.407162Z"
+    },
+    "HBAN": {
+      "ok": true,
+      "msg": "QID=Q798819 by cik, 0 execs, 14 board, 0 products",
+      "fetchedAt": "2027-01-01T13:12:31.524335Z"
+    },
+    "AFRM": {
+      "ok": true,
+      "msg": "QID=Q65085822 by cik, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:12:33.614513Z"
+    },
+    "PFG": {
+      "ok": true,
+      "msg": "QID=Q3403513 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:12:35.689856Z"
+    },
+    "HST": {
+      "ok": true,
+      "msg": "QID=Q1630559 by cik, 0 execs, 1 board, 0 products",
+      "fetchedAt": "2027-01-01T13:12:37.801322Z"
+    },
+    "ERIE": {
+      "ok": true,
+      "msg": "QID=Q5388314 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:12:40.357604Z"
+    },
+    "ARCC": {
+      "ok": false,
+      "msg": "QID Q4789079 (Ares Management, by listing) is not this company - another name ('Ares Management' for 'Ares Capital Corporation')",
+      "fetchedAt": "2027-01-01T13:12:42.563352Z"
+    },
+    "AGNC": {
+      "ok": true,
+      "msg": "QID=Q106238899 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:12:44.617509Z"
+    },
+    "FRT": {
+      "ok": true,
+      "msg": "QID=Q27988152 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:12:46.804110Z"
+    },
+    "SBRA": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:12:50.087814Z"
+    },
+    "ACT": {
+      "ok": false,
+      "msg": "QID Q343204 (Actavis, by listing) is not this company - another name ('Actavis' for 'Enact Holdings, Inc.')",
+      "fetchedAt": "2027-01-01T13:12:52.563379Z"
+    },
+    "WULF": {
+      "ok": true,
+      "msg": "QID=Q137654781 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T13:12:55.040625Z"
+    },
+    "SEZL": {
+      "ok": true,
+      "msg": "QID=Q85800542 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:12:57.210370Z"
+    },
+    "GLXY": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:13:00.568129Z"
+    },
+    "GBDC": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:13:03.906011Z"
+    },
+    "MARA": {
+      "ok": true,
+      "msg": "QID=Q60749208 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T13:13:05.952448Z"
+    },
+    "LX": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T13:13:08.960920Z"
     }
   }
 }
