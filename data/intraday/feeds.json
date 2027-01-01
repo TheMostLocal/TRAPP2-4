@@ -31,7 +31,7 @@
    "wanted": 584
   },
   "quotes": {
-   "at": "2027-01-01T03:15:58Z",
+   "at": "2027-01-01T08:54:03Z",
    "eligibleFirst": 530,
    "errors": {},
    "fellBack": false,
@@ -51,8 +51,8 @@
     "yahoo": {}
    },
    "served": {
-    "alpaca": 516,
-    "yahoo": 50
+    "alpaca": 512,
+    "yahoo": 54
    },
    "wanted": 596
   }
